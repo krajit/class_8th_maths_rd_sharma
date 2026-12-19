@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="400" viewBox="0 0 580 400" font-family="Arial, Helvetica, sans-serif">
+<title>Graph of time against speed for a 120 km journey. The points (20, 6), (30, 4), (40, 3), (60, 2) and (80, 1.5) lie on a curve that falls steeply and then flattens; it is not a straight line.</title>
+<rect x="0" y="0" width="580" height="400" fill="#ffffff"/>
+<line x1="80.0" y1="340.0" x2="80.0" y2="46.0" stroke="#cccccc" stroke-width="0.6" />
+<text x="80.0" y="358.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">0</text>
+<line x1="130.0" y1="340.0" x2="130.0" y2="46.0" stroke="#cccccc" stroke-width="0.6" />
+<text x="130.0" y="358.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">10</text>
+<line x1="180.0" y1="340.0" x2="180.0" y2="46.0" stroke="#cccccc" stroke-width="0.6" />
+<text x="180.0" y="358.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">20</text>
+<line x1="230.0" y1="340.0" x2="230.0" y2="46.0" stroke="#cccccc" stroke-width="0.6" />
+<text x="230.0" y="358.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">30</text>
+<line x1="280.0" y1="340.0" x2="280.0" y2="46.0" stroke="#cccccc" stroke-width="0.6" />
+<text x="280.0" y="358.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">40</text>
+<line x1="330.0" y1="340.0" x2="330.0" y2="46.0" stroke="#cccccc" stroke-width="0.6" />
+<text x="330.0" y="358.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">50</text>
+<line x1="380.0" y1="340.0" x2="380.0" y2="46.0" stroke="#cccccc" stroke-width="0.6" />
+<text x="380.0" y="358.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">60</text>
+<line x1="430.0" y1="340.0" x2="430.0" y2="46.0" stroke="#cccccc" stroke-width="0.6" />
+<text x="430.0" y="358.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">70</text>
+<line x1="480.0" y1="340.0" x2="480.0" y2="46.0" stroke="#cccccc" stroke-width="0.6" />
+<text x="480.0" y="358.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">80</text>
+<line x1="530.0" y1="340.0" x2="530.0" y2="46.0" stroke="#cccccc" stroke-width="0.6" />
+<text x="530.0" y="358.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">90</text>
+<line x1="80.0" y1="340.0" x2="530.0" y2="340.0" stroke="#cccccc" stroke-width="0.6" />
+<text x="68.0" y="340.0" font-size="14" text-anchor="end" dominant-baseline="central" font-weight="normal" fill="#000000">0</text>
+<line x1="80.0" y1="298.0" x2="530.0" y2="298.0" stroke="#cccccc" stroke-width="0.6" />
+<text x="68.0" y="298.0" font-size="14" text-anchor="end" dominant-baseline="central" font-weight="normal" fill="#000000">1</text>
+<line x1="80.0" y1="256.0" x2="530.0" y2="256.0" stroke="#cccccc" stroke-width="0.6" />
+<text x="68.0" y="256.0" font-size="14" text-anchor="end" dominant-baseline="central" font-weight="normal" fill="#000000">2</text>
+<line x1="80.0" y1="214.0" x2="530.0" y2="214.0" stroke="#cccccc" stroke-width="0.6" />
+<text x="68.0" y="214.0" font-size="14" text-anchor="end" dominant-baseline="central" font-weight="normal" fill="#000000">3</text>
+<line x1="80.0" y1="172.0" x2="530.0" y2="172.0" stroke="#cccccc" stroke-width="0.6" />
+<text x="68.0" y="172.0" font-size="14" text-anchor="end" dominant-baseline="central" font-weight="normal" fill="#000000">4</text>
+<line x1="80.0" y1="130.0" x2="530.0" y2="130.0" stroke="#cccccc" stroke-width="0.6" />
+<text x="68.0" y="130.0" font-size="14" text-anchor="end" dominant-baseline="central" font-weight="normal" fill="#000000">5</text>
+<line x1="80.0" y1="88.0" x2="530.0" y2="88.0" stroke="#cccccc" stroke-width="0.6" />
+<text x="68.0" y="88.0" font-size="14" text-anchor="end" dominant-baseline="central" font-weight="normal" fill="#000000">6</text>
+<line x1="80.0" y1="46.0" x2="530.0" y2="46.0" stroke="#cccccc" stroke-width="0.6" />
+<text x="68.0" y="46.0" font-size="14" text-anchor="end" dominant-baseline="central" font-weight="normal" fill="#000000">7</text>
+<line x1="80.0" y1="340.0" x2="550.0" y2="340.0" stroke="#1a2b6d" stroke-width="2" />
+<polygon points="550.0,340.0 539.0,335.0 539.0,345.0" fill="#1a2b6d"/>
+<line x1="80.0" y1="340.0" x2="80.0" y2="26.0" stroke="#1a2b6d" stroke-width="2" />
+<polygon points="80.0,26.0 75.0,37.0 85.0,37.0" fill="#1a2b6d"/>
+<text x="305.0" y="384.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">Speed (km/h)</text>
+<text x="34" y="193.0" font-size="15" font-weight="bold" text-anchor="middle" transform="rotate(-90 34 193.0)">Time (hours)</text>
+<polyline points="166.0,47.0 168.5,55.3 171.0,63.1 173.5,70.5 176.0,77.5 178.5,84.2 181.0,90.5 183.5,96.5 186.0,102.3 188.5,107.7 191.0,113.0 193.5,118.0 196.0,122.8 198.5,127.3 201.0,131.7 203.5,136.0 206.0,140.0 208.5,143.9 211.0,147.6 213.5,151.2 216.0,154.7 218.5,158.1 221.0,161.3 223.5,164.4 226.0,167.4 228.5,170.3 231.0,173.1 233.5,175.8 236.0,178.5 238.5,181.0 241.0,183.5 243.5,185.9 246.0,188.2 248.5,190.4 251.0,192.6 253.5,194.8 256.0,196.8 258.5,198.8 261.0,200.8 263.5,202.7 266.0,204.5 268.5,206.3 271.0,208.1 273.5,209.8 276.0,211.4 278.5,213.0 281.0,214.6 283.5,216.2 286.0,217.7 288.5,219.1 291.0,220.6 293.5,222.0 296.0,223.3 298.5,224.7 301.0,226.0 303.5,227.2 306.0,228.5 308.5,229.7 311.0,230.9 313.5,232.1 316.0,233.2 318.5,234.3 321.0,235.4 323.5,236.5 326.0,237.6 328.5,238.6 331.0,239.6 333.5,240.6 336.0,241.6 338.5,242.5 341.0,243.4 343.5,244.4 346.0,245.3 348.5,246.1 351.0,247.0 353.5,247.9 356.0,248.7 358.5,249.5 361.0,250.3 363.5,251.1 366.0,251.9 368.5,252.7 371.0,253.4 373.5,254.1 376.0,254.9 378.5,255.6 381.0,256.3 383.5,257.0 386.0,257.6 388.5,258.3 391.0,259.0 393.5,259.6 396.0,260.3 398.5,260.9 401.0,261.5 403.5,262.1 406.0,262.7 408.5,263.3 411.0,263.9 413.5,264.4 416.0,265.0 418.5,265.6 421.0,266.1 423.5,266.6 426.0,267.2 428.5,267.7 431.0,268.2 433.5,268.7 436.0,269.2 438.5,269.7 441.0,270.2 443.5,270.7 446.0,271.1 448.5,271.6 451.0,272.1 453.5,272.5 456.0,273.0 458.5,273.4 461.0,273.9 463.5,274.3 466.0,274.7 468.5,275.1 471.0,275.5 473.5,276.0 476.0,276.4 478.5,276.8 481.0,277.2 483.5,277.5 486.0,277.9 488.5,278.3 491.0,278.7 493.5,279.1 496.0,279.4 498.5,279.8 501.0,280.1 503.5,280.5 506.0,280.8 508.5,281.2 511.0,281.5 513.5,281.9 516.0,282.2 518.5,282.5 521.0,282.9 523.5,283.2 526.0,283.5 528.5,283.8" fill="none" stroke="#c9661a" stroke-width="2.5"/>
+<circle cx="180.0" cy="88.0" r="5" fill="#1f3b73" stroke="#1a2b6d" stroke-width="1"/>
+<text x="190.0" y="74.0" font-size="14" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#1f3b73">(20, 6)</text>
+<circle cx="230.0" cy="172.0" r="5" fill="#1f3b73" stroke="#1a2b6d" stroke-width="1"/>
+<text x="240.0" y="158.0" font-size="14" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#1f3b73">(30, 4)</text>
+<circle cx="280.0" cy="214.0" r="5" fill="#1f3b73" stroke="#1a2b6d" stroke-width="1"/>
+<text x="290.0" y="200.0" font-size="14" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#1f3b73">(40, 3)</text>
+<circle cx="380.0" cy="256.0" r="5" fill="#1f3b73" stroke="#1a2b6d" stroke-width="1"/>
+<text x="390.0" y="242.0" font-size="14" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#1f3b73">(60, 2)</text>
+<circle cx="480.0" cy="277.0" r="5" fill="#1f3b73" stroke="#1a2b6d" stroke-width="1"/>
+<text x="490.0" y="263.0" font-size="14" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#1f3b73">(80, 1.5)</text>
+<text x="390.0" y="104.8" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">speed × time = 120</text>
+</svg>

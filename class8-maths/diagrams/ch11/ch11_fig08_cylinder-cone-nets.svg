@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="351" viewBox="0 0 700 351" font-family="Arial, Helvetica, sans-serif">
+<title>Net of a cylinder (two circles and a rectangle) and net of a cone (a sector and a circle)</title>
+<rect x="0" y="0" width="700" height="351" fill="#ffffff"/>
+<rect x="40.0" y="128.0" width="308.0" height="70.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="2"/>
+<circle cx="130.0" cy="79.0" r="49" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="2"/>
+<circle cx="130.0" cy="247.0" r="49" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="2"/>
+<line x1="130.0" y1="79.0" x2="179.0" y2="79.0" stroke="#1a2b6d" stroke-width="1.6" />
+<text x="154.5" y="66.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">7 cm</text>
+<circle cx="130.0" cy="79.0" r="3" fill="#1a2b6d" stroke="#1a2b6d" stroke-width="1"/>
+<text x="244.0" y="153.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">44 cm × 10 cm</text>
+<text x="244.0" y="175.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">length = 2πr = 44 cm</text>
+<text x="358.0" y="163.0" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#c9661a">10 cm</text>
+<text x="194.0" y="328.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">(a) Net of a cylinder</text>
+<path d="M 560 105 L 483.9 129.7 A 80 80 0 1 1 636.1 129.7 Z" fill="#e2efd9" stroke="#1a2b6d" stroke-width="2"/>
+<circle cx="560.0" cy="105.0" r="3" fill="#1a2b6d" stroke="#1a2b6d" stroke-width="1"/>
+<text x="560.0" y="89.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">O</text>
+<text x="518.0" y="135.4" font-size="14" text-anchor="end" dominant-baseline="central" font-weight="normal" fill="#1f3b73">slant height</text>
+<circle cx="560.0" cy="241.0" r="48" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="2"/>
+<text x="560.0" y="321.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">(b) Net of a cone</text>
+</svg>

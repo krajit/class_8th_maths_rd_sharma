@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="730" height="390" viewBox="0 0 730 390" font-family="Arial, Helvetica, sans-serif">
+<title>Line graph of hourly temperature from 6 am to 6 pm: rises from 18 to 31 degrees at 1 and 2 pm, then falls to 21 at 6 pm</title>
+<rect x="0" y="0" width="730" height="390" fill="#ffffff"/>
+<line x1="90.0" y1="330.0" x2="690.0" y2="330.0" stroke="#d9d9d9" stroke-width="1" />
+<text x="80.0" y="330.0" font-size="14" text-anchor="end" dominant-baseline="central" font-weight="normal" fill="#000000">16</text>
+<line x1="90.0" y1="297.5" x2="690.0" y2="297.5" stroke="#d9d9d9" stroke-width="1" />
+<text x="80.0" y="297.5" font-size="14" text-anchor="end" dominant-baseline="central" font-weight="normal" fill="#000000">18</text>
+<line x1="90.0" y1="265.0" x2="690.0" y2="265.0" stroke="#d9d9d9" stroke-width="1" />
+<text x="80.0" y="265.0" font-size="14" text-anchor="end" dominant-baseline="central" font-weight="normal" fill="#000000">20</text>
+<line x1="90.0" y1="232.5" x2="690.0" y2="232.5" stroke="#d9d9d9" stroke-width="1" />
+<text x="80.0" y="232.5" font-size="14" text-anchor="end" dominant-baseline="central" font-weight="normal" fill="#000000">22</text>
+<line x1="90.0" y1="200.0" x2="690.0" y2="200.0" stroke="#d9d9d9" stroke-width="1" />
+<text x="80.0" y="200.0" font-size="14" text-anchor="end" dominant-baseline="central" font-weight="normal" fill="#000000">24</text>
+<line x1="90.0" y1="167.5" x2="690.0" y2="167.5" stroke="#d9d9d9" stroke-width="1" />
+<text x="80.0" y="167.5" font-size="14" text-anchor="end" dominant-baseline="central" font-weight="normal" fill="#000000">26</text>
+<line x1="90.0" y1="135.0" x2="690.0" y2="135.0" stroke="#d9d9d9" stroke-width="1" />
+<text x="80.0" y="135.0" font-size="14" text-anchor="end" dominant-baseline="central" font-weight="normal" fill="#000000">28</text>
+<line x1="90.0" y1="102.5" x2="690.0" y2="102.5" stroke="#d9d9d9" stroke-width="1" />
+<text x="80.0" y="102.5" font-size="14" text-anchor="end" dominant-baseline="central" font-weight="normal" fill="#000000">30</text>
+<line x1="90.0" y1="70.0" x2="690.0" y2="70.0" stroke="#d9d9d9" stroke-width="1" />
+<text x="80.0" y="70.0" font-size="14" text-anchor="end" dominant-baseline="central" font-weight="normal" fill="#000000">32</text>
+<line x1="90.0" y1="330.0" x2="90.0" y2="335.0" stroke="#1a2b6d" stroke-width="1.6" />
+<text x="90.0" y="350.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">6 am</text>
+<line x1="140.0" y1="330.0" x2="140.0" y2="335.0" stroke="#1a2b6d" stroke-width="1.6" />
+<text x="140.0" y="350.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">7</text>
+<line x1="190.0" y1="330.0" x2="190.0" y2="335.0" stroke="#1a2b6d" stroke-width="1.6" />
+<text x="190.0" y="350.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">8</text>
+<line x1="240.0" y1="330.0" x2="240.0" y2="335.0" stroke="#1a2b6d" stroke-width="1.6" />
+<text x="240.0" y="350.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">9</text>
+<line x1="290.0" y1="330.0" x2="290.0" y2="335.0" stroke="#1a2b6d" stroke-width="1.6" />
+<text x="290.0" y="350.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">10</text>
+<line x1="340.0" y1="330.0" x2="340.0" y2="335.0" stroke="#1a2b6d" stroke-width="1.6" />
+<text x="340.0" y="350.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">11</text>
+<line x1="390.0" y1="330.0" x2="390.0" y2="335.0" stroke="#1a2b6d" stroke-width="1.6" />
+<text x="390.0" y="350.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">12</text>
+<line x1="440.0" y1="330.0" x2="440.0" y2="335.0" stroke="#1a2b6d" stroke-width="1.6" />
+<text x="440.0" y="350.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">1 pm</text>
+<line x1="490.0" y1="330.0" x2="490.0" y2="335.0" stroke="#1a2b6d" stroke-width="1.6" />
+<text x="490.0" y="350.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">2</text>
+<line x1="540.0" y1="330.0" x2="540.0" y2="335.0" stroke="#1a2b6d" stroke-width="1.6" />
+<text x="540.0" y="350.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">3</text>
+<line x1="590.0" y1="330.0" x2="590.0" y2="335.0" stroke="#1a2b6d" stroke-width="1.6" />
+<text x="590.0" y="350.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">4</text>
+<line x1="640.0" y1="330.0" x2="640.0" y2="335.0" stroke="#1a2b6d" stroke-width="1.6" />
+<text x="640.0" y="350.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">5</text>
+<line x1="690.0" y1="330.0" x2="690.0" y2="335.0" stroke="#1a2b6d" stroke-width="1.6" />
+<text x="690.0" y="350.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">6 pm</text>
+<line x1="90.0" y1="330.0" x2="700.0" y2="330.0" stroke="#1a2b6d" stroke-width="2" />
+<line x1="90.0" y1="342.0" x2="90.0" y2="60.0" stroke="#1a2b6d" stroke-width="2" />
+<polyline points="90,326 83,322 97,316 83,310 90,306" fill="#ffffff" stroke="#1a2b6d" stroke-width="1.8"/>
+<text x="390.0" y="374.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">time of day</text>
+<text x="38.0" y="200.0" font-size="15" text-anchor="middle" font-weight="bold" fill="#1a1a1a" transform="rotate(-90 38.0 200.0)">temperature (°C)</text>
+<polyline points="90.0,297.5 140.0,281.2 190.0,248.8 240.0,216.2 290.0,167.5 340.0,135.0 390.0,102.5 440.0,86.2 490.0,86.2 540.0,102.5 590.0,135.0 640.0,183.8 690.0,248.8" fill="none" stroke="#c9661a" stroke-width="2.5"/>
+<circle cx="90.0" cy="297.5" r="5" fill="#c9661a" stroke="#c9661a" stroke-width="1"/>
+<circle cx="140.0" cy="281.2" r="5" fill="#c9661a" stroke="#c9661a" stroke-width="1"/>
+<circle cx="190.0" cy="248.8" r="5" fill="#c9661a" stroke="#c9661a" stroke-width="1"/>
+<circle cx="240.0" cy="216.2" r="5" fill="#c9661a" stroke="#c9661a" stroke-width="1"/>
+<circle cx="290.0" cy="167.5" r="5" fill="#c9661a" stroke="#c9661a" stroke-width="1"/>
+<circle cx="340.0" cy="135.0" r="5" fill="#c9661a" stroke="#c9661a" stroke-width="1"/>
+<circle cx="390.0" cy="102.5" r="5" fill="#c9661a" stroke="#c9661a" stroke-width="1"/>
+<circle cx="440.0" cy="86.2" r="5" fill="#c9661a" stroke="#c9661a" stroke-width="1"/>
+<circle cx="490.0" cy="86.2" r="5" fill="#c9661a" stroke="#c9661a" stroke-width="1"/>
+<circle cx="540.0" cy="102.5" r="5" fill="#c9661a" stroke="#c9661a" stroke-width="1"/>
+<circle cx="590.0" cy="135.0" r="5" fill="#c9661a" stroke="#c9661a" stroke-width="1"/>
+<circle cx="640.0" cy="183.8" r="5" fill="#c9661a" stroke="#c9661a" stroke-width="1"/>
+<circle cx="690.0" cy="248.8" r="5" fill="#c9661a" stroke="#c9661a" stroke-width="1"/>
+<text x="390.0" y="30.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">Temperature at the school weather station (one day)</text>
+</svg>

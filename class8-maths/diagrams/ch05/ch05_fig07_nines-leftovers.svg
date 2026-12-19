@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="310" viewBox="0 0 800 310" font-family="Arial, Helvetica, sans-serif">
+<title>352 split into 3 hundreds, each 99 plus 1, 5 tens, each 9 plus 1, and 2 ones; the ten left-over ones make one 9 and 1 more</title>
+<rect x="0" y="0" width="800" height="310" fill="#ffffff"/>
+<text x="400.0" y="30.0" font-size="17" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">Why 352 leaves remainder 1 when divided by 9</text>
+<text x="30.0" y="82.0" font-size="16" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#000000">3 hundreds</text>
+<rect x="140.0" y="62.0" width="46.0" height="30.0" rx="0" fill="#dbe6f5" stroke="#1f3b73" stroke-width="1.6"/>
+<text x="163.0" y="82.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">99</text>
+<rect x="186.0" y="62.0" width="22.0" height="30.0" rx="0" fill="#f6dcc4" stroke="#c9661a" stroke-width="1.6"/>
+<text x="197.0" y="82.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">1</text>
+<rect x="220.0" y="62.0" width="46.0" height="30.0" rx="0" fill="#dbe6f5" stroke="#1f3b73" stroke-width="1.6"/>
+<text x="243.0" y="82.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">99</text>
+<rect x="266.0" y="62.0" width="22.0" height="30.0" rx="0" fill="#f6dcc4" stroke="#c9661a" stroke-width="1.6"/>
+<text x="277.0" y="82.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">1</text>
+<rect x="300.0" y="62.0" width="46.0" height="30.0" rx="0" fill="#dbe6f5" stroke="#1f3b73" stroke-width="1.6"/>
+<text x="323.0" y="82.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">99</text>
+<rect x="346.0" y="62.0" width="22.0" height="30.0" rx="0" fill="#f6dcc4" stroke="#c9661a" stroke-width="1.6"/>
+<text x="357.0" y="82.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">1</text>
+<text x="30.0" y="134.0" font-size="16" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#000000">5 tens</text>
+<rect x="140.0" y="114.0" width="26.0" height="30.0" rx="0" fill="#dbe6f5" stroke="#1f3b73" stroke-width="1.6"/>
+<text x="153.0" y="134.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">9</text>
+<rect x="166.0" y="114.0" width="22.0" height="30.0" rx="0" fill="#f6dcc4" stroke="#c9661a" stroke-width="1.6"/>
+<text x="177.0" y="134.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">1</text>
+<rect x="200.0" y="114.0" width="26.0" height="30.0" rx="0" fill="#dbe6f5" stroke="#1f3b73" stroke-width="1.6"/>
+<text x="213.0" y="134.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">9</text>
+<rect x="226.0" y="114.0" width="22.0" height="30.0" rx="0" fill="#f6dcc4" stroke="#c9661a" stroke-width="1.6"/>
+<text x="237.0" y="134.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">1</text>
+<rect x="260.0" y="114.0" width="26.0" height="30.0" rx="0" fill="#dbe6f5" stroke="#1f3b73" stroke-width="1.6"/>
+<text x="273.0" y="134.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">9</text>
+<rect x="286.0" y="114.0" width="22.0" height="30.0" rx="0" fill="#f6dcc4" stroke="#c9661a" stroke-width="1.6"/>
+<text x="297.0" y="134.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">1</text>
+<rect x="320.0" y="114.0" width="26.0" height="30.0" rx="0" fill="#dbe6f5" stroke="#1f3b73" stroke-width="1.6"/>
+<text x="333.0" y="134.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">9</text>
+<rect x="346.0" y="114.0" width="22.0" height="30.0" rx="0" fill="#f6dcc4" stroke="#c9661a" stroke-width="1.6"/>
+<text x="357.0" y="134.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">1</text>
+<rect x="380.0" y="114.0" width="26.0" height="30.0" rx="0" fill="#dbe6f5" stroke="#1f3b73" stroke-width="1.6"/>
+<text x="393.0" y="134.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">9</text>
+<rect x="406.0" y="114.0" width="22.0" height="30.0" rx="0" fill="#f6dcc4" stroke="#c9661a" stroke-width="1.6"/>
+<text x="417.0" y="134.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">1</text>
+<text x="30.0" y="186.0" font-size="16" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#000000">2 ones</text>
+<rect x="140.0" y="166.0" width="22.0" height="30.0" rx="0" fill="#f6dcc4" stroke="#c9661a" stroke-width="1.6"/>
+<text x="151.0" y="186.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">1</text>
+<rect x="174.0" y="166.0" width="22.0" height="30.0" rx="0" fill="#f6dcc4" stroke="#c9661a" stroke-width="1.6"/>
+<text x="185.0" y="186.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">1</text>
+<text x="30.0" y="238.0" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#000000">Each 100 = 99 + 1 and each 10 = 9 + 1. The blue parts are multiples of 9.</text>
+<text x="30.0" y="262.0" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#c9661a">Left-over ones: 3 + 5 + 2 = 10 = 9 + 1, so 352 is 1 more than a multiple of 9.</text>
+<text x="30.0" y="290.0" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#1f3b73">This is why we only need the digit sum: 3 + 5 + 2.</text>
+</svg>

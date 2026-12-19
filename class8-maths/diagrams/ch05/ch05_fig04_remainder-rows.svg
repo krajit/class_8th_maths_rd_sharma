@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="790" height="240" viewBox="0 0 790 240" font-family="Arial, Helvetica, sans-serif">
+<title>Twenty-two counters as three rows of six with four left over, and a table of 6k + 4 for k = 0 to 4</title>
+<rect x="0" y="0" width="790" height="240" fill="#ffffff"/>
+<text x="150.0" y="32.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">22 counters in rows of 6</text>
+<circle cx="70.0" cy="70.0" r="8" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="100.0" cy="70.0" r="8" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="130.0" cy="70.0" r="8" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="160.0" cy="70.0" r="8" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="190.0" cy="70.0" r="8" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="220.0" cy="70.0" r="8" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="70.0" cy="100.0" r="8" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="100.0" cy="100.0" r="8" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="130.0" cy="100.0" r="8" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="160.0" cy="100.0" r="8" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="190.0" cy="100.0" r="8" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="220.0" cy="100.0" r="8" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="70.0" cy="130.0" r="8" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="100.0" cy="130.0" r="8" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="130.0" cy="130.0" r="8" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="160.0" cy="130.0" r="8" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="190.0" cy="130.0" r="8" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="220.0" cy="130.0" r="8" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="70.0" cy="160.0" r="8" fill="#c9661a" stroke="#c9661a" stroke-width="1.5"/>
+<circle cx="100.0" cy="160.0" r="8" fill="#c9661a" stroke="#c9661a" stroke-width="1.5"/>
+<circle cx="130.0" cy="160.0" r="8" fill="#c9661a" stroke="#c9661a" stroke-width="1.5"/>
+<circle cx="160.0" cy="160.0" r="8" fill="#c9661a" stroke="#c9661a" stroke-width="1.5"/>
+<text x="254.0" y="100.0" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#1f3b73">3 full rows</text>
+<text x="194.0" y="165.0" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#c9661a">4 left over</text>
+<text x="150.0" y="210.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">22 = 6 × 3 + 4</text>
+<line x1="380.0" y1="20.0" x2="380.0" y2="230.0" stroke="#6b6b6b" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="590.0" y="32.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">Numbers of the form 6k + 4</text>
+<text x="440.0" y="75.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">k</text>
+<text x="440.0" y="125.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">6k + 4</text>
+<text x="506.0" y="75.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">0</text>
+<text x="506.0" y="125.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1a2b6d">4</text>
+<text x="566.0" y="75.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">1</text>
+<text x="566.0" y="125.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1a2b6d">10</text>
+<text x="626.0" y="75.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">2</text>
+<text x="626.0" y="125.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1a2b6d">16</text>
+<text x="686.0" y="75.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">3</text>
+<text x="686.0" y="125.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">22</text>
+<text x="746.0" y="75.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">4</text>
+<text x="746.0" y="125.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1a2b6d">28</text>
+<line x1="404.0" y1="95.0" x2="772.0" y2="95.0" stroke="#1a2b6d" stroke-width="1.4" />
+<text x="590.0" y="175.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">Each is 4 more than a multiple of 6,</text>
+<text x="590.0" y="197.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">so each leaves remainder 4 when divided by 6.</text>
+</svg>

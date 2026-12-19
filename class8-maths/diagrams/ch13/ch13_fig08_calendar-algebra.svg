@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="528" height="245" viewBox="0 0 528 245" font-family="Arial, Helvetica, sans-serif">
+<title>Calendar blocks in algebra: 2 by 2 block a, a + 1, a + 7, a + 8 with sum 4a + 16; 3 by 3 block around centre c with sum 9c</title>
+<rect x="0" y="0" width="528" height="245" fill="#ffffff"/>
+<text x="106.0" y="22.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">2 × 2 block</text>
+<rect x="30.0" y="40.0" width="76.0" height="53.2" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="1.8"/>
+<text x="68.0" y="66.6" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">a</text>
+<rect x="106.0" y="40.0" width="76.0" height="53.2" fill="#ffffff" stroke="#1a2b6d" stroke-width="1.8"/>
+<text x="144.0" y="66.6" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">a + 1</text>
+<rect x="30.0" y="93.2" width="76.0" height="53.2" fill="#ffffff" stroke="#1a2b6d" stroke-width="1.8"/>
+<text x="68.0" y="119.8" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">a + 7</text>
+<rect x="106.0" y="93.2" width="76.0" height="53.2" fill="#ffffff" stroke="#1a2b6d" stroke-width="1.8"/>
+<text x="144.0" y="119.8" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">a + 8</text>
+<text x="106.0" y="170.4" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">sum = 4a + 16</text>
+<text x="384.0" y="22.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">3 × 3 block</text>
+<rect x="270.0" y="40.0" width="76.0" height="53.2" fill="#ffffff" stroke="#1a2b6d" stroke-width="1.8"/>
+<text x="308.0" y="66.6" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">c − 8</text>
+<rect x="346.0" y="40.0" width="76.0" height="53.2" fill="#ffffff" stroke="#1a2b6d" stroke-width="1.8"/>
+<text x="384.0" y="66.6" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">c − 7</text>
+<rect x="422.0" y="40.0" width="76.0" height="53.2" fill="#ffffff" stroke="#1a2b6d" stroke-width="1.8"/>
+<text x="460.0" y="66.6" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">c − 6</text>
+<rect x="270.0" y="93.2" width="76.0" height="53.2" fill="#ffffff" stroke="#1a2b6d" stroke-width="1.8"/>
+<text x="308.0" y="119.8" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">c − 1</text>
+<rect x="346.0" y="93.2" width="76.0" height="53.2" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="1.8"/>
+<text x="384.0" y="119.8" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">c</text>
+<rect x="422.0" y="93.2" width="76.0" height="53.2" fill="#ffffff" stroke="#1a2b6d" stroke-width="1.8"/>
+<text x="460.0" y="119.8" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">c + 1</text>
+<rect x="270.0" y="146.4" width="76.0" height="53.2" fill="#ffffff" stroke="#1a2b6d" stroke-width="1.8"/>
+<text x="308.0" y="173.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">c + 6</text>
+<rect x="346.0" y="146.4" width="76.0" height="53.2" fill="#ffffff" stroke="#1a2b6d" stroke-width="1.8"/>
+<text x="384.0" y="173.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">c + 7</text>
+<rect x="422.0" y="146.4" width="76.0" height="53.2" fill="#ffffff" stroke="#1a2b6d" stroke-width="1.8"/>
+<text x="460.0" y="173.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">c + 8</text>
+<text x="384.0" y="223.6" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">sum = 9c</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="210" viewBox="0 0 680 210" font-family="Arial, Helvetica, sans-serif">
+<title>A bar for 24 acres cut into 12 equal parts of 2 acres. Wheat takes 5 parts (10 acres), mustard 4 parts (8 acres) and gram 3 parts (6 acres).</title>
+<rect x="0" y="0" width="680" height="210" fill="#ffffff"/>
+<line x1="40.0" y1="60.0" x2="640.0" y2="60.0" stroke="#1a2b6d" stroke-width="1.5" />
+<line x1="40.0" y1="54.0" x2="40.0" y2="66.0" stroke="#1a2b6d" stroke-width="1.5" />
+<line x1="640.0" y1="54.0" x2="640.0" y2="66.0" stroke="#1a2b6d" stroke-width="1.5" />
+<text x="340.0" y="42.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">24 acres = 12 equal parts, so 1 part = 2 acres</text>
+<rect x="40.0" y="90.0" width="50.0" height="50.0" fill="#f6dcc4" stroke="#c9661a" stroke-width="1.5"/>
+<text x="65.0" y="115.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">2</text>
+<rect x="90.0" y="90.0" width="50.0" height="50.0" fill="#f6dcc4" stroke="#c9661a" stroke-width="1.5"/>
+<text x="115.0" y="115.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">2</text>
+<rect x="140.0" y="90.0" width="50.0" height="50.0" fill="#f6dcc4" stroke="#c9661a" stroke-width="1.5"/>
+<text x="165.0" y="115.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">2</text>
+<rect x="190.0" y="90.0" width="50.0" height="50.0" fill="#f6dcc4" stroke="#c9661a" stroke-width="1.5"/>
+<text x="215.0" y="115.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">2</text>
+<rect x="240.0" y="90.0" width="50.0" height="50.0" fill="#f6dcc4" stroke="#c9661a" stroke-width="1.5"/>
+<text x="265.0" y="115.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">2</text>
+<text x="165.0" y="164.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">wheat: 5 parts</text>
+<text x="165.0" y="186.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">= 10 acres</text>
+<rect x="290.0" y="90.0" width="50.0" height="50.0" fill="#f3e6b3" stroke="#8a6d00" stroke-width="1.5"/>
+<text x="315.0" y="115.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#8a6d00">2</text>
+<rect x="340.0" y="90.0" width="50.0" height="50.0" fill="#f3e6b3" stroke="#8a6d00" stroke-width="1.5"/>
+<text x="365.0" y="115.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#8a6d00">2</text>
+<rect x="390.0" y="90.0" width="50.0" height="50.0" fill="#f3e6b3" stroke="#8a6d00" stroke-width="1.5"/>
+<text x="415.0" y="115.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#8a6d00">2</text>
+<rect x="440.0" y="90.0" width="50.0" height="50.0" fill="#f3e6b3" stroke="#8a6d00" stroke-width="1.5"/>
+<text x="465.0" y="115.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#8a6d00">2</text>
+<text x="390.0" y="164.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#8a6d00">mustard: 4 parts</text>
+<text x="390.0" y="186.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#8a6d00">= 8 acres</text>
+<rect x="490.0" y="90.0" width="50.0" height="50.0" fill="#e2efd9" stroke="#3f6b2a" stroke-width="1.5"/>
+<text x="515.0" y="115.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#3f6b2a">2</text>
+<rect x="540.0" y="90.0" width="50.0" height="50.0" fill="#e2efd9" stroke="#3f6b2a" stroke-width="1.5"/>
+<text x="565.0" y="115.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#3f6b2a">2</text>
+<rect x="590.0" y="90.0" width="50.0" height="50.0" fill="#e2efd9" stroke="#3f6b2a" stroke-width="1.5"/>
+<text x="615.0" y="115.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#3f6b2a">2</text>
+<text x="565.0" y="164.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#3f6b2a">gram: 3 parts</text>
+<text x="565.0" y="186.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#3f6b2a">= 6 acres</text>
+</svg>

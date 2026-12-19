@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="648" height="172" viewBox="0 0 648 172" font-family="Arial, Helvetica, sans-serif">
+<title>Flow of three rounds: 35, 70, 30, 60, 20, 40, 0 with forward steps times 2 and minus 40, and backward steps plus 40 and divide by 2</title>
+<rect x="0" y="0" width="648" height="172" fill="#ffffff"/>
+<text x="20.0" y="22.0" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#c9661a">Forward: double, then pay ₹40 (three rounds)</text>
+<rect x="20.0" y="60.0" width="56.0" height="40.0" fill="#e2efd9" stroke="#1a2b6d" stroke-width="2"/>
+<text x="48.0" y="80.0" font-size="17" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">35</text>
+<line x1="79.0" y1="70.0" x2="109.0" y2="70.0" stroke="#c9661a" stroke-width="2" />
+<polygon points="109.0,70.0 100.0,65.5 100.0,74.5" fill="#c9661a"/>
+<text x="94.0" y="54.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#c9661a">× 2</text>
+<line x1="109.0" y1="90.0" x2="79.0" y2="90.0" stroke="#1f3b73" stroke-width="2" />
+<polygon points="79.0,90.0 88.0,94.5 88.0,85.5" fill="#1f3b73"/>
+<text x="94.0" y="118.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#1f3b73">÷ 2</text>
+<rect x="112.0" y="60.0" width="56.0" height="40.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="2"/>
+<text x="140.0" y="80.0" font-size="17" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">70</text>
+<line x1="171.0" y1="70.0" x2="201.0" y2="70.0" stroke="#c9661a" stroke-width="2" />
+<polygon points="201.0,70.0 192.0,65.5 192.0,74.5" fill="#c9661a"/>
+<text x="186.0" y="54.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#c9661a">− 40</text>
+<line x1="201.0" y1="90.0" x2="171.0" y2="90.0" stroke="#1f3b73" stroke-width="2" />
+<polygon points="171.0,90.0 180.0,94.5 180.0,85.5" fill="#1f3b73"/>
+<text x="186.0" y="118.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#1f3b73">+ 40</text>
+<rect x="204.0" y="60.0" width="56.0" height="40.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="2"/>
+<text x="232.0" y="80.0" font-size="17" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">30</text>
+<line x1="263.0" y1="70.0" x2="293.0" y2="70.0" stroke="#c9661a" stroke-width="2" />
+<polygon points="293.0,70.0 284.0,65.5 284.0,74.5" fill="#c9661a"/>
+<text x="278.0" y="54.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#c9661a">× 2</text>
+<line x1="293.0" y1="90.0" x2="263.0" y2="90.0" stroke="#1f3b73" stroke-width="2" />
+<polygon points="263.0,90.0 272.0,94.5 272.0,85.5" fill="#1f3b73"/>
+<text x="278.0" y="118.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#1f3b73">÷ 2</text>
+<rect x="296.0" y="60.0" width="56.0" height="40.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="2"/>
+<text x="324.0" y="80.0" font-size="17" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">60</text>
+<line x1="355.0" y1="70.0" x2="385.0" y2="70.0" stroke="#c9661a" stroke-width="2" />
+<polygon points="385.0,70.0 376.0,65.5 376.0,74.5" fill="#c9661a"/>
+<text x="370.0" y="54.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#c9661a">− 40</text>
+<line x1="385.0" y1="90.0" x2="355.0" y2="90.0" stroke="#1f3b73" stroke-width="2" />
+<polygon points="355.0,90.0 364.0,94.5 364.0,85.5" fill="#1f3b73"/>
+<text x="370.0" y="118.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#1f3b73">+ 40</text>
+<rect x="388.0" y="60.0" width="56.0" height="40.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="2"/>
+<text x="416.0" y="80.0" font-size="17" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">20</text>
+<line x1="447.0" y1="70.0" x2="477.0" y2="70.0" stroke="#c9661a" stroke-width="2" />
+<polygon points="477.0,70.0 468.0,65.5 468.0,74.5" fill="#c9661a"/>
+<text x="462.0" y="54.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#c9661a">× 2</text>
+<line x1="477.0" y1="90.0" x2="447.0" y2="90.0" stroke="#1f3b73" stroke-width="2" />
+<polygon points="447.0,90.0 456.0,94.5 456.0,85.5" fill="#1f3b73"/>
+<text x="462.0" y="118.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#1f3b73">÷ 2</text>
+<rect x="480.0" y="60.0" width="56.0" height="40.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="2"/>
+<text x="508.0" y="80.0" font-size="17" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">40</text>
+<line x1="539.0" y1="70.0" x2="569.0" y2="70.0" stroke="#c9661a" stroke-width="2" />
+<polygon points="569.0,70.0 560.0,65.5 560.0,74.5" fill="#c9661a"/>
+<text x="554.0" y="54.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#c9661a">− 40</text>
+<line x1="569.0" y1="90.0" x2="539.0" y2="90.0" stroke="#1f3b73" stroke-width="2" />
+<polygon points="539.0,90.0 548.0,94.5 548.0,85.5" fill="#1f3b73"/>
+<text x="554.0" y="118.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#1f3b73">+ 40</text>
+<rect x="572.0" y="60.0" width="56.0" height="40.0" fill="#e2efd9" stroke="#1a2b6d" stroke-width="2"/>
+<text x="600.0" y="80.0" font-size="17" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">0</text>
+<text x="628.0" y="152.0" font-size="15" text-anchor="end" dominant-baseline="central" font-weight="bold" fill="#1f3b73">Backward: + ₹40, then halve (undo in reverse order)</text>
+</svg>

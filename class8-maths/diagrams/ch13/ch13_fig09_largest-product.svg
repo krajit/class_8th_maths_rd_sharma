@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="770" height="192" viewBox="0 0 770 192" font-family="Arial, Helvetica, sans-serif">
+<title>The six ways to place 4, 6 and 8 in two boxes times one box, grouped by multiplier; the largest is 64 times 8 = 512</title>
+<rect x="0" y="0" width="770" height="192" fill="#ffffff"/>
+<text x="130.0" y="24.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">Multiplier 8</text>
+<rect x="20.0" y="46.0" width="34.0" height="34.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="2"/>
+<text x="37.0" y="63.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">4</text>
+<rect x="54.0" y="46.0" width="34.0" height="34.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="2"/>
+<text x="71.0" y="63.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">6</text>
+<text x="104.0" y="63.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">×</text>
+<rect x="120.0" y="46.0" width="34.0" height="34.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="2"/>
+<text x="137.0" y="63.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">8</text>
+<text x="162.0" y="63.0" font-size="18" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#000000">= 368</text>
+<rect x="20.0" y="102.0" width="34.0" height="34.0" fill="#e2efd9" stroke="#1a2b6d" stroke-width="2"/>
+<text x="37.0" y="119.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">6</text>
+<rect x="54.0" y="102.0" width="34.0" height="34.0" fill="#e2efd9" stroke="#1a2b6d" stroke-width="2"/>
+<text x="71.0" y="119.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">4</text>
+<text x="104.0" y="119.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">×</text>
+<rect x="120.0" y="102.0" width="34.0" height="34.0" fill="#e2efd9" stroke="#1a2b6d" stroke-width="2"/>
+<text x="137.0" y="119.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">8</text>
+<text x="162.0" y="119.0" font-size="18" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#000000">= 512</text>
+<text x="380.0" y="24.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">Multiplier 6</text>
+<rect x="270.0" y="46.0" width="34.0" height="34.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="2"/>
+<text x="287.0" y="63.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">4</text>
+<rect x="304.0" y="46.0" width="34.0" height="34.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="2"/>
+<text x="321.0" y="63.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">8</text>
+<text x="354.0" y="63.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">×</text>
+<rect x="370.0" y="46.0" width="34.0" height="34.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="2"/>
+<text x="387.0" y="63.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">6</text>
+<text x="412.0" y="63.0" font-size="18" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#000000">= 288</text>
+<rect x="270.0" y="102.0" width="34.0" height="34.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="2"/>
+<text x="287.0" y="119.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">8</text>
+<rect x="304.0" y="102.0" width="34.0" height="34.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="2"/>
+<text x="321.0" y="119.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">4</text>
+<text x="354.0" y="119.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">×</text>
+<rect x="370.0" y="102.0" width="34.0" height="34.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="2"/>
+<text x="387.0" y="119.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">6</text>
+<text x="412.0" y="119.0" font-size="18" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#000000">= 504</text>
+<text x="630.0" y="24.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">Multiplier 4</text>
+<rect x="520.0" y="46.0" width="34.0" height="34.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="2"/>
+<text x="537.0" y="63.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">6</text>
+<rect x="554.0" y="46.0" width="34.0" height="34.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="2"/>
+<text x="571.0" y="63.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">8</text>
+<text x="604.0" y="63.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">×</text>
+<rect x="620.0" y="46.0" width="34.0" height="34.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="2"/>
+<text x="637.0" y="63.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">4</text>
+<text x="662.0" y="63.0" font-size="18" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#000000">= 272</text>
+<rect x="520.0" y="102.0" width="34.0" height="34.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="2"/>
+<text x="537.0" y="119.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">8</text>
+<rect x="554.0" y="102.0" width="34.0" height="34.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="2"/>
+<text x="571.0" y="119.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">6</text>
+<text x="604.0" y="119.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">×</text>
+<rect x="620.0" y="102.0" width="34.0" height="34.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="2"/>
+<text x="637.0" y="119.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">4</text>
+<text x="662.0" y="119.0" font-size="18" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#000000">= 344</text>
+<text x="380.0" y="172.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">Largest: 64 × 8 = 512</text>
+</svg>

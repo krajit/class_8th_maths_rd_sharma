@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="818" height="310" viewBox="0 0 818 310" font-family="Arial, Helvetica, sans-serif">
+<title>Triangle with base 14 cm and height 9 cm cut along the line PQ joining the midpoints of two sides and along the height; the two top pieces turn down to make a 14 cm by 4.5 cm rectangle</title>
+<rect x="0" y="0" width="818" height="310" fill="#ffffff"/>
+<polygon points="40.0,270.0 348.0,270.0 249.0,171.0 95.0,171.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="95.0,171.0 150.0,171.0 150.0,72.0" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="150.0,171.0 249.0,171.0 150.0,72.0" fill="#e2efd9" stroke="#1a2b6d" stroke-width="2" stroke-linejoin="round"/>
+<text x="132.4" y="138.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">1</text>
+<text x="178.6" y="138.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">2</text>
+<text x="30.0" y="282.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">B</text>
+<text x="358.0" y="282.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">C</text>
+<text x="150.0" y="60.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">A</text>
+<text x="83.0" y="171.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">P</text>
+<text x="261.0" y="171.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">Q</text>
+<text x="194.0" y="288.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">14 cm</text>
+<text x="194.0" y="36.8" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">Cut along PQ and the height</text>
+<polygon points="420.0,270.0 728.0,270.0 629.0,171.0 475.0,171.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="420.0,270.0 420.0,171.0 475.0,171.0" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="728.0,270.0 728.0,171.0 629.0,171.0" fill="#e2efd9" stroke="#1a2b6d" stroke-width="2" stroke-linejoin="round"/>
+<text x="437.6" y="199.6" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">1</text>
+<text x="710.4" y="199.6" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">2</text>
+<text x="574.0" y="288.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">14 cm</text>
+<text x="736.0" y="220.5" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#000000">4.5 cm</text>
+<text x="574.0" y="36.8" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">Turn pieces 1 and 2 down</text>
+</svg>

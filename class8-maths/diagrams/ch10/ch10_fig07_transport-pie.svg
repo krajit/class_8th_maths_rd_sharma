@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="390" viewBox="0 0 520 390" font-family="Arial, Helvetica, sans-serif">
+<title>Pie chart of how children come to school: walk 99 degrees, bus 135 degrees, cycle 81 degrees, car 45 degrees.</title>
+<rect x="0" y="0" width="520" height="390" fill="#ffffff"/>
+<path d="M 260.0 210.0 L 400.0 210.0 A 140 140 0 0 0 238.1 71.7 Z" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="2"/>
+<text x="316.4" y="144.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">99°</text>
+<text x="362.6" y="89.9" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#1f3b73">Walk</text>
+<path d="M 260.0 210.0 L 238.1 71.7 A 140 140 0 0 0 177.7 323.3 Z" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="2"/>
+<text x="175.6" y="189.7" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">135°</text>
+<text x="106.4" y="173.1" font-size="15" text-anchor="end" dominant-baseline="central" font-weight="bold" fill="#1f3b73">Bus</text>
+<path d="M 260.0 210.0 L 177.7 323.3 A 140 140 0 0 0 359.0 309.0 Z" fill="#e2efd9" stroke="#1a2b6d" stroke-width="2"/>
+<text x="266.8" y="296.5" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">81°</text>
+<text x="272.4" y="367.5" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">Cycle</text>
+<path d="M 260.0 210.0 L 359.0 309.0 A 140 140 0 0 0 400.0 210.0 Z" fill="#ece3f3" stroke="#1a2b6d" stroke-width="2"/>
+<text x="340.2" y="243.2" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">45°</text>
+<text x="406.0" y="270.5" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#1f3b73">Car</text>
+<text x="260.0" y="30.0" font-size="17" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">How children come to school</text>
+</svg>

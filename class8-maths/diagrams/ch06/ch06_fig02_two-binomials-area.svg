@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="344" viewBox="0 0 460 344" font-family="Arial, Helvetica, sans-serif">
+<title>Rectangle of sides a + b and c + d split into four parts ac, ad, bc and bd</title>
+<rect x="0" y="0" width="460" height="344" fill="#ffffff"/>
+<rect x="80.0" y="60.0" width="240.0" height="160.0" fill="#dbe6f5" stroke="#1f3b73" stroke-width="2"/>
+<text x="200.0" y="146.0" font-size="17" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">ac</text>
+<rect x="320.0" y="60.0" width="100.0" height="160.0" fill="#f6dcc4" stroke="#c9661a" stroke-width="2"/>
+<text x="370.0" y="146.0" font-size="17" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">ad</text>
+<rect x="80.0" y="220.0" width="240.0" height="64.0" fill="#e2efd9" stroke="#3f6b2a" stroke-width="2"/>
+<text x="200.0" y="258.0" font-size="17" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#3f6b2a">bc</text>
+<rect x="320.0" y="220.0" width="100.0" height="64.0" fill="#ece3f3" stroke="#5b3a7a" stroke-width="2"/>
+<text x="370.0" y="258.0" font-size="17" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#5b3a7a">bd</text>
+<line x1="80.0" y1="46.0" x2="320.0" y2="46.0" stroke="#1a2b6d" stroke-width="1.3" />
+<line x1="80.0" y1="41.0" x2="80.0" y2="51.0" stroke="#1a2b6d" stroke-width="1.3" />
+<line x1="320.0" y1="41.0" x2="320.0" y2="51.0" stroke="#1a2b6d" stroke-width="1.3" />
+<text x="200.0" y="34.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1a2b6d">c</text>
+<line x1="320.0" y1="46.0" x2="420.0" y2="46.0" stroke="#1a2b6d" stroke-width="1.3" />
+<line x1="320.0" y1="41.0" x2="320.0" y2="51.0" stroke="#1a2b6d" stroke-width="1.3" />
+<line x1="420.0" y1="41.0" x2="420.0" y2="51.0" stroke="#1a2b6d" stroke-width="1.3" />
+<text x="370.0" y="34.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1a2b6d">d</text>
+<line x1="66.0" y1="60.0" x2="66.0" y2="220.0" stroke="#1a2b6d" stroke-width="1.3" />
+<line x1="61.0" y1="60.0" x2="71.0" y2="60.0" stroke="#1a2b6d" stroke-width="1.3" />
+<line x1="61.0" y1="220.0" x2="71.0" y2="220.0" stroke="#1a2b6d" stroke-width="1.3" />
+<text x="56.0" y="146.0" font-size="16" text-anchor="end" dominant-baseline="central" font-weight="bold" fill="#1a2b6d">a</text>
+<line x1="66.0" y1="220.0" x2="66.0" y2="284.0" stroke="#1a2b6d" stroke-width="1.3" />
+<line x1="61.0" y1="220.0" x2="71.0" y2="220.0" stroke="#1a2b6d" stroke-width="1.3" />
+<line x1="61.0" y1="284.0" x2="71.0" y2="284.0" stroke="#1a2b6d" stroke-width="1.3" />
+<text x="56.0" y="258.0" font-size="16" text-anchor="end" dominant-baseline="central" font-weight="bold" fill="#1a2b6d">b</text>
+<text x="250.0" y="324.0" font-size="17" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">(a + b)(c + d) = ac + ad + bc + bd</text>
+</svg>

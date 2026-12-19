@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="466" height="370" viewBox="0 0 466 370" font-family="Arial, Helvetica, sans-serif">
+<title>Triangle ABC with AB 13 cm, BC 14 cm, CA 15 cm; height AD 12 cm to BC, and the unknown height BE to CA</title>
+<rect x="0" y="0" width="466" height="370" fill="#ffffff"/>
+<polygon points="50.0,330.0 386.0,330.0 170.0,42.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="2.2" stroke-linejoin="round"/>
+<line x1="170.0" y1="42.0" x2="170.0" y2="330.0" stroke="#c9661a" stroke-width="1.8" stroke-dasharray="6 5"/>
+<polygon points="180.8,330.0 180.8,319.2 170.0,319.2" fill="none" stroke="#1a2b6d" stroke-width="1.4" stroke-linejoin="round"/>
+<line x1="50.0" y1="330.0" x2="265.0" y2="168.7" stroke="#3f6b2a" stroke-width="1.8" stroke-dasharray="6 5"/>
+<polygon points="258.6,160.1 249.9,166.6 256.4,175.2" fill="none" stroke="#1a2b6d" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="170.0" y="30.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">A</text>
+<text x="38.0" y="338.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">B</text>
+<text x="398.0" y="338.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">C</text>
+<text x="170.0" y="346.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">D</text>
+<text x="277.0" y="164.7" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">E</text>
+<text x="278.0" y="348.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">14 cm</text>
+<text x="98.0" y="176.4" font-size="15" text-anchor="end" dominant-baseline="central" font-weight="normal" fill="#000000">13 cm</text>
+<text x="297.2" y="178.8" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#000000">15 cm</text>
+<text x="174.8" y="296.4" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#c9661a">12 cm</text>
+<text x="194.0" y="212.4" font-size="17" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#3f6b2a">?</text>
+</svg>

@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="280" viewBox="0 0 800 280" font-family="Arial, Helvetica, sans-serif">
+<title>Sixteen counters (two rows of six plus four) and twenty-three counters (three rows of six plus five) combine into six rows of six plus three</title>
+<rect x="0" y="0" width="800" height="280" fill="#ffffff"/>
+<text x="95.0" y="30.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">16 = 6 × 2 + 4</text>
+<circle cx="40.0" cy="60.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="62.0" cy="60.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="84.0" cy="60.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="106.0" cy="60.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="128.0" cy="60.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="150.0" cy="60.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="40.0" cy="82.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="62.0" cy="82.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="84.0" cy="82.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="106.0" cy="82.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="128.0" cy="82.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="150.0" cy="82.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="40.0" cy="104.0" r="7" fill="#c9661a" stroke="#c9661a" stroke-width="1.5"/>
+<circle cx="62.0" cy="104.0" r="7" fill="#c9661a" stroke="#c9661a" stroke-width="1.5"/>
+<circle cx="84.0" cy="104.0" r="7" fill="#c9661a" stroke="#c9661a" stroke-width="1.5"/>
+<circle cx="106.0" cy="104.0" r="7" fill="#c9661a" stroke="#c9661a" stroke-width="1.5"/>
+<text x="205.0" y="120.0" font-size="28" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">+</text>
+<text x="320.0" y="30.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">23 = 6 × 3 + 5</text>
+<circle cx="265.0" cy="60.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="287.0" cy="60.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="309.0" cy="60.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="331.0" cy="60.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="353.0" cy="60.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="375.0" cy="60.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="265.0" cy="82.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="287.0" cy="82.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="309.0" cy="82.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="331.0" cy="82.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="353.0" cy="82.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="375.0" cy="82.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="265.0" cy="104.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="287.0" cy="104.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="309.0" cy="104.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="331.0" cy="104.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="353.0" cy="104.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="375.0" cy="104.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="265.0" cy="126.0" r="7" fill="#c9661a" stroke="#c9661a" stroke-width="1.5"/>
+<circle cx="287.0" cy="126.0" r="7" fill="#c9661a" stroke="#c9661a" stroke-width="1.5"/>
+<circle cx="309.0" cy="126.0" r="7" fill="#c9661a" stroke="#c9661a" stroke-width="1.5"/>
+<circle cx="331.0" cy="126.0" r="7" fill="#c9661a" stroke="#c9661a" stroke-width="1.5"/>
+<circle cx="353.0" cy="126.0" r="7" fill="#c9661a" stroke="#c9661a" stroke-width="1.5"/>
+<text x="430.0" y="120.0" font-size="28" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">=</text>
+<text x="570.0" y="30.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">39 = 6 × 6 + 3</text>
+<circle cx="490.0" cy="60.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="512.0" cy="60.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="534.0" cy="60.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="556.0" cy="60.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="578.0" cy="60.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="600.0" cy="60.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="490.0" cy="82.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="512.0" cy="82.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="534.0" cy="82.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="556.0" cy="82.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="578.0" cy="82.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="600.0" cy="82.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="490.0" cy="104.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="512.0" cy="104.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="534.0" cy="104.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="556.0" cy="104.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="578.0" cy="104.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="600.0" cy="104.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="490.0" cy="126.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="512.0" cy="126.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="534.0" cy="126.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="556.0" cy="126.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="578.0" cy="126.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="600.0" cy="126.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="490.0" cy="148.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="512.0" cy="148.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="534.0" cy="148.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="556.0" cy="148.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="578.0" cy="148.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="600.0" cy="148.0" r="7" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="490.0" cy="170.0" r="7" fill="#c9661a" stroke="#c9661a" stroke-width="1.5"/>
+<circle cx="512.0" cy="170.0" r="7" fill="#c9661a" stroke="#c9661a" stroke-width="1.5"/>
+<circle cx="534.0" cy="170.0" r="7" fill="#c9661a" stroke="#c9661a" stroke-width="1.5"/>
+<circle cx="556.0" cy="170.0" r="7" fill="#c9661a" stroke="#c9661a" stroke-width="1.5"/>
+<circle cx="578.0" cy="170.0" r="7" fill="#c9661a" stroke="#c9661a" stroke-width="1.5"/>
+<circle cx="600.0" cy="170.0" r="7" fill="#c9661a" stroke="#c9661a" stroke-width="1.5"/>
+<circle cx="490.0" cy="192.0" r="7" fill="#c9661a" stroke="#c9661a" stroke-width="1.5"/>
+<circle cx="512.0" cy="192.0" r="7" fill="#c9661a" stroke="#c9661a" stroke-width="1.5"/>
+<circle cx="534.0" cy="192.0" r="7" fill="#c9661a" stroke="#c9661a" stroke-width="1.5"/>
+<rect x="479.0" y="159.0" width="132.0" height="22.0" rx="10" fill="none" stroke="#c9661a" stroke-width="1.4"/>
+<text x="630.0" y="175.0" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#c9661a">new row</text>
+<text x="564.0" y="197.0" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#c9661a">remainder 3</text>
+<text x="400.0" y="255.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">The left-overs add: 4 + 5 = 9 = 6 + 3. So 16 + 23 leaves remainder 3.</text>
+</svg>

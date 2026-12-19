@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="670" height="430" viewBox="0 0 670 430" font-family="Arial, Helvetica, sans-serif">
+<title>An isosceles right triangle with equal sides a and hypotenuse c. The square on a leg (area a squared) is 2 triangles; the square on the hypotenuse is 4 triangles, so c squared = 2 a squared.</title>
+<rect x="0" y="0" width="670" height="430" fill="#ffffff"/>
+<rect x="110.0" y="280.0" width="120.0" height="120.0" fill="#dbe6f5" stroke="#1f3b73" stroke-width="2"/>
+<line x1="110.0" y1="400.0" x2="230.0" y2="280.0" stroke="#1f3b73" stroke-width="1.5" />
+<polygon points="230.0,280.0 350.0,160.0 230.0,40.0 110.0,160.0" fill="#f6dcc4" stroke="#c9661a" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="230.0" y1="280.0" x2="230.0" y2="40.0" stroke="#c9661a" stroke-width="1.5" />
+<line x1="350.0" y1="160.0" x2="110.0" y2="160.0" stroke="#c9661a" stroke-width="1.5" />
+<polygon points="110.0,280.0 230.0,280.0 110.0,160.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="124.0,280.0 124.0,266.0 110.0,266.0" fill="none" stroke="#1a2b6d" stroke-width="1.5"/>
+<text x="92.0" y="220.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1a2b6d">a</text>
+<text x="170.0" y="262.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1a2b6d">a</text>
+<text x="181.3" y="208.7" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">c</text>
+<text x="246.0" y="340.0" font-size="18" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#1f3b73">a²</text>
+<text x="340.0" y="88.0" font-size="18" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#c9661a">c² = 2a²</text>
+<text x="370.0" y="320.0" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#1f3b73">leg square: 2 triangles</text>
+<text x="370.0" y="344.0" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#c9661a">hypotenuse square: 4 triangles</text>
+</svg>

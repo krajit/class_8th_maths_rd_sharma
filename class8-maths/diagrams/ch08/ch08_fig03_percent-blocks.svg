@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="718" height="255" viewBox="0 0 718 255" font-family="Arial, Helvetica, sans-serif">
+<title>A bar for 640 split into ten blocks of 64 (10% each). Three blocks (30% = 192) and half a block (5% = 32) are shaded: 35% of 640 = 224</title>
+<rect x="0" y="0" width="718" height="255" fill="#ffffff"/>
+<line x1="60.0" y1="56.0" x2="668.0" y2="56.0" stroke="#1a2b6d" stroke-width="1.3" />
+<line x1="60.0" y1="51.0" x2="60.0" y2="61.0" stroke="#1a2b6d" stroke-width="1.3" />
+<line x1="668.0" y1="51.0" x2="668.0" y2="61.0" stroke="#1a2b6d" stroke-width="1.3" />
+<text x="364.0" y="44.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1a2b6d">100% = 640</text>
+<rect x="60.0" y="70.0" width="60.8" height="46.0" fill="#dbe6f5" stroke="#1f3b73" stroke-width="1.5"/>
+<text x="90.4" y="99.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">64</text>
+<rect x="120.8" y="70.0" width="60.8" height="46.0" fill="#dbe6f5" stroke="#1f3b73" stroke-width="1.5"/>
+<text x="151.2" y="99.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">64</text>
+<rect x="181.6" y="70.0" width="60.8" height="46.0" fill="#dbe6f5" stroke="#1f3b73" stroke-width="1.5"/>
+<text x="212.0" y="99.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">64</text>
+<rect x="242.4" y="70.0" width="60.8" height="46.0" fill="#ffffff" stroke="#1f3b73" stroke-width="1.5"/>
+<rect x="303.2" y="70.0" width="60.8" height="46.0" fill="#ffffff" stroke="#1f3b73" stroke-width="1.5"/>
+<text x="333.6" y="99.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#6b6b6b">64</text>
+<rect x="364.0" y="70.0" width="60.8" height="46.0" fill="#ffffff" stroke="#1f3b73" stroke-width="1.5"/>
+<text x="394.4" y="99.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#6b6b6b">64</text>
+<rect x="424.8" y="70.0" width="60.8" height="46.0" fill="#ffffff" stroke="#1f3b73" stroke-width="1.5"/>
+<text x="455.2" y="99.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#6b6b6b">64</text>
+<rect x="485.6" y="70.0" width="60.8" height="46.0" fill="#ffffff" stroke="#1f3b73" stroke-width="1.5"/>
+<text x="516.0" y="99.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#6b6b6b">64</text>
+<rect x="546.4" y="70.0" width="60.8" height="46.0" fill="#ffffff" stroke="#1f3b73" stroke-width="1.5"/>
+<text x="576.8" y="99.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#6b6b6b">64</text>
+<rect x="607.2" y="70.0" width="60.8" height="46.0" fill="#ffffff" stroke="#1f3b73" stroke-width="1.5"/>
+<text x="637.6" y="99.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#6b6b6b">64</text>
+<rect x="242.4" y="70.0" width="30.4" height="46.0" fill="#f6dcc4" stroke="#c9661a" stroke-width="1.5"/>
+<text x="257.6" y="99.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">32</text>
+<line x1="60.0" y1="140.0" x2="242.4" y2="140.0" stroke="#1f3b73" stroke-width="1.3" />
+<line x1="60.0" y1="135.0" x2="60.0" y2="145.0" stroke="#1f3b73" stroke-width="1.3" />
+<line x1="242.4" y1="135.0" x2="242.4" y2="145.0" stroke="#1f3b73" stroke-width="1.3" />
+<text x="151.2" y="160.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">30% = 3 × 64 = 192</text>
+<text x="257.6" y="190.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">5% = 32</text>
+<text x="364.0" y="230.0" font-size="17" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">35% of 640 = 192 + 32 = 224</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="520" viewBox="0 0 780 520" font-family="Arial, Helvetica, sans-serif">
+<title>Construction of kite ABCD with BD 5 cm, AB and AD 4 cm, CB and CD 6 cm, using arcs from B and D; diagonal AC dashed</title>
+<rect x="0" y="0" width="780" height="520" fill="#ffffff"/>
+<polyline points="270.2,68.0 264.3,61.5 258.1,55.4 251.7,49.5 245.0,43.9 238.1,38.6 230.9,33.6 223.6,28.9 216.0,24.5" fill="none" stroke="#6b6b6b" stroke-width="1.4"/>
+<polyline points="205.8,487.5 215.8,484.3 225.7,480.8 235.4,476.9 245.0,472.7 254.4,468.2 263.7,463.3 272.8,458.2 281.7,452.7" fill="none" stroke="#6b6b6b" stroke-width="1.4"/>
+<polyline points="274.0,24.5 266.4,28.9 259.1,33.6 251.9,38.6 245.0,43.9 238.3,49.5 231.9,55.4 225.7,61.5 219.8,68.0" fill="none" stroke="#6b6b6b" stroke-width="1.4"/>
+<polyline points="208.3,452.7 217.2,458.2 226.3,463.3 235.6,468.2 245.0,472.7 254.6,476.9 264.3,480.8 274.2,484.3 284.2,487.5" fill="none" stroke="#6b6b6b" stroke-width="1.4"/>
+<polygon points="245.0,43.9 120.0,200.0 245.0,472.7 370.0,200.0" fill="#d9f0d9" stroke="#1a2b6d" stroke-width="2.4" stroke-linejoin="round"/>
+<line x1="120.0" y1="200.0" x2="370.0" y2="200.0" stroke="#1a2b6d" stroke-width="2" />
+<line x1="245.0" y1="43.9" x2="245.0" y2="472.7" stroke="#1a2b6d" stroke-width="1.6" stroke-dasharray="7 5"/>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="180.0" y="186.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">5 cm</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="198.1" y="134.4" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">4 cm</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="291.9" y="134.4" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">4 cm</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="164.3" y="344.7" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">6 cm</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="325.7" y="344.7" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">6 cm</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="211.0" y="47.9" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">A</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="100.5" y="195.5" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">B</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="281.0" y="476.7" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">C</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="389.5" y="195.5" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">D</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="470.0" y="140.0" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#000000">1. Draw BD = 5 cm.</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="470.0" y="168.0" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#000000">2. Arcs of radius 4 cm from B and D</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="470.0" y="188.0" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#000000">    meet at A.</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="470.0" y="216.0" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#000000">3. Arcs of radius 6 cm from B and D</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="470.0" y="236.0" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#000000">    meet at C, on the other side.</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="470.0" y="264.0" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#000000">4. Join AB, AD, CB, CD.</text>
+</svg>

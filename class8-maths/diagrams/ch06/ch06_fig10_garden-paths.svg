@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="790" height="360" viewBox="0 0 790 360" font-family="Arial, Helvetica, sans-serif">
+<title>A 30 m by 20 m lawn crossed by two paths 2 m wide, one along its length and one along its width</title>
+<rect x="0" y="0" width="790" height="360" fill="#ffffff"/>
+<rect x="70.0" y="60.0" width="360.0" height="240.0" fill="#e2efd9" stroke="#3f6b2a" stroke-width="2"/>
+<rect x="70.0" y="168.0" width="360.0" height="24.0" fill="#f6dcc4" stroke="#c9661a" stroke-width="1.8"/>
+<rect x="238.0" y="60.0" width="24.0" height="240.0" fill="#f6dcc4" stroke="#c9661a" stroke-width="1.8"/>
+<line x1="70.0" y1="46.0" x2="430.0" y2="46.0" stroke="#1a2b6d" stroke-width="1.3" />
+<line x1="70.0" y1="41.0" x2="70.0" y2="51.0" stroke="#1a2b6d" stroke-width="1.3" />
+<line x1="430.0" y1="41.0" x2="430.0" y2="51.0" stroke="#1a2b6d" stroke-width="1.3" />
+<text x="250.0" y="34.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1a2b6d">30 m</text>
+<line x1="56.0" y1="60.0" x2="56.0" y2="300.0" stroke="#1a2b6d" stroke-width="1.3" />
+<line x1="51.0" y1="60.0" x2="61.0" y2="60.0" stroke="#1a2b6d" stroke-width="1.3" />
+<line x1="51.0" y1="300.0" x2="61.0" y2="300.0" stroke="#1a2b6d" stroke-width="1.3" />
+<text x="46.0" y="186.0" font-size="16" text-anchor="end" dominant-baseline="central" font-weight="bold" fill="#1a2b6d">20 m</text>
+<line x1="444.0" y1="168.0" x2="444.0" y2="192.0" stroke="#1a2b6d" stroke-width="1.3" />
+<line x1="439.0" y1="168.0" x2="449.0" y2="168.0" stroke="#1a2b6d" stroke-width="1.3" />
+<line x1="439.0" y1="192.0" x2="449.0" y2="192.0" stroke="#1a2b6d" stroke-width="1.3" />
+<text x="454.0" y="186.0" font-size="16" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#1a2b6d">2 m</text>
+<line x1="238.0" y1="322.0" x2="262.0" y2="322.0" stroke="#1a2b6d" stroke-width="1.3" />
+<line x1="238.0" y1="317.0" x2="238.0" y2="327.0" stroke="#1a2b6d" stroke-width="1.3" />
+<line x1="262.0" y1="317.0" x2="262.0" y2="327.0" stroke="#1a2b6d" stroke-width="1.3" />
+<text x="250.0" y="342.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1a2b6d">2 m</text>
+<text x="160.0" y="126.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#3f6b2a">lawn</text>
+<text x="500.0" y="100.0" font-size="16" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#1f3b73">Paths, way 1:</text>
+<text x="500.0" y="132.0" font-size="16" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#1a2b6d">30 × 2 + 20 × 2 − 2 × 2 = 96 m²</text>
+<text x="500.0" y="164.0" font-size="16" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#1f3b73">Paths, way 2:</text>
+<text x="500.0" y="196.0" font-size="16" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#1a2b6d">30 × 20 − 28 × 18</text>
+<text x="500.0" y="228.0" font-size="16" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#1a2b6d">= 600 − 504 = 96 m²</text>
+</svg>

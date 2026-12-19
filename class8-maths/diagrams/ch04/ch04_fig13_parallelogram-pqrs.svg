@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="350" viewBox="0 0 560 350" font-family="Arial, Helvetica, sans-serif">
+<title>Parallelogram PQRS with diagonal QS; angle SPQ is 70 degrees and angle PQS is 48 degrees</title>
+<rect x="0" y="0" width="560" height="350" fill="#ffffff"/>
+<polygon points="53.3,300.0 382.1,300.0 476.7,40.0 147.9,40.0" fill="#dce8f8" stroke="#1a2b6d" stroke-width="2.4" stroke-linejoin="round"/>
+<line x1="382.1" y1="300.0" x2="147.9" y2="40.0" stroke="#1a2b6d" stroke-width="2" />
+<polyline points="212.7,306.3 221.7,300.0 212.7,293.7" fill="none" stroke="#1a2b6d" stroke-width="2"/>
+<polyline points="307.3,46.3 316.3,40.0 307.3,33.7" fill="none" stroke="#1a2b6d" stroke-width="2"/>
+<polyline points="103.0,182.0 100.1,171.4 91.1,177.7" fill="none" stroke="#1a2b6d" stroke-width="2"/>
+<polyline points="106.7,171.7 103.9,161.1 94.9,167.4" fill="none" stroke="#1a2b6d" stroke-width="2"/>
+<polyline points="431.7,182.0 428.9,171.4 419.9,177.7" fill="none" stroke="#1a2b6d" stroke-width="2"/>
+<polyline points="435.5,171.7 432.6,161.1 423.6,167.4" fill="none" stroke="#1a2b6d" stroke-width="2"/>
+<polyline points="87.3,300.0 87.2,297.6 87.0,295.1 86.5,292.7 85.9,290.4 85.1,288.0 84.2,285.8 83.1,283.6 81.8,281.5 80.4,279.5 78.9,277.6 77.2,275.8 75.4,274.2 73.5,272.7 71.5,271.3 69.4,270.0 67.2,269.0 64.9,268.1" fill="none" stroke="#c9661a" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="99.2" y="267.9" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">70°</text>
+<polyline points="353.9,268.8 351.8,270.8 349.9,273.0 348.1,275.3 346.4,277.7 345.0,280.3 343.7,282.9 342.6,285.6 341.7,288.4 341.0,291.3 340.5,294.2 340.2,297.1 340.1,300.0" fill="none" stroke="#c9661a" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="323.6" y="274.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">48°</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="36.3" y="310.5" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">P</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="395.4" y="314.9" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">Q</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="493.7" y="29.5" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">R</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="134.6" y="25.1" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">S</text>
+</svg>

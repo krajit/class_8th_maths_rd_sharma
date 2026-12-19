@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="990" height="310" viewBox="0 0 990 310" font-family="Arial, Helvetica, sans-serif">
+<title>Three figures for Exercise 4B: rectangle KLMN with 118 degrees between its diagonals, rectangle PQRS with sides in terms of y, and square ABCD with an equilateral triangle ABE inside it</title>
+<rect x="0" y="0" width="990" height="310" fill="#ffffff"/>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="175.0" y="30.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">(a) Question 3</text>
+<polygon points="40.0,251.1 310.0,251.1 310.0,88.9 40.0,88.9" fill="#dce8f8" stroke="#1a2b6d" stroke-width="2.4" stroke-linejoin="round"/>
+<line x1="40.0" y1="251.1" x2="310.0" y2="88.9" stroke="#1a2b6d" stroke-width="2" />
+<line x1="310.0" y1="251.1" x2="40.0" y2="88.9" stroke="#1a2b6d" stroke-width="2" />
+<polyline points="159.6,179.3 160.3,180.3 161.0,181.4 161.9,182.3 162.8,183.2 163.8,184.1 164.8,184.8 165.9,185.5 167.0,186.1 168.1,186.6 169.3,187.1 170.6,187.4 171.8,187.7 173.1,187.9 174.4,188.0 175.6,188.0 176.9,187.9 178.2,187.7 179.4,187.4 180.7,187.1 181.9,186.6 183.0,186.1 184.1,185.5 185.2,184.8 186.2,184.1 187.2,183.2 188.1,182.3 189.0,181.4 189.7,180.3 190.4,179.3" fill="none" stroke="#c9661a" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="175.0" y="208.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">118°</text>
+<polyline points="53.0,251.1 53.0,238.1 40.0,238.1" fill="none" stroke="#1a2b6d" stroke-width="1.5"/>
+<polyline points="310.0,238.1 297.0,238.1 297.0,251.1" fill="none" stroke="#1a2b6d" stroke-width="1.5"/>
+<polyline points="297.0,88.9 297.0,101.9 310.0,101.9" fill="none" stroke="#1a2b6d" stroke-width="1.5"/>
+<polyline points="40.0,101.9 53.0,101.9 53.0,88.9" fill="none" stroke="#1a2b6d" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="22.9" y="261.4" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">K</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="327.1" y="261.4" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">L</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="327.1" y="78.6" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">M</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="22.9" y="78.6" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">N</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="175.0" y="150.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">O</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="505.0" y="30.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">(b) Question 4</text>
+<polygon points="380.0,237.4 630.0,237.4 630.0,92.6 380.0,92.6" fill="#d9f0d9" stroke="#1a2b6d" stroke-width="2.4" stroke-linejoin="round"/>
+<polyline points="393.0,237.4 393.0,224.4 380.0,224.4" fill="none" stroke="#1a2b6d" stroke-width="1.5"/>
+<polyline points="630.0,224.4 617.0,224.4 617.0,237.4" fill="none" stroke="#1a2b6d" stroke-width="1.5"/>
+<polyline points="617.0,92.6 617.0,105.6 630.0,105.6" fill="none" stroke="#1a2b6d" stroke-width="1.5"/>
+<polyline points="380.0,105.6 393.0,105.6 393.0,92.6" fill="none" stroke="#1a2b6d" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="505.0" y="255.4" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">(3y − 2) cm</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="505.0" y="74.6" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">(2y + 5) cm</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="682.0" y="165.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">(y + 4) cm</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="362.7" y="247.4" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">P</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="647.3" y="247.4" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">Q</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="647.3" y="82.6" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">R</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="362.7" y="82.6" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">S</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="840.0" y="30.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">(c) Question 7</text>
+<polygon points="740.0,270.0 940.0,270.0 940.0,70.0 740.0,70.0" fill="#fbe3c4" stroke="#1a2b6d" stroke-width="2.4" stroke-linejoin="round"/>
+<polygon points="740.0,270.0 940.0,270.0 840.0,96.8" fill="none" stroke="#1a2b6d" stroke-width="2" stroke-linejoin="round"/>
+<line x1="740.0" y1="70.0" x2="840.0" y2="96.8" stroke="#c9661a" stroke-width="2" />
+<line x1="940.0" y1="70.0" x2="840.0" y2="96.8" stroke="#c9661a" stroke-width="2" />
+<line x1="840.0" y1="261.0" x2="840.0" y2="279.0" stroke="#1a2b6d" stroke-width="2" />
+<line x1="882.2" y1="187.9" x2="897.8" y2="178.9" stroke="#1a2b6d" stroke-width="2" />
+<line x1="797.8" y1="187.9" x2="782.2" y2="178.9" stroke="#1a2b6d" stroke-width="2" />
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="725.9" y="284.1" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">A</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="954.1" y="284.1" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">B</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="954.1" y="55.9" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">C</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="725.9" y="55.9" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">D</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="840.0" y="116.8" font-size="17" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">E</text>
+</svg>

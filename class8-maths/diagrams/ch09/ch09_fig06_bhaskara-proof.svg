@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="362" viewBox="0 0 760 362" font-family="Arial, Helvetica, sans-serif">
+<title>Bhaskara's figure: the square on the hypotenuse c is cut into four right triangles with legs a and b and a small square of side b minus a in the middle. The algebra shows c squared = a squared + b squared.</title>
+<rect x="0" y="0" width="760" height="362" fill="#ffffff"/>
+<polygon points="250.0,312.0 420.0,210.0 318.0,40.0 148.0,142.0" fill="#ffffff" stroke="#c9661a" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="250.0,210.0 420.0,210.0 250.0,312.0" fill="#dbe6f5" stroke="#1f3b73" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="261.0,210.0 261.0,221.0 250.0,221.0" fill="none" stroke="#1f3b73" stroke-width="1.5"/>
+<polygon points="318.0,210.0 318.0,40.0 420.0,210.0" fill="#dbe6f5" stroke="#1f3b73" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="318.0,199.0 329.0,199.0 329.0,210.0" fill="none" stroke="#1f3b73" stroke-width="1.5"/>
+<polygon points="318.0,142.0 148.0,142.0 318.0,40.0" fill="#dbe6f5" stroke="#1f3b73" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="307.0,142.0 307.0,131.0 318.0,131.0" fill="none" stroke="#1f3b73" stroke-width="1.5"/>
+<polygon points="250.0,142.0 250.0,312.0 148.0,142.0" fill="#dbe6f5" stroke="#1f3b73" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="250.0,153.0 239.0,153.0 239.0,142.0" fill="none" stroke="#1f3b73" stroke-width="1.5"/>
+<polygon points="250.0,210.0 318.0,210.0 318.0,142.0 250.0,142.0" fill="#e2efd9" stroke="#3f6b2a" stroke-width="2" stroke-linejoin="round"/>
+<text x="284.0" y="176.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#3f6b2a">b−a</text>
+<text x="335.0" y="227.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">b</text>
+<text x="265.3" y="267.8" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">a</text>
+<polygon points="250.0,312.0 420.0,210.0 318.0,40.0 148.0,142.0" fill="none" stroke="#c9661a" stroke-width="3" stroke-linejoin="round"/>
+<text x="344.3" y="276.4" font-size="17" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">c</text>
+<text x="384.4" y="115.7" font-size="17" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">c</text>
+<text x="490.0" y="120.0" font-size="16" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#c9661a">Square on the hypotenuse</text>
+<text x="490.0" y="150.0" font-size="16" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#000000">= 4 triangles + small square</text>
+<text x="490.0" y="185.0" font-size="17" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#000000">c² = 4 × ½ab + (b − a)²</text>
+<text x="490.0" y="215.0" font-size="17" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#000000">    = 2ab + b² − 2ab + a²</text>
+<text x="490.0" y="245.0" font-size="17" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#c9661a">    = a² + b²</text>
+</svg>

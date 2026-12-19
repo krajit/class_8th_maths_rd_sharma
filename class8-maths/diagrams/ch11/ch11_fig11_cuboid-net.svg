@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="464" height="410" viewBox="0 0 464 410" font-family="Arial, Helvetica, sans-serif">
+<title>Net of a cuboid 4 cm by 3 cm by 2 cm: six rectangles in three matching pairs</title>
+<rect x="0" y="0" width="464" height="410" fill="#ffffff"/>
+<rect x="142.0" y="30.0" width="144.0" height="108.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="2"/>
+<text x="214.0" y="84.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">Top</text>
+<text x="214.0" y="102.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#1f3b73">4 × 3</text>
+<rect x="142.0" y="138.0" width="144.0" height="72.0" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="2"/>
+<text x="214.0" y="174.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">Front</text>
+<text x="214.0" y="192.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#1f3b73">4 × 2</text>
+<rect x="142.0" y="210.0" width="144.0" height="108.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="2"/>
+<text x="214.0" y="264.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">Bottom</text>
+<text x="214.0" y="282.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#1f3b73">4 × 3</text>
+<rect x="142.0" y="318.0" width="144.0" height="72.0" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="2"/>
+<text x="214.0" y="354.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">Back</text>
+<text x="214.0" y="372.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#1f3b73">4 × 2</text>
+<rect x="34.0" y="138.0" width="108.0" height="72.0" fill="#e2efd9" stroke="#1a2b6d" stroke-width="2"/>
+<rect x="286.0" y="138.0" width="108.0" height="72.0" fill="#e2efd9" stroke="#1a2b6d" stroke-width="2"/>
+<text x="88.0" y="166.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">Side</text>
+<text x="88.0" y="184.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#1f3b73">3 × 2</text>
+<text x="340.0" y="166.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">Side</text>
+<text x="340.0" y="184.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#1f3b73">3 × 2</text>
+<text x="214.0" y="16.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">4 cm</text>
+<text x="296.0" y="84.0" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#c9661a">3 cm</text>
+<text x="340.0" y="124.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">3 cm</text>
+<text x="404.0" y="174.0" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#c9661a">2 cm</text>
+</svg>

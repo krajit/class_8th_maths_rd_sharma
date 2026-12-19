@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="400" viewBox="0 0 470 400" font-family="Arial, Helvetica, sans-serif">
+<title>The corner of a room seen from above. Marks are made 1.2 m along one wall and 1.6 m along the other; the tape between the marks measures 2.0 m.</title>
+<rect x="0" y="0" width="470" height="400" fill="#ffffff"/>
+<rect x="72.0" y="90.0" width="18.0" height="258.0" fill="#e5e5e5" stroke="#6b6b6b" stroke-width="2"/>
+<rect x="72.0" y="330.0" width="340.0" height="18.0" fill="#e5e5e5" stroke="#6b6b6b" stroke-width="2"/>
+<text x="56.0" y="110.0" font-size="15" text-anchor="end" dominant-baseline="central" font-weight="bold" fill="#6b6b6b">wall</text>
+<text x="390.0" y="370.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#6b6b6b">wall</text>
+<line x1="90.0" y1="330.0" x2="330.0" y2="330.0" stroke="#1f3b73" stroke-width="3" />
+<line x1="90.0" y1="330.0" x2="90.0" y2="150.0" stroke="#1f3b73" stroke-width="3" />
+<line x1="330.0" y1="330.0" x2="90.0" y2="150.0" stroke="#c9661a" stroke-width="3" />
+<circle cx="330.0" cy="330.0" r="5" fill="#1a2b6d" stroke="#1a2b6d" stroke-width="1"/>
+<circle cx="90.0" cy="150.0" r="5" fill="#1a2b6d" stroke="#1a2b6d" stroke-width="1"/>
+<polyline points="106.0,330.0 106.0,314.0 90.0,314.0" fill="none" stroke="#1a2b6d" stroke-width="1.5"/>
+<text x="210.0" y="314.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">1.6 m</text>
+<text x="124.0" y="240.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">1.2 m</text>
+<text x="225.0" y="195.0" font-size="16" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#c9661a">tape: 2.0 m</text>
+</svg>

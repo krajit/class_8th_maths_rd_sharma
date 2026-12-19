@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="790" height="345" viewBox="0 0 790 345" font-family="Arial, Helvetica, sans-serif">
+<title>Rectangle ABCD with equal diagonals meeting at O and equal halves marked; square ABCD with diagonals meeting at right angles and 45 degree angles at a corner</title>
+<rect x="0" y="0" width="790" height="345" fill="#ffffff"/>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="215.0" y="30.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">Rectangle ABCD</text>
+<polygon points="50.0,260.3 380.0,260.3 380.0,69.7 50.0,69.7" fill="#dce8f8" stroke="#1a2b6d" stroke-width="2.4" stroke-linejoin="round"/>
+<line x1="50.0" y1="260.3" x2="380.0" y2="69.7" stroke="#1a2b6d" stroke-width="2" />
+<line x1="380.0" y1="260.3" x2="50.0" y2="69.7" stroke="#1a2b6d" stroke-width="2" />
+<polyline points="63.0,260.3 63.0,247.3 50.0,247.3" fill="none" stroke="#1a2b6d" stroke-width="1.5"/>
+<line x1="128.8" y1="225.2" x2="119.7" y2="209.6" stroke="#1a2b6d" stroke-width="2" />
+<polyline points="380.0,247.3 367.0,247.3 367.0,260.3" fill="none" stroke="#1a2b6d" stroke-width="1.5"/>
+<line x1="310.2" y1="209.6" x2="301.2" y2="225.2" stroke="#1a2b6d" stroke-width="2" />
+<polyline points="367.0,69.7 367.0,82.7 380.0,82.7" fill="none" stroke="#1a2b6d" stroke-width="1.5"/>
+<line x1="301.2" y1="104.8" x2="310.2" y2="120.4" stroke="#1a2b6d" stroke-width="2" />
+<polyline points="50.0,82.7 63.0,82.7 63.0,69.7" fill="none" stroke="#1a2b6d" stroke-width="1.5"/>
+<line x1="119.7" y1="120.4" x2="128.8" y2="104.8" stroke="#1a2b6d" stroke-width="2" />
+<line x1="212.0" y1="251.3" x2="212.0" y2="269.3" stroke="#1a2b6d" stroke-width="2" />
+<line x1="218.0" y1="251.3" x2="218.0" y2="269.3" stroke="#1a2b6d" stroke-width="2" />
+<line x1="218.0" y1="78.7" x2="218.0" y2="60.7" stroke="#1a2b6d" stroke-width="2" />
+<line x1="212.0" y1="78.7" x2="212.0" y2="60.7" stroke="#1a2b6d" stroke-width="2" />
+<line x1="371.0" y1="171.0" x2="389.0" y2="171.0" stroke="#1a2b6d" stroke-width="2" />
+<line x1="371.0" y1="165.0" x2="389.0" y2="165.0" stroke="#1a2b6d" stroke-width="2" />
+<line x1="371.0" y1="159.0" x2="389.0" y2="159.0" stroke="#1a2b6d" stroke-width="2" />
+<line x1="59.0" y1="159.0" x2="41.0" y2="159.0" stroke="#1a2b6d" stroke-width="2" />
+<line x1="59.0" y1="165.0" x2="41.0" y2="165.0" stroke="#1a2b6d" stroke-width="2" />
+<line x1="59.0" y1="171.0" x2="41.0" y2="171.0" stroke="#1a2b6d" stroke-width="2" />
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="32.7" y="270.3" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">A</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="397.3" y="270.3" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">B</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="397.3" y="59.7" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">C</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="32.7" y="59.7" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">D</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="215.0" y="187.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">O</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="215.0" y="320.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">OA = OB = OC = OD</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="630.0" y="30.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">Square ABCD</text>
+<polygon points="520.0,280.0 740.0,280.0 740.0,60.0 520.0,60.0" fill="#fbe3c4" stroke="#1a2b6d" stroke-width="2.4" stroke-linejoin="round"/>
+<line x1="520.0" y1="280.0" x2="740.0" y2="60.0" stroke="#1a2b6d" stroke-width="2" />
+<line x1="740.0" y1="280.0" x2="520.0" y2="60.0" stroke="#1a2b6d" stroke-width="2" />
+<line x1="630.0" y1="271.0" x2="630.0" y2="289.0" stroke="#1a2b6d" stroke-width="2" />
+<line x1="731.0" y1="170.0" x2="749.0" y2="170.0" stroke="#1a2b6d" stroke-width="2" />
+<line x1="630.0" y1="69.0" x2="630.0" y2="51.0" stroke="#1a2b6d" stroke-width="2" />
+<line x1="529.0" y1="170.0" x2="511.0" y2="170.0" stroke="#1a2b6d" stroke-width="2" />
+<polyline points="638.5,178.5 647.0,170.0 638.5,161.5" fill="none" stroke="#1a2b6d" stroke-width="1.5"/>
+<polyline points="554.0,280.0 553.9,277.6 553.7,275.2 553.2,272.8 552.6,270.4 551.9,268.1 550.9,265.9 549.8,263.7 548.6,261.6 547.2,259.6 545.7,257.7 544.0,256.0" fill="none" stroke="#1a2b6d" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="571.7" y="258.6" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">45°</text>
+<polyline points="541.2,258.8 539.6,257.3 538.0,256.0 536.2,254.8 534.4,253.7 532.5,252.7 530.5,251.9 528.5,251.2 526.4,250.7 524.3,250.3 522.1,250.1 520.0,250.0" fill="none" stroke="#1a2b6d" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="540.7" y="230.1" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">45°</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="505.9" y="294.1" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">A</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="754.1" y="294.1" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">B</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="754.1" y="45.9" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">C</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="505.9" y="45.9" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">D</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="630.0" y="194.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">O</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="630.0" y="320.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">Diagonals meet at 90°</text>
+<line x1="455.0" y1="20.0" x2="455.0" y2="335.0" stroke="#6b6b6b" stroke-width="1.2" stroke-dasharray="4 4"/>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="330" viewBox="0 0 640 330" font-family="Arial, Helvetica, sans-serif">
+<title>A unit square stands on the number line between 0 and 1. Its diagonal has length root 2. An arc with centre 0 and radius equal to the diagonal meets the number line at root 2, about 1.414.</title>
+<rect x="0" y="0" width="640" height="330" fill="#ffffff"/>
+<line x1="30.0" y1="260.0" x2="620.0" y2="260.0" stroke="#1a2b6d" stroke-width="2.5" />
+<line x1="70.0" y1="252.0" x2="70.0" y2="268.0" stroke="#1a2b6d" stroke-width="2.5" />
+<text x="70.0" y="286.0" font-size="17" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">0</text>
+<line x1="240.0" y1="252.0" x2="240.0" y2="268.0" stroke="#1a2b6d" stroke-width="2.5" />
+<text x="240.0" y="286.0" font-size="17" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">1</text>
+<line x1="410.0" y1="252.0" x2="410.0" y2="268.0" stroke="#1a2b6d" stroke-width="2.5" />
+<text x="410.0" y="286.0" font-size="17" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">2</text>
+<line x1="580.0" y1="252.0" x2="580.0" y2="268.0" stroke="#1a2b6d" stroke-width="2.5" />
+<text x="580.0" y="286.0" font-size="17" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">3</text>
+<rect x="70.0" y="90.0" width="170.0" height="170.0" fill="#dbe6f5" stroke="#1f3b73" stroke-width="2"/>
+<line x1="70.0" y1="260.0" x2="240.0" y2="90.0" stroke="#c9661a" stroke-width="3" />
+<path d="M 240.0 90.0 A 240.4 240.4 0 0 1 310.4 260.0" fill="none" stroke="#c9661a" stroke-width="2" stroke-dasharray="6 4"/>
+<circle cx="310.4" cy="260.0" r="6" fill="#c9661a" stroke="#1a2b6d" stroke-width="1"/>
+<text x="310.4" y="286.0" font-size="17" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">√2</text>
+<text x="312.4" y="310.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#c9661a">≈ 1.414</text>
+<text x="135.0" y="157.0" font-size="17" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">√2</text>
+<text x="256.0" y="175.0" font-size="16" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#1f3b73">1</text>
+<text x="155.0" y="74.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">1</text>
+<text x="370.4" y="150.0" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#c9661a">compass: centre 0,</text>
+<text x="370.4" y="170.0" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#c9661a">radius = diagonal</text>
+</svg>

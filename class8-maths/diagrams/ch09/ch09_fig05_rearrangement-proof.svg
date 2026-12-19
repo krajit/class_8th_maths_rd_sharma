@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="360" viewBox="0 0 680 360" font-family="Arial, Helvetica, sans-serif">
+<title>Two copies of a square of side a + b, each holding four equal right triangles with legs a and b. In the first, the space left over is one tilted square of side c. In the second, the space left over is a square of side a and a square of side b. So c squared = a squared + b squared.</title>
+<rect x="0" y="0" width="680" height="360" fill="#ffffff"/>
+<rect x="60.0" y="70.0" width="230.0" height="230.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="2.5"/>
+<polygon points="152.0,70.0 290.0,162.0 198.0,300.0 60.0,208.0" fill="#f6dcc4" stroke="#c9661a" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="60.0,70.0 152.0,70.0 60.0,208.0" fill="#dbe6f5" stroke="#1f3b73" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="152.0,70.0 290.0,70.0 290.0,162.0" fill="#dbe6f5" stroke="#1f3b73" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="290.0,162.0 290.0,300.0 198.0,300.0" fill="#dbe6f5" stroke="#1f3b73" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="198.0,300.0 60.0,300.0 60.0,208.0" fill="#dbe6f5" stroke="#1f3b73" stroke-width="2" stroke-linejoin="round"/>
+<text x="175.0" y="185.0" font-size="24" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">c²</text>
+<text x="106.0" y="56.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">a</text>
+<text x="221.0" y="56.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">b</text>
+<text x="46.0" y="139.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">b</text>
+<text x="46.0" y="254.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">a</text>
+<text x="212.1" y="129.3" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">c</text>
+<text x="175.0" y="334.0" font-size="17" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">4 triangles + c²</text>
+<text x="175.0" y="30.0" font-size="17" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">Arrangement 1</text>
+<rect x="410.0" y="70.0" width="230.0" height="230.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="2.5"/>
+<rect x="410.0" y="70.0" width="92.0" height="92.0" fill="#e2efd9" stroke="#3f6b2a" stroke-width="2"/>
+<rect x="502.0" y="162.0" width="138.0" height="138.0" fill="#e2efd9" stroke="#3f6b2a" stroke-width="2"/>
+<polygon points="502.0,70.0 640.0,70.0 640.0,162.0" fill="#dbe6f5" stroke="#1f3b73" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="502.0,70.0 502.0,162.0 640.0,162.0" fill="#dbe6f5" stroke="#1f3b73" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="410.0,162.0 502.0,162.0 502.0,300.0" fill="#dbe6f5" stroke="#1f3b73" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="410.0,162.0 410.0,300.0 502.0,300.0" fill="#dbe6f5" stroke="#1f3b73" stroke-width="2" stroke-linejoin="round"/>
+<text x="456.0" y="116.0" font-size="22" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#3f6b2a">a²</text>
+<text x="571.0" y="231.0" font-size="22" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#3f6b2a">b²</text>
+<text x="456.0" y="56.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">a</text>
+<text x="571.0" y="56.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">b</text>
+<text x="396.0" y="116.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">a</text>
+<text x="396.0" y="231.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">b</text>
+<text x="525.0" y="334.0" font-size="17" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">4 triangles + a² + b²</text>
+<text x="525.0" y="30.0" font-size="17" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">Arrangement 2</text>
+</svg>

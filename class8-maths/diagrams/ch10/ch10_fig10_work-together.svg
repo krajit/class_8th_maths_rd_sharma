@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="270" viewBox="0 0 720 270" font-family="Arial, Helvetica, sans-serif">
+<title>A bar for the whole job cut into 12 equal parts and grouped into 4 days. Each day tailor A does 2 parts and tailor B does 1 part, so together they finish in 4 days.</title>
+<rect x="0" y="0" width="720" height="270" fill="#ffffff"/>
+<text x="360.0" y="36.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">The whole job = 12 equal parts</text>
+<rect x="60.0" y="110.0" width="50.0" height="54.0" fill="#dbe6f5" stroke="#1f3b73" stroke-width="1.5"/>
+<text x="85.0" y="137.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">A</text>
+<rect x="110.0" y="110.0" width="50.0" height="54.0" fill="#dbe6f5" stroke="#1f3b73" stroke-width="1.5"/>
+<text x="135.0" y="137.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">A</text>
+<rect x="160.0" y="110.0" width="50.0" height="54.0" fill="#f6dcc4" stroke="#c9661a" stroke-width="1.5"/>
+<text x="185.0" y="137.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">B</text>
+<line x1="60.0" y1="96.0" x2="210.0" y2="96.0" stroke="#1a2b6d" stroke-width="1.5" />
+<line x1="60.0" y1="90.0" x2="60.0" y2="102.0" stroke="#1a2b6d" stroke-width="1.5" />
+<line x1="210.0" y1="90.0" x2="210.0" y2="102.0" stroke="#1a2b6d" stroke-width="1.5" />
+<text x="135.0" y="78.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">day 1</text>
+<rect x="210.0" y="110.0" width="50.0" height="54.0" fill="#dbe6f5" stroke="#1f3b73" stroke-width="1.5"/>
+<text x="235.0" y="137.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">A</text>
+<rect x="260.0" y="110.0" width="50.0" height="54.0" fill="#dbe6f5" stroke="#1f3b73" stroke-width="1.5"/>
+<text x="285.0" y="137.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">A</text>
+<rect x="310.0" y="110.0" width="50.0" height="54.0" fill="#f6dcc4" stroke="#c9661a" stroke-width="1.5"/>
+<text x="335.0" y="137.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">B</text>
+<line x1="210.0" y1="96.0" x2="360.0" y2="96.0" stroke="#1a2b6d" stroke-width="1.5" />
+<line x1="210.0" y1="90.0" x2="210.0" y2="102.0" stroke="#1a2b6d" stroke-width="1.5" />
+<line x1="360.0" y1="90.0" x2="360.0" y2="102.0" stroke="#1a2b6d" stroke-width="1.5" />
+<text x="285.0" y="78.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">day 2</text>
+<rect x="360.0" y="110.0" width="50.0" height="54.0" fill="#dbe6f5" stroke="#1f3b73" stroke-width="1.5"/>
+<text x="385.0" y="137.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">A</text>
+<rect x="410.0" y="110.0" width="50.0" height="54.0" fill="#dbe6f5" stroke="#1f3b73" stroke-width="1.5"/>
+<text x="435.0" y="137.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">A</text>
+<rect x="460.0" y="110.0" width="50.0" height="54.0" fill="#f6dcc4" stroke="#c9661a" stroke-width="1.5"/>
+<text x="485.0" y="137.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">B</text>
+<line x1="360.0" y1="96.0" x2="510.0" y2="96.0" stroke="#1a2b6d" stroke-width="1.5" />
+<line x1="360.0" y1="90.0" x2="360.0" y2="102.0" stroke="#1a2b6d" stroke-width="1.5" />
+<line x1="510.0" y1="90.0" x2="510.0" y2="102.0" stroke="#1a2b6d" stroke-width="1.5" />
+<text x="435.0" y="78.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">day 3</text>
+<rect x="510.0" y="110.0" width="50.0" height="54.0" fill="#dbe6f5" stroke="#1f3b73" stroke-width="1.5"/>
+<text x="535.0" y="137.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">A</text>
+<rect x="560.0" y="110.0" width="50.0" height="54.0" fill="#dbe6f5" stroke="#1f3b73" stroke-width="1.5"/>
+<text x="585.0" y="137.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">A</text>
+<rect x="610.0" y="110.0" width="50.0" height="54.0" fill="#f6dcc4" stroke="#c9661a" stroke-width="1.5"/>
+<text x="635.0" y="137.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">B</text>
+<line x1="510.0" y1="96.0" x2="660.0" y2="96.0" stroke="#1a2b6d" stroke-width="1.5" />
+<line x1="510.0" y1="90.0" x2="510.0" y2="102.0" stroke="#1a2b6d" stroke-width="1.5" />
+<line x1="660.0" y1="90.0" x2="660.0" y2="102.0" stroke="#1a2b6d" stroke-width="1.5" />
+<text x="585.0" y="78.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">day 4</text>
+<text x="60.0" y="200.0" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#1f3b73">A (alone: 6 days) does 2 parts a day.</text>
+<text x="60.0" y="224.0" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#c9661a">B (alone: 12 days) does 1 part a day.</text>
+<text x="60.0" y="248.0" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#000000">Together: 3 parts a day, so 12 ÷ 3 = 4 days.</text>
+</svg>

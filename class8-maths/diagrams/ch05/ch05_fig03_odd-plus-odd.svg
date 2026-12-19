@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="240" viewBox="0 0 800 240" font-family="Arial, Helvetica, sans-serif">
+<title>Seven dots and nine dots each have one dot left over; together the two left-over dots form a pair, making 16</title>
+<rect x="0" y="0" width="800" height="240" fill="#ffffff"/>
+<text x="115.0" y="34.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">7 (odd)</text>
+<rect x="57.0" y="57.0" width="26.0" height="56.0" rx="12" fill="none" stroke="#6b6b6b" stroke-width="1.4"/>
+<circle cx="70.0" cy="70.0" r="8" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="70.0" cy="100.0" r="8" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<rect x="87.0" y="57.0" width="26.0" height="56.0" rx="12" fill="none" stroke="#6b6b6b" stroke-width="1.4"/>
+<circle cx="100.0" cy="70.0" r="8" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="100.0" cy="100.0" r="8" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<rect x="117.0" y="57.0" width="26.0" height="56.0" rx="12" fill="none" stroke="#6b6b6b" stroke-width="1.4"/>
+<circle cx="130.0" cy="70.0" r="8" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="130.0" cy="100.0" r="8" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="160.0" cy="70.0" r="8" fill="#c9661a" stroke="#c9661a" stroke-width="1.5"/>
+<text x="225.0" y="92.0" font-size="28" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">+</text>
+<text x="370.0" y="34.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">9 (odd)</text>
+<rect x="297.0" y="57.0" width="26.0" height="56.0" rx="12" fill="none" stroke="#6b6b6b" stroke-width="1.4"/>
+<circle cx="310.0" cy="70.0" r="8" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="310.0" cy="100.0" r="8" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<rect x="327.0" y="57.0" width="26.0" height="56.0" rx="12" fill="none" stroke="#6b6b6b" stroke-width="1.4"/>
+<circle cx="340.0" cy="70.0" r="8" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="340.0" cy="100.0" r="8" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<rect x="357.0" y="57.0" width="26.0" height="56.0" rx="12" fill="none" stroke="#6b6b6b" stroke-width="1.4"/>
+<circle cx="370.0" cy="70.0" r="8" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="370.0" cy="100.0" r="8" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<rect x="387.0" y="57.0" width="26.0" height="56.0" rx="12" fill="none" stroke="#6b6b6b" stroke-width="1.4"/>
+<circle cx="400.0" cy="70.0" r="8" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="400.0" cy="100.0" r="8" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="430.0" cy="70.0" r="8" fill="#c9661a" stroke="#c9661a" stroke-width="1.5"/>
+<text x="495.0" y="92.0" font-size="28" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">=</text>
+<text x="645.0" y="34.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">16 (even)</text>
+<rect x="527.0" y="57.0" width="26.0" height="56.0" rx="12" fill="none" stroke="#6b6b6b" stroke-width="1.4"/>
+<circle cx="540.0" cy="70.0" r="8" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="540.0" cy="100.0" r="8" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<rect x="557.0" y="57.0" width="26.0" height="56.0" rx="12" fill="none" stroke="#6b6b6b" stroke-width="1.4"/>
+<circle cx="570.0" cy="70.0" r="8" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="570.0" cy="100.0" r="8" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<rect x="587.0" y="57.0" width="26.0" height="56.0" rx="12" fill="none" stroke="#6b6b6b" stroke-width="1.4"/>
+<circle cx="600.0" cy="70.0" r="8" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="600.0" cy="100.0" r="8" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<rect x="617.0" y="57.0" width="26.0" height="56.0" rx="12" fill="none" stroke="#6b6b6b" stroke-width="1.4"/>
+<circle cx="630.0" cy="70.0" r="8" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="630.0" cy="100.0" r="8" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<rect x="647.0" y="57.0" width="26.0" height="56.0" rx="12" fill="none" stroke="#6b6b6b" stroke-width="1.4"/>
+<circle cx="660.0" cy="70.0" r="8" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="660.0" cy="100.0" r="8" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<rect x="677.0" y="57.0" width="26.0" height="56.0" rx="12" fill="none" stroke="#6b6b6b" stroke-width="1.4"/>
+<circle cx="690.0" cy="70.0" r="8" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="690.0" cy="100.0" r="8" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<rect x="707.0" y="57.0" width="26.0" height="56.0" rx="12" fill="none" stroke="#6b6b6b" stroke-width="1.4"/>
+<circle cx="720.0" cy="70.0" r="8" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<circle cx="720.0" cy="100.0" r="8" fill="#1f3b73" stroke="#1f3b73" stroke-width="1.5"/>
+<rect x="737.0" y="57.0" width="26.0" height="56.0" rx="12" fill="none" stroke="#c9661a" stroke-width="1.4"/>
+<circle cx="750.0" cy="70.0" r="8" fill="#c9661a" stroke="#c9661a" stroke-width="1.5"/>
+<circle cx="750.0" cy="100.0" r="8" fill="#c9661a" stroke="#c9661a" stroke-width="1.5"/>
+<text x="645.0" y="150.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#c9661a">the two left-over dots</text>
+<text x="645.0" y="170.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#c9661a">make a new pair</text>
+<text x="400.0" y="215.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">(2a + 1) + (2b + 1) = 2a + 2b + 2 = 2(a + b + 1), which is even</text>
+</svg>

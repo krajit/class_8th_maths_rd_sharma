@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" font-family="Arial, Helvetica, sans-serif">
+<title>Think of a number trick drawn with bags and dots: x, 3x, 3x + 12, x + 4, and finally 4</title>
+<rect x="0" y="0" width="800" height="420" fill="#ffffff"/>
+<text x="20.0" y="28.0" font-size="16" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#000000">Step</text>
+<text x="260.0" y="28.0" font-size="16" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#000000">Picture (bag = the secret number, dot = 1)</text>
+<text x="690.0" y="28.0" font-size="16" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#000000">Algebra</text>
+<text x="20.0" y="75.0" font-size="16" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#000000">1. Think of a number</text>
+<rect x="260.0" y="58.0" width="36" height="34" rx="9" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="2"/>
+<line x1="271.0" y1="58.0" x2="285.0" y2="58.0" stroke="#1a2b6d" stroke-width="3" />
+<polygon points="273.0,58.0 269.0,50.0 287.0,50.0 283.0,58.0" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="2" stroke-linejoin="round"/>
+<text x="278.0" y="76.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">x</text>
+<text x="690.0" y="75.0" font-size="18" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#000000">x</text>
+<line x1="20.0" y1="111.0" x2="780.0" y2="111.0" stroke="#cccccc" stroke-width="1" />
+<text x="20.0" y="147.0" font-size="16" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#000000">2. Multiply by 3</text>
+<rect x="260.0" y="130.0" width="36" height="34" rx="9" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="2"/>
+<line x1="271.0" y1="130.0" x2="285.0" y2="130.0" stroke="#1a2b6d" stroke-width="3" />
+<polygon points="273.0,130.0 269.0,122.0 287.0,122.0 283.0,130.0" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="2" stroke-linejoin="round"/>
+<text x="278.0" y="148.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">x</text>
+<rect x="304.0" y="130.0" width="36" height="34" rx="9" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="2"/>
+<line x1="315.0" y1="130.0" x2="329.0" y2="130.0" stroke="#1a2b6d" stroke-width="3" />
+<polygon points="317.0,130.0 313.0,122.0 331.0,122.0 327.0,130.0" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="2" stroke-linejoin="round"/>
+<text x="322.0" y="148.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">x</text>
+<rect x="348.0" y="130.0" width="36" height="34" rx="9" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="2"/>
+<line x1="359.0" y1="130.0" x2="373.0" y2="130.0" stroke="#1a2b6d" stroke-width="3" />
+<polygon points="361.0,130.0 357.0,122.0 375.0,122.0 371.0,130.0" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="2" stroke-linejoin="round"/>
+<text x="366.0" y="148.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">x</text>
+<text x="690.0" y="147.0" font-size="18" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#000000">3x</text>
+<line x1="20.0" y1="183.0" x2="780.0" y2="183.0" stroke="#cccccc" stroke-width="1" />
+<text x="20.0" y="219.0" font-size="16" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#000000">3. Add 12</text>
+<rect x="260.0" y="202.0" width="36" height="34" rx="9" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="2"/>
+<line x1="271.0" y1="202.0" x2="285.0" y2="202.0" stroke="#1a2b6d" stroke-width="3" />
+<polygon points="273.0,202.0 269.0,194.0 287.0,194.0 283.0,202.0" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="2" stroke-linejoin="round"/>
+<text x="278.0" y="220.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">x</text>
+<circle cx="313.0" cy="219.0" r="7" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="1.8"/>
+<circle cx="331.0" cy="219.0" r="7" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="1.8"/>
+<circle cx="349.0" cy="219.0" r="7" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="1.8"/>
+<circle cx="367.0" cy="219.0" r="7" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="1.8"/>
+<rect x="398.0" y="202.0" width="36" height="34" rx="9" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="2"/>
+<line x1="409.0" y1="202.0" x2="423.0" y2="202.0" stroke="#1a2b6d" stroke-width="3" />
+<polygon points="411.0,202.0 407.0,194.0 425.0,194.0 421.0,202.0" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="2" stroke-linejoin="round"/>
+<text x="416.0" y="220.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">x</text>
+<circle cx="451.0" cy="219.0" r="7" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="1.8"/>
+<circle cx="469.0" cy="219.0" r="7" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="1.8"/>
+<circle cx="487.0" cy="219.0" r="7" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="1.8"/>
+<circle cx="505.0" cy="219.0" r="7" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="1.8"/>
+<rect x="536.0" y="202.0" width="36" height="34" rx="9" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="2"/>
+<line x1="547.0" y1="202.0" x2="561.0" y2="202.0" stroke="#1a2b6d" stroke-width="3" />
+<polygon points="549.0,202.0 545.0,194.0 563.0,194.0 559.0,202.0" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="2" stroke-linejoin="round"/>
+<text x="554.0" y="220.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">x</text>
+<circle cx="589.0" cy="219.0" r="7" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="1.8"/>
+<circle cx="607.0" cy="219.0" r="7" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="1.8"/>
+<circle cx="625.0" cy="219.0" r="7" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="1.8"/>
+<circle cx="643.0" cy="219.0" r="7" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="1.8"/>
+<text x="690.0" y="219.0" font-size="18" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#000000">3x + 12</text>
+<line x1="20.0" y1="255.0" x2="780.0" y2="255.0" stroke="#cccccc" stroke-width="1" />
+<text x="20.0" y="291.0" font-size="16" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#000000">4. Divide by 3</text>
+<rect x="260.0" y="274.0" width="36" height="34" rx="9" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="2"/>
+<line x1="271.0" y1="274.0" x2="285.0" y2="274.0" stroke="#1a2b6d" stroke-width="3" />
+<polygon points="273.0,274.0 269.0,266.0 287.0,266.0 283.0,274.0" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="2" stroke-linejoin="round"/>
+<text x="278.0" y="292.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">x</text>
+<circle cx="313.0" cy="291.0" r="7" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="1.8"/>
+<circle cx="331.0" cy="291.0" r="7" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="1.8"/>
+<circle cx="349.0" cy="291.0" r="7" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="1.8"/>
+<circle cx="367.0" cy="291.0" r="7" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="1.8"/>
+<text x="690.0" y="291.0" font-size="18" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#000000">x + 4</text>
+<line x1="20.0" y1="327.0" x2="780.0" y2="327.0" stroke="#cccccc" stroke-width="1" />
+<text x="20.0" y="363.0" font-size="16" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#000000">5. Take away your number</text>
+<circle cx="269.0" cy="363.0" r="7" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="1.8"/>
+<circle cx="287.0" cy="363.0" r="7" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="1.8"/>
+<circle cx="305.0" cy="363.0" r="7" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="1.8"/>
+<circle cx="323.0" cy="363.0" r="7" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="1.8"/>
+<text x="690.0" y="363.0" font-size="18" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#000000">4</text>
+</svg>

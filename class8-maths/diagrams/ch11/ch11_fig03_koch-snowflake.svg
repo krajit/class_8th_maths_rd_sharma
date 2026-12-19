@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="690" height="325" viewBox="0 0 690 325" font-family="Arial, Helvetica, sans-serif">
+<title>Koch snowflake: steps 0, 1 and 2</title>
+<rect x="0" y="0" width="690" height="325" fill="#ffffff"/>
+<polygon points="125.0,60.0 40.0,207.2 210.0,207.2" fill="#e2efd9" stroke="#1a2b6d" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="125.0" y="275.6" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">Step 0</text>
+<text x="125.0" y="299.6" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#1f3b73">3 sides</text>
+<polygon points="345.0,60.0 316.7,109.1 260.0,109.1 288.3,158.1 260.0,207.2 316.7,207.2 345.0,256.3 373.3,207.2 430.0,207.2 401.7,158.1 430.0,109.1 373.3,109.1" fill="#e2efd9" stroke="#1a2b6d" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="345.0" y="275.6" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">Step 1</text>
+<text x="345.0" y="299.6" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#1f3b73">12 sides</text>
+<polygon points="565.0,60.0 555.6,76.4 536.7,76.4 546.1,92.7 536.7,109.1 517.8,109.1 508.3,92.7 498.9,109.1 480.0,109.1 489.4,125.4 480.0,141.8 498.9,141.8 508.3,158.1 498.9,174.5 480.0,174.5 489.4,190.9 480.0,207.2 498.9,207.2 508.3,223.6 517.8,207.2 536.7,207.2 546.1,223.6 536.7,239.9 555.6,239.9 565.0,256.3 574.4,239.9 593.3,239.9 583.9,223.6 593.3,207.2 612.2,207.2 621.7,223.6 631.1,207.2 650.0,207.2 640.6,190.9 650.0,174.5 631.1,174.5 621.7,158.1 631.1,141.8 650.0,141.8 640.6,125.4 650.0,109.1 631.1,109.1 621.7,92.7 612.2,109.1 593.3,109.1 583.9,92.7 593.3,76.4 574.4,76.4" fill="#e2efd9" stroke="#1a2b6d" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="565.0" y="275.6" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">Step 2</text>
+<text x="565.0" y="299.6" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#1f3b73">48 sides</text>
+</svg>

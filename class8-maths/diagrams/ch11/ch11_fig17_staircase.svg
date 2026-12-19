@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="365" viewBox="0 0 600 365" font-family="Arial, Helvetica, sans-serif">
+<title>A corner staircase of 10 unit cubes and its top view with the height of each column written in the squares</title>
+<rect x="0" y="0" width="600" height="365" fill="#ffffff"/>
+<polygon points="190.0,125.0 233.3,150.0 190.0,175.0 146.7,150.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="233.3,200.0 190.0,225.0 190.0,175.0 233.3,150.0" fill="#7f9fd4" stroke="#1a2b6d" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="146.7,200.0 190.0,225.0 190.0,175.0 146.7,150.0" fill="#a9c1e6" stroke="#1a2b6d" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="146.7,150.0 190.0,175.0 146.7,200.0 103.4,175.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="190.0,225.0 146.7,250.0 146.7,200.0 190.0,175.0" fill="#7f9fd4" stroke="#1a2b6d" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="103.4,225.0 146.7,250.0 146.7,200.0 103.4,175.0" fill="#a9c1e6" stroke="#1a2b6d" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="233.3,150.0 276.6,175.0 233.3,200.0 190.0,175.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="276.6,225.0 233.3,250.0 233.3,200.0 276.6,175.0" fill="#7f9fd4" stroke="#1a2b6d" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="190.0,225.0 233.3,250.0 233.3,200.0 190.0,175.0" fill="#a9c1e6" stroke="#1a2b6d" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="190.0,75.0 233.3,100.0 190.0,125.0 146.7,100.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="233.3,150.0 190.0,175.0 190.0,125.0 233.3,100.0" fill="#7f9fd4" stroke="#1a2b6d" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="146.7,150.0 190.0,175.0 190.0,125.0 146.7,100.0" fill="#a9c1e6" stroke="#1a2b6d" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="190.0,175.0 233.3,200.0 190.0,225.0 146.7,200.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="233.3,250.0 190.0,275.0 190.0,225.0 233.3,200.0" fill="#7f9fd4" stroke="#1a2b6d" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="146.7,250.0 190.0,275.0 190.0,225.0 146.7,200.0" fill="#a9c1e6" stroke="#1a2b6d" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="103.4,175.0 146.7,200.0 103.4,225.0 60.1,200.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="146.7,250.0 103.4,275.0 103.4,225.0 146.7,200.0" fill="#7f9fd4" stroke="#1a2b6d" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="60.1,250.0 103.4,275.0 103.4,225.0 60.1,200.0" fill="#a9c1e6" stroke="#1a2b6d" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="276.6,175.0 319.9,200.0 276.6,225.0 233.3,200.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="319.9,250.0 276.6,275.0 276.6,225.0 319.9,200.0" fill="#7f9fd4" stroke="#1a2b6d" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="233.3,250.0 276.6,275.0 276.6,225.0 233.3,200.0" fill="#a9c1e6" stroke="#1a2b6d" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="233.3,100.0 276.6,125.0 233.3,150.0 190.0,125.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="276.6,175.0 233.3,200.0 233.3,150.0 276.6,125.0" fill="#7f9fd4" stroke="#1a2b6d" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="190.0,175.0 233.3,200.0 233.3,150.0 190.0,125.0" fill="#a9c1e6" stroke="#1a2b6d" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="146.7,100.0 190.0,125.0 146.7,150.0 103.4,125.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="190.0,175.0 146.7,200.0 146.7,150.0 190.0,125.0" fill="#7f9fd4" stroke="#1a2b6d" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="103.4,175.0 146.7,200.0 146.7,150.0 103.4,125.0" fill="#a9c1e6" stroke="#1a2b6d" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="190.0,25.0 233.3,50.0 190.0,75.0 146.7,50.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="233.3,100.0 190.0,125.0 190.0,75.0 233.3,50.0" fill="#7f9fd4" stroke="#1a2b6d" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="146.7,100.0 190.0,125.0 190.0,75.0 146.7,50.0" fill="#a9c1e6" stroke="#1a2b6d" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="400.0" y="80.0" width="44.0" height="44.0" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="2"/>
+<text x="422.0" y="102.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">3</text>
+<rect x="444.0" y="80.0" width="44.0" height="44.0" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="2"/>
+<text x="466.0" y="102.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">2</text>
+<rect x="488.0" y="80.0" width="44.0" height="44.0" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="2"/>
+<text x="510.0" y="102.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">1</text>
+<rect x="400.0" y="124.0" width="44.0" height="44.0" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="2"/>
+<text x="422.0" y="146.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">2</text>
+<rect x="444.0" y="124.0" width="44.0" height="44.0" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="2"/>
+<text x="466.0" y="146.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">1</text>
+<rect x="400.0" y="168.0" width="44.0" height="44.0" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="2"/>
+<text x="422.0" y="190.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">1</text>
+<text x="466.0" y="60.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#6b6b6b">back</text>
+<text x="466.0" y="234.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#6b6b6b">front</text>
+<text x="190.0" y="345.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">(a) The staircase</text>
+<text x="466.0" y="345.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">(b) Top view with heights</text>
+</svg>

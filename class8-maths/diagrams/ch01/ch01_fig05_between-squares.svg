@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="672" height="212" viewBox="0 0 672 212" font-family="Arial, Helvetica, sans-serif">
+<title>Number line from 15 to 26: 16 and 25 are squares; the 8 numbers 17 to 24 between them are not</title>
+<rect x="0" y="0" width="672" height="212" fill="#ffffff"/>
+<line x1="30.0" y1="110.0" x2="642.0" y2="110.0" stroke="#1a2b6d" stroke-width="2" />
+<polygon points="650.0,110.0 638.0,104.0 638.0,116.0" fill="#1a2b6d" stroke="#1a2b6d" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="22.0,110.0 34.0,104.0 34.0,116.0" fill="#1a2b6d" stroke="#1a2b6d" stroke-width="1" stroke-linejoin="round"/>
+<rect x="140" y="96" width="392" height="28" fill="#fbe3c4" stroke="none"/>
+<line x1="30.0" y1="110.0" x2="642.0" y2="110.0" stroke="#1a2b6d" stroke-width="2" />
+<line x1="50.0" y1="102.0" x2="50.0" y2="118.0" stroke="#1a2b6d" stroke-width="2" />
+<text x="50.0" y="136.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">15</text>
+<line x1="102.0" y1="102.0" x2="102.0" y2="118.0" stroke="#1a2b6d" stroke-width="2" />
+<text x="102.0" y="136.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">16</text>
+<line x1="154.0" y1="102.0" x2="154.0" y2="118.0" stroke="#1a2b6d" stroke-width="2" />
+<text x="154.0" y="136.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">17</text>
+<line x1="206.0" y1="102.0" x2="206.0" y2="118.0" stroke="#1a2b6d" stroke-width="2" />
+<text x="206.0" y="136.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">18</text>
+<line x1="258.0" y1="102.0" x2="258.0" y2="118.0" stroke="#1a2b6d" stroke-width="2" />
+<text x="258.0" y="136.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">19</text>
+<line x1="310.0" y1="102.0" x2="310.0" y2="118.0" stroke="#1a2b6d" stroke-width="2" />
+<text x="310.0" y="136.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">20</text>
+<line x1="362.0" y1="102.0" x2="362.0" y2="118.0" stroke="#1a2b6d" stroke-width="2" />
+<text x="362.0" y="136.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">21</text>
+<line x1="414.0" y1="102.0" x2="414.0" y2="118.0" stroke="#1a2b6d" stroke-width="2" />
+<text x="414.0" y="136.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">22</text>
+<line x1="466.0" y1="102.0" x2="466.0" y2="118.0" stroke="#1a2b6d" stroke-width="2" />
+<text x="466.0" y="136.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">23</text>
+<line x1="518.0" y1="102.0" x2="518.0" y2="118.0" stroke="#1a2b6d" stroke-width="2" />
+<text x="518.0" y="136.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">24</text>
+<line x1="570.0" y1="102.0" x2="570.0" y2="118.0" stroke="#1a2b6d" stroke-width="2" />
+<text x="570.0" y="136.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">25</text>
+<line x1="622.0" y1="102.0" x2="622.0" y2="118.0" stroke="#1a2b6d" stroke-width="2" />
+<text x="622.0" y="136.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">26</text>
+<circle cx="102.0" cy="110.0" r="9" fill="#1a2b6d" stroke="#1a2b6d" stroke-width="1"/>
+<text x="102.0" y="70.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">4² = 16</text>
+<line x1="102.0" y1="82.0" x2="102.0" y2="98.0" stroke="#1a2b6d" stroke-width="1.5" />
+<circle cx="570.0" cy="110.0" r="9" fill="#1a2b6d" stroke="#1a2b6d" stroke-width="1"/>
+<text x="570.0" y="70.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">5² = 25</text>
+<line x1="570.0" y1="82.0" x2="570.0" y2="98.0" stroke="#1a2b6d" stroke-width="1.5" />
+<path d="M154 154 L154 162 L518 162 L518 154" fill="none" stroke="#1a2b6d" stroke-width="2"/>
+<line x1="336.0" y1="162.0" x2="336.0" y2="170.0" stroke="#1a2b6d" stroke-width="2" />
+<text x="336.0" y="188.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">8 numbers, none of them a square (8 = 2 × 4)</text>
+</svg>

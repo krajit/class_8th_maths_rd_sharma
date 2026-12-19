@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="878" height="252" viewBox="0 0 878 252" font-family="Arial, Helvetica, sans-serif">
+<title>General pyramids: a, b, c gives top a + 2b + c; a, b, c, d gives top a + 3b + 3c + d</title>
+<rect x="0" y="0" width="878" height="252" fill="#ffffff"/>
+<rect x="30.0" y="158.0" width="100.0" height="44.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="2"/>
+<text x="80.0" y="180.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">a</text>
+<rect x="130.0" y="158.0" width="100.0" height="44.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="2"/>
+<text x="180.0" y="180.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">b</text>
+<rect x="230.0" y="158.0" width="100.0" height="44.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="2"/>
+<text x="280.0" y="180.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">c</text>
+<rect x="80.0" y="114.0" width="100.0" height="44.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="2"/>
+<text x="130.0" y="136.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">a + b</text>
+<rect x="180.0" y="114.0" width="100.0" height="44.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="2"/>
+<text x="230.0" y="136.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">b + c</text>
+<rect x="130.0" y="70.0" width="100.0" height="44.0" fill="#e2efd9" stroke="#1a2b6d" stroke-width="2"/>
+<text x="180.0" y="92.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">a + 2b + c</text>
+<text x="180.0" y="226.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">3 rows</text>
+<rect x="400.0" y="158.0" width="112.0" height="44.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="2"/>
+<text x="456.0" y="180.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">a</text>
+<rect x="512.0" y="158.0" width="112.0" height="44.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="2"/>
+<text x="568.0" y="180.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">b</text>
+<rect x="624.0" y="158.0" width="112.0" height="44.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="2"/>
+<text x="680.0" y="180.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">c</text>
+<rect x="736.0" y="158.0" width="112.0" height="44.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="2"/>
+<text x="792.0" y="180.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">d</text>
+<rect x="456.0" y="114.0" width="112.0" height="44.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="2"/>
+<text x="512.0" y="136.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">a + b</text>
+<rect x="568.0" y="114.0" width="112.0" height="44.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="2"/>
+<text x="624.0" y="136.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">b + c</text>
+<rect x="680.0" y="114.0" width="112.0" height="44.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="2"/>
+<text x="736.0" y="136.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">c + d</text>
+<rect x="512.0" y="70.0" width="112.0" height="44.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="2"/>
+<text x="568.0" y="92.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">a + 2b + c</text>
+<rect x="624.0" y="70.0" width="112.0" height="44.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="2"/>
+<text x="680.0" y="92.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">b + 2c + d</text>
+<rect x="568.0" y="26.0" width="112.0" height="44.0" fill="#e2efd9" stroke="#1a2b6d" stroke-width="2"/>
+<text x="624.0" y="48.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">a + 3b + 3c + d</text>
+<text x="624.0" y="226.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">4 rows</text>
+</svg>

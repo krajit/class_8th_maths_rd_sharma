@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="550" height="345" viewBox="0 0 550 345" font-family="Arial, Helvetica, sans-serif">
+<title>A 40 m by 25 m lawn with two 3 m wide paths crossing in the middle, parallel to the sides; the centre square is shared</title>
+<rect x="0" y="0" width="550" height="345" fill="#ffffff"/>
+<polygon points="60.0,315.0 500.0,315.0 500.0,40.0 60.0,40.0" fill="#e2efd9" stroke="#1a2b6d" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="60.0,194.0 500.0,194.0 500.0,161.0 60.0,161.0" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="263.5,315.0 296.5,315.0 296.5,40.0 263.5,40.0" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="263.5,194.0 296.5,194.0 296.5,161.0 263.5,161.0" fill="#ece3f3" stroke="#1a2b6d" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="280.0" y="24.6" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">40 m</text>
+<text x="53.4" y="177.5" font-size="15" text-anchor="end" dominant-baseline="central" font-weight="normal" fill="#000000">25 m</text>
+<text x="170.0" y="148.9" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">path 3 m wide</text>
+<text x="304.2" y="89.5" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#000000">path 3 m wide</text>
+<text x="412.0" y="260.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">lawn</text>
+</svg>

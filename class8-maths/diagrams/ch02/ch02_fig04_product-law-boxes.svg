@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="260" viewBox="0 0 480 260" font-family="Arial, Helvetica, sans-serif">
+<title>Three boxes of 2 times four boxes of 2 give seven boxes of 2: 2 to the 3 times 2 to the 4 equals 2 to the 7</title>
+<rect x="0" y="0" width="480" height="260" fill="#ffffff"/>
+<rect x="40.0" y="50.0" width="40.0" height="40.0" fill="#dce8f8" stroke="#1a2b6d" stroke-width="2"/>
+<text x="60.0" y="70.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">2</text>
+<rect x="80.0" y="50.0" width="40.0" height="40.0" fill="#dce8f8" stroke="#1a2b6d" stroke-width="2"/>
+<text x="100.0" y="70.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">2</text>
+<rect x="120.0" y="50.0" width="40.0" height="40.0" fill="#dce8f8" stroke="#1a2b6d" stroke-width="2"/>
+<text x="140.0" y="70.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">2</text>
+<text x="100.0" y="28.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">2³ (3 factors)</text>
+<text x="190.0" y="70.0" font-size="22" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">×</text>
+<rect x="220.0" y="50.0" width="40.0" height="40.0" fill="#fbe3c4" stroke="#1a2b6d" stroke-width="2"/>
+<text x="240.0" y="70.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">2</text>
+<rect x="260.0" y="50.0" width="40.0" height="40.0" fill="#fbe3c4" stroke="#1a2b6d" stroke-width="2"/>
+<text x="280.0" y="70.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">2</text>
+<rect x="300.0" y="50.0" width="40.0" height="40.0" fill="#fbe3c4" stroke="#1a2b6d" stroke-width="2"/>
+<text x="320.0" y="70.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">2</text>
+<rect x="340.0" y="50.0" width="40.0" height="40.0" fill="#fbe3c4" stroke="#1a2b6d" stroke-width="2"/>
+<text x="360.0" y="70.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">2</text>
+<text x="300.0" y="28.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">2⁴ (4 factors)</text>
+<rect x="40.0" y="170.0" width="40.0" height="40.0" fill="#dce8f8" stroke="#1a2b6d" stroke-width="2"/>
+<text x="60.0" y="190.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">2</text>
+<rect x="80.0" y="170.0" width="40.0" height="40.0" fill="#dce8f8" stroke="#1a2b6d" stroke-width="2"/>
+<text x="100.0" y="190.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">2</text>
+<rect x="120.0" y="170.0" width="40.0" height="40.0" fill="#dce8f8" stroke="#1a2b6d" stroke-width="2"/>
+<text x="140.0" y="190.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">2</text>
+<rect x="160.0" y="170.0" width="40.0" height="40.0" fill="#fbe3c4" stroke="#1a2b6d" stroke-width="2"/>
+<text x="180.0" y="190.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">2</text>
+<rect x="200.0" y="170.0" width="40.0" height="40.0" fill="#fbe3c4" stroke="#1a2b6d" stroke-width="2"/>
+<text x="220.0" y="190.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">2</text>
+<rect x="240.0" y="170.0" width="40.0" height="40.0" fill="#fbe3c4" stroke="#1a2b6d" stroke-width="2"/>
+<text x="260.0" y="190.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">2</text>
+<rect x="280.0" y="170.0" width="40.0" height="40.0" fill="#fbe3c4" stroke="#1a2b6d" stroke-width="2"/>
+<text x="300.0" y="190.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">2</text>
+<text x="340.0" y="190.0" font-size="18" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#000000">= 2⁷ = 2³⁺⁴</text>
+<text x="180.0" y="236.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">3 + 4 = 7 factors of 2 in all</text>
+<line x1="180.0" y1="102.0" x2="180.0" y2="152.0" stroke="#1a2b6d" stroke-width="2" />
+<polygon points="180.0,160.0 174.0,150.0 186.0,150.0" fill="#1a2b6d" stroke="#1a2b6d" stroke-width="1" stroke-linejoin="round"/>
+</svg>

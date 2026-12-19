@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="540" viewBox="0 0 630 540" font-family="Arial, Helvetica, sans-serif">
+<title>A thermometer with a Celsius scale on the left and a Fahrenheit scale on the right: 100 C = 212 F (water boils), 37 C = 98.6 F (body temperature), 20 C = 68 F, 0 C = 32 F (water freezes), -40 C = -40 F</title>
+<rect x="0" y="0" width="630" height="540" fill="#ffffff"/>
+<rect x="316.0" y="40.0" width="28.0" height="440.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="2"/>
+<rect x="324.0" y="239.0" width="12.0" height="237.0" fill="#e8836b" stroke="#e8836b" stroke-width="0"/>
+<circle cx="330.0" cy="500.0" r="22.0" fill="#e8836b" stroke="#1a2b6d" stroke-width="2"/>
+<text x="270.0" y="28.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">°C</text>
+<text x="390.0" y="28.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">°F</text>
+<line x1="308.0" y1="50.0" x2="316.0" y2="50.0" stroke="#1f3b73" stroke-width="2" />
+<line x1="344.0" y1="50.0" x2="352.0" y2="50.0" stroke="#c9661a" stroke-width="2" />
+<text x="300.0" y="56.0" font-size="16" text-anchor="end" dominant-baseline="central" font-weight="bold" fill="#1f3b73">100</text>
+<text x="360.0" y="56.0" font-size="16" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#c9661a">212</text>
+<text x="430.0" y="56.0" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#000000">water boils</text>
+<line x1="308.0" y1="239.0" x2="316.0" y2="239.0" stroke="#1f3b73" stroke-width="2" />
+<line x1="344.0" y1="239.0" x2="352.0" y2="239.0" stroke="#c9661a" stroke-width="2" />
+<text x="300.0" y="245.0" font-size="16" text-anchor="end" dominant-baseline="central" font-weight="bold" fill="#1f3b73">37</text>
+<text x="360.0" y="245.0" font-size="16" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#c9661a">98.6</text>
+<text x="430.0" y="245.0" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#000000">body temperature</text>
+<line x1="308.0" y1="290.0" x2="316.0" y2="290.0" stroke="#1f3b73" stroke-width="2" />
+<line x1="344.0" y1="290.0" x2="352.0" y2="290.0" stroke="#c9661a" stroke-width="2" />
+<text x="300.0" y="296.0" font-size="16" text-anchor="end" dominant-baseline="central" font-weight="bold" fill="#1f3b73">20</text>
+<text x="360.0" y="296.0" font-size="16" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#c9661a">68</text>
+<text x="430.0" y="296.0" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#000000">room</text>
+<line x1="308.0" y1="350.0" x2="316.0" y2="350.0" stroke="#1f3b73" stroke-width="2" />
+<line x1="344.0" y1="350.0" x2="352.0" y2="350.0" stroke="#c9661a" stroke-width="2" />
+<text x="300.0" y="356.0" font-size="16" text-anchor="end" dominant-baseline="central" font-weight="bold" fill="#1f3b73">0</text>
+<text x="360.0" y="356.0" font-size="16" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#c9661a">32</text>
+<text x="430.0" y="356.0" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#000000">water freezes</text>
+<line x1="308.0" y1="470.0" x2="316.0" y2="470.0" stroke="#1f3b73" stroke-width="2" />
+<line x1="344.0" y1="470.0" x2="352.0" y2="470.0" stroke="#c9661a" stroke-width="2" />
+<text x="300.0" y="476.0" font-size="16" text-anchor="end" dominant-baseline="central" font-weight="bold" fill="#1f3b73">-40</text>
+<text x="360.0" y="476.0" font-size="16" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#c9661a">-40</text>
+<text x="430.0" y="476.0" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#000000">same on both!</text>
+<text x="40.0" y="170.0" font-size="16" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#000000">F = 9/5 × C + 32</text>
+<text x="40.0" y="198.0" font-size="16" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#000000">C = 5/9 × (F − 32)</text>
+</svg>

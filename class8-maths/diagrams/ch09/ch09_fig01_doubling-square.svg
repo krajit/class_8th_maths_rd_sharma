@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="360" viewBox="0 0 680 360" font-family="Arial, Helvetica, sans-serif">
+<title>Left: a square with its side doubled is made of 4 copies of the original. Right: the square drawn on the diagonal of a square is made of 4 equal triangles, while the original square has 2.</title>
+<rect x="0" y="0" width="680" height="360" fill="#ffffff"/>
+<text x="120.0" y="40.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">Double the side</text>
+<rect x="50.0" y="120.0" width="70.0" height="70.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="2"/>
+<rect x="50.0" y="190.0" width="70.0" height="70.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="2"/>
+<rect x="120.0" y="120.0" width="70.0" height="70.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="2"/>
+<rect x="120.0" y="190.0" width="70.0" height="70.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="2"/>
+<text x="85.0" y="225.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">1</text>
+<text x="120.0" y="288.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">area = 4 squares</text>
+<text x="120.0" y="310.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#1f3b73">(4 times, not 2 times)</text>
+<text x="470.0" y="40.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">Square on the diagonal</text>
+<polygon points="470.0,280.0 570.0,180.0 470.0,80.0 370.0,180.0" fill="#f6dcc4" stroke="#f6dcc4" stroke-width="0.1" stroke-linejoin="round"/>
+<polygon points="470.0,280.0 570.0,180.0 470.0,180.0" fill="#e9c9a8" stroke="#f6dcc4" stroke-width="0.1" stroke-linejoin="round"/>
+<rect x="470.0" y="180.0" width="100.0" height="100.0" fill="none" stroke="#1f3b73" stroke-width="2.5"/>
+<polygon points="470.0,280.0 570.0,180.0 470.0,80.0 370.0,180.0" fill="none" stroke="#c9661a" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="470.0" y1="80.0" x2="470.0" y2="180.0" stroke="#6b6b6b" stroke-width="1.5" stroke-dasharray="7 5"/>
+<line x1="370.0" y1="180.0" x2="470.0" y2="180.0" stroke="#6b6b6b" stroke-width="1.5" stroke-dasharray="7 5"/>
+<line x1="470.0" y1="280.0" x2="570.0" y2="180.0" stroke="#1a2b6d" stroke-width="2.5" />
+<text x="500.0" y="210.0" font-size="17" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">1</text>
+<text x="500.0" y="150.0" font-size="17" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">2</text>
+<text x="440.0" y="150.0" font-size="17" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">3</text>
+<text x="440.0" y="210.0" font-size="17" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">4</text>
+<text x="542.0" y="254.0" font-size="17" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">5</text>
+<text x="584.0" y="300.0" font-size="15" text-anchor="end" dominant-baseline="central" font-weight="bold" fill="#1f3b73">original square = triangles 1 + 5</text>
+<text x="470.0" y="330.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">square on diagonal = triangles 1 + 2 + 3 + 4</text>
+</svg>

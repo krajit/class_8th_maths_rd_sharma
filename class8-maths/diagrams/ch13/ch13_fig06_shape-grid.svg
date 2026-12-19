@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="296" viewBox="0 0 490 296" font-family="Arial, Helvetica, sans-serif">
+<title>A 3 by 3 grid of squares, circles and triangles; row totals 26, 20, 26 and column totals 24, 22, 26</title>
+<rect x="0" y="0" width="490" height="296" fill="#ffffff"/>
+<rect x="30.0" y="20.0" width="64.0" height="64.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="1.6"/>
+<rect x="47.0" y="37.0" width="30.0" height="30.0" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="2"/>
+<rect x="94.0" y="20.0" width="64.0" height="64.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="1.6"/>
+<circle cx="126.0" cy="52.0" r="16" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="2"/>
+<rect x="158.0" y="20.0" width="64.0" height="64.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="1.6"/>
+<rect x="175.0" y="37.0" width="30.0" height="30.0" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="2"/>
+<rect x="222.0" y="20.0" width="64.0" height="64.0" fill="#f2f2f2" stroke="#1a2b6d" stroke-width="1.6"/>
+<text x="254.0" y="52.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">26</text>
+<rect x="30.0" y="84.0" width="64.0" height="64.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="1.6"/>
+<circle cx="62.0" cy="116.0" r="16" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="2"/>
+<rect x="94.0" y="84.0" width="64.0" height="64.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="1.6"/>
+<circle cx="126.0" cy="116.0" r="16" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="2"/>
+<rect x="158.0" y="84.0" width="64.0" height="64.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="1.6"/>
+<polygon points="190.0,99.0 207.0,129.0 173.0,129.0" fill="#e2efd9" stroke="#1a2b6d" stroke-width="2" stroke-linejoin="round"/>
+<rect x="222.0" y="84.0" width="64.0" height="64.0" fill="#f2f2f2" stroke="#1a2b6d" stroke-width="1.6"/>
+<text x="254.0" y="116.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">20</text>
+<rect x="30.0" y="148.0" width="64.0" height="64.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="1.6"/>
+<polygon points="62.0,163.0 79.0,193.0 45.0,193.0" fill="#e2efd9" stroke="#1a2b6d" stroke-width="2" stroke-linejoin="round"/>
+<rect x="94.0" y="148.0" width="64.0" height="64.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="1.6"/>
+<rect x="111.0" y="165.0" width="30.0" height="30.0" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="2"/>
+<rect x="158.0" y="148.0" width="64.0" height="64.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="1.6"/>
+<polygon points="190.0,163.0 207.0,193.0 173.0,193.0" fill="#e2efd9" stroke="#1a2b6d" stroke-width="2" stroke-linejoin="round"/>
+<rect x="222.0" y="148.0" width="64.0" height="64.0" fill="#f2f2f2" stroke="#1a2b6d" stroke-width="1.6"/>
+<text x="254.0" y="180.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">26</text>
+<rect x="30.0" y="212.0" width="64.0" height="64.0" fill="#f2f2f2" stroke="#1a2b6d" stroke-width="1.6"/>
+<text x="62.0" y="244.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">24</text>
+<rect x="94.0" y="212.0" width="64.0" height="64.0" fill="#f2f2f2" stroke="#1a2b6d" stroke-width="1.6"/>
+<text x="126.0" y="244.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">22</text>
+<rect x="158.0" y="212.0" width="64.0" height="64.0" fill="#f2f2f2" stroke="#1a2b6d" stroke-width="1.6"/>
+<text x="190.0" y="244.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">26</text>
+<text x="350.0" y="104.0" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#000000">Row totals</text>
+<text x="350.0" y="128.0" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#000000">on the right,</text>
+<text x="350.0" y="232.0" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#000000">column totals</text>
+<text x="350.0" y="256.0" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#000000">below</text>
+</svg>

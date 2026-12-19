@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="864" height="368" viewBox="0 0 864 368" font-family="Arial, Helvetica, sans-serif">
+<title>A tree in which one person forwards a message to two people every hour: 1, 2, 4, 8 and 16 people</title>
+<rect x="0" y="0" width="864" height="368" fill="#ffffff"/>
+<line x1="312.0" y1="40.0" x2="176.0" y2="112.0" stroke="#1a2b6d" stroke-width="1.6" />
+<line x1="312.0" y1="40.0" x2="448.0" y2="112.0" stroke="#1a2b6d" stroke-width="1.6" />
+<line x1="176.0" y1="112.0" x2="108.0" y2="184.0" stroke="#1a2b6d" stroke-width="1.6" />
+<line x1="176.0" y1="112.0" x2="244.0" y2="184.0" stroke="#1a2b6d" stroke-width="1.6" />
+<line x1="448.0" y1="112.0" x2="380.0" y2="184.0" stroke="#1a2b6d" stroke-width="1.6" />
+<line x1="448.0" y1="112.0" x2="516.0" y2="184.0" stroke="#1a2b6d" stroke-width="1.6" />
+<line x1="108.0" y1="184.0" x2="74.0" y2="256.0" stroke="#1a2b6d" stroke-width="1.6" />
+<line x1="108.0" y1="184.0" x2="142.0" y2="256.0" stroke="#1a2b6d" stroke-width="1.6" />
+<line x1="244.0" y1="184.0" x2="210.0" y2="256.0" stroke="#1a2b6d" stroke-width="1.6" />
+<line x1="244.0" y1="184.0" x2="278.0" y2="256.0" stroke="#1a2b6d" stroke-width="1.6" />
+<line x1="380.0" y1="184.0" x2="346.0" y2="256.0" stroke="#1a2b6d" stroke-width="1.6" />
+<line x1="380.0" y1="184.0" x2="414.0" y2="256.0" stroke="#1a2b6d" stroke-width="1.6" />
+<line x1="516.0" y1="184.0" x2="482.0" y2="256.0" stroke="#1a2b6d" stroke-width="1.6" />
+<line x1="516.0" y1="184.0" x2="550.0" y2="256.0" stroke="#1a2b6d" stroke-width="1.6" />
+<line x1="74.0" y1="256.0" x2="57.0" y2="328.0" stroke="#1a2b6d" stroke-width="1.6" />
+<line x1="74.0" y1="256.0" x2="91.0" y2="328.0" stroke="#1a2b6d" stroke-width="1.6" />
+<line x1="142.0" y1="256.0" x2="125.0" y2="328.0" stroke="#1a2b6d" stroke-width="1.6" />
+<line x1="142.0" y1="256.0" x2="159.0" y2="328.0" stroke="#1a2b6d" stroke-width="1.6" />
+<line x1="210.0" y1="256.0" x2="193.0" y2="328.0" stroke="#1a2b6d" stroke-width="1.6" />
+<line x1="210.0" y1="256.0" x2="227.0" y2="328.0" stroke="#1a2b6d" stroke-width="1.6" />
+<line x1="278.0" y1="256.0" x2="261.0" y2="328.0" stroke="#1a2b6d" stroke-width="1.6" />
+<line x1="278.0" y1="256.0" x2="295.0" y2="328.0" stroke="#1a2b6d" stroke-width="1.6" />
+<line x1="346.0" y1="256.0" x2="329.0" y2="328.0" stroke="#1a2b6d" stroke-width="1.6" />
+<line x1="346.0" y1="256.0" x2="363.0" y2="328.0" stroke="#1a2b6d" stroke-width="1.6" />
+<line x1="414.0" y1="256.0" x2="397.0" y2="328.0" stroke="#1a2b6d" stroke-width="1.6" />
+<line x1="414.0" y1="256.0" x2="431.0" y2="328.0" stroke="#1a2b6d" stroke-width="1.6" />
+<line x1="482.0" y1="256.0" x2="465.0" y2="328.0" stroke="#1a2b6d" stroke-width="1.6" />
+<line x1="482.0" y1="256.0" x2="499.0" y2="328.0" stroke="#1a2b6d" stroke-width="1.6" />
+<line x1="550.0" y1="256.0" x2="533.0" y2="328.0" stroke="#1a2b6d" stroke-width="1.6" />
+<line x1="550.0" y1="256.0" x2="567.0" y2="328.0" stroke="#1a2b6d" stroke-width="1.6" />
+<circle cx="312.0" cy="40.0" r="9" fill="#c9661a" stroke="#c9661a" stroke-width="1"/>
+<circle cx="176.0" cy="112.0" r="9" fill="#1a2b6d" stroke="#1a2b6d" stroke-width="1"/>
+<circle cx="448.0" cy="112.0" r="9" fill="#1a2b6d" stroke="#1a2b6d" stroke-width="1"/>
+<circle cx="108.0" cy="184.0" r="9" fill="#1a2b6d" stroke="#1a2b6d" stroke-width="1"/>
+<circle cx="244.0" cy="184.0" r="9" fill="#1a2b6d" stroke="#1a2b6d" stroke-width="1"/>
+<circle cx="380.0" cy="184.0" r="9" fill="#1a2b6d" stroke="#1a2b6d" stroke-width="1"/>
+<circle cx="516.0" cy="184.0" r="9" fill="#1a2b6d" stroke="#1a2b6d" stroke-width="1"/>
+<circle cx="74.0" cy="256.0" r="9" fill="#1a2b6d" stroke="#1a2b6d" stroke-width="1"/>
+<circle cx="142.0" cy="256.0" r="9" fill="#1a2b6d" stroke="#1a2b6d" stroke-width="1"/>
+<circle cx="210.0" cy="256.0" r="9" fill="#1a2b6d" stroke="#1a2b6d" stroke-width="1"/>
+<circle cx="278.0" cy="256.0" r="9" fill="#1a2b6d" stroke="#1a2b6d" stroke-width="1"/>
+<circle cx="346.0" cy="256.0" r="9" fill="#1a2b6d" stroke="#1a2b6d" stroke-width="1"/>
+<circle cx="414.0" cy="256.0" r="9" fill="#1a2b6d" stroke="#1a2b6d" stroke-width="1"/>
+<circle cx="482.0" cy="256.0" r="9" fill="#1a2b6d" stroke="#1a2b6d" stroke-width="1"/>
+<circle cx="550.0" cy="256.0" r="9" fill="#1a2b6d" stroke="#1a2b6d" stroke-width="1"/>
+<circle cx="57.0" cy="328.0" r="9" fill="#1a2b6d" stroke="#1a2b6d" stroke-width="1"/>
+<circle cx="91.0" cy="328.0" r="9" fill="#1a2b6d" stroke="#1a2b6d" stroke-width="1"/>
+<circle cx="125.0" cy="328.0" r="9" fill="#1a2b6d" stroke="#1a2b6d" stroke-width="1"/>
+<circle cx="159.0" cy="328.0" r="9" fill="#1a2b6d" stroke="#1a2b6d" stroke-width="1"/>
+<circle cx="193.0" cy="328.0" r="9" fill="#1a2b6d" stroke="#1a2b6d" stroke-width="1"/>
+<circle cx="227.0" cy="328.0" r="9" fill="#1a2b6d" stroke="#1a2b6d" stroke-width="1"/>
+<circle cx="261.0" cy="328.0" r="9" fill="#1a2b6d" stroke="#1a2b6d" stroke-width="1"/>
+<circle cx="295.0" cy="328.0" r="9" fill="#1a2b6d" stroke="#1a2b6d" stroke-width="1"/>
+<circle cx="329.0" cy="328.0" r="9" fill="#1a2b6d" stroke="#1a2b6d" stroke-width="1"/>
+<circle cx="363.0" cy="328.0" r="9" fill="#1a2b6d" stroke="#1a2b6d" stroke-width="1"/>
+<circle cx="397.0" cy="328.0" r="9" fill="#1a2b6d" stroke="#1a2b6d" stroke-width="1"/>
+<circle cx="431.0" cy="328.0" r="9" fill="#1a2b6d" stroke="#1a2b6d" stroke-width="1"/>
+<circle cx="465.0" cy="328.0" r="9" fill="#1a2b6d" stroke="#1a2b6d" stroke-width="1"/>
+<circle cx="499.0" cy="328.0" r="9" fill="#1a2b6d" stroke="#1a2b6d" stroke-width="1"/>
+<circle cx="533.0" cy="328.0" r="9" fill="#1a2b6d" stroke="#1a2b6d" stroke-width="1"/>
+<circle cx="567.0" cy="328.0" r="9" fill="#1a2b6d" stroke="#1a2b6d" stroke-width="1"/>
+<text x="614.0" y="40.0" font-size="16" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#000000">Start: 1 person</text>
+<text x="614.0" y="112.0" font-size="16" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#000000">Hour 1: 2 people = 2¹</text>
+<text x="614.0" y="184.0" font-size="16" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#000000">Hour 2: 4 people = 2²</text>
+<text x="614.0" y="256.0" font-size="16" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#000000">Hour 3: 8 people = 2³</text>
+<text x="614.0" y="328.0" font-size="16" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#000000">Hour 4: 16 people = 2⁴</text>
+</svg>

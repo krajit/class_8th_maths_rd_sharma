@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="203" viewBox="0 0 960 203" font-family="Arial, Helvetica, sans-serif">
+<title>Arrangements of six squares for Exercise 11C, Question 2 (a) to (d), and a numbered net for Question 6</title>
+<rect x="0" y="0" width="960" height="203" fill="#ffffff"/>
+<rect x="30.0" y="30.0" width="32.0" height="32.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="2"/>
+<rect x="30.0" y="62.0" width="32.0" height="32.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="2"/>
+<rect x="62.0" y="62.0" width="32.0" height="32.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="2"/>
+<rect x="94.0" y="62.0" width="32.0" height="32.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="2"/>
+<rect x="126.0" y="62.0" width="32.0" height="32.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="2"/>
+<rect x="126.0" y="94.0" width="32.0" height="32.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="2"/>
+<text x="94.0" y="180.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">Q2 (a)</text>
+<rect x="200.0" y="30.0" width="32.0" height="32.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="2"/>
+<rect x="232.0" y="30.0" width="32.0" height="32.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="2"/>
+<rect x="264.0" y="30.0" width="32.0" height="32.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="2"/>
+<rect x="200.0" y="62.0" width="32.0" height="32.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="2"/>
+<rect x="232.0" y="62.0" width="32.0" height="32.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="2"/>
+<rect x="264.0" y="62.0" width="32.0" height="32.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="2"/>
+<text x="264.0" y="180.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">Q2 (b)</text>
+<rect x="370.0" y="30.0" width="32.0" height="32.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="2"/>
+<rect x="370.0" y="62.0" width="32.0" height="32.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="2"/>
+<rect x="402.0" y="62.0" width="32.0" height="32.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="2"/>
+<rect x="434.0" y="62.0" width="32.0" height="32.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="2"/>
+<rect x="434.0" y="94.0" width="32.0" height="32.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="2"/>
+<rect x="466.0" y="94.0" width="32.0" height="32.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="2"/>
+<text x="434.0" y="180.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">Q2 (c)</text>
+<rect x="540.0" y="30.0" width="32.0" height="32.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="2"/>
+<rect x="572.0" y="30.0" width="32.0" height="32.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="2"/>
+<rect x="572.0" y="62.0" width="32.0" height="32.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="2"/>
+<rect x="604.0" y="62.0" width="32.0" height="32.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="2"/>
+<rect x="604.0" y="94.0" width="32.0" height="32.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="2"/>
+<rect x="604.0" y="126.0" width="32.0" height="32.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="2"/>
+<text x="604.0" y="180.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">Q2 (d)</text>
+<rect x="720.0" y="60.0" width="40.0" height="40.0" fill="#e2efd9" stroke="#1a2b6d" stroke-width="2"/>
+<text x="740.0" y="80.0" font-size="20" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">1</text>
+<rect x="760.0" y="60.0" width="40.0" height="40.0" fill="#e2efd9" stroke="#1a2b6d" stroke-width="2"/>
+<text x="780.0" y="80.0" font-size="20" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">2</text>
+<rect x="800.0" y="60.0" width="40.0" height="40.0" fill="#e2efd9" stroke="#1a2b6d" stroke-width="2"/>
+<text x="820.0" y="80.0" font-size="20" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">3</text>
+<rect x="800.0" y="100.0" width="40.0" height="40.0" fill="#e2efd9" stroke="#1a2b6d" stroke-width="2"/>
+<text x="820.0" y="120.0" font-size="20" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">4</text>
+<rect x="840.0" y="100.0" width="40.0" height="40.0" fill="#e2efd9" stroke="#1a2b6d" stroke-width="2"/>
+<text x="860.0" y="120.0" font-size="20" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">5</text>
+<rect x="880.0" y="100.0" width="40.0" height="40.0" fill="#e2efd9" stroke="#1a2b6d" stroke-width="2"/>
+<text x="900.0" y="120.0" font-size="20" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">6</text>
+<text x="820.0" y="180.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">Q6</text>
+</svg>

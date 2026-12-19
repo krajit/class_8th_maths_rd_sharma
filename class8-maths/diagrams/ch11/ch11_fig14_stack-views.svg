@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="310" viewBox="0 0 860 310" font-family="Arial, Helvetica, sans-serif">
+<title>A stack of six identical cubes with its front view, side view (from the right) and top view</title>
+<rect x="0" y="0" width="860" height="310" fill="#ffffff"/>
+<polygon points="190.0,66.0 228.1,88.0 190.0,110.0 151.9,88.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="228.1,132.0 190.0,154.0 190.0,110.0 228.1,88.0" fill="#7f9fd4" stroke="#1a2b6d" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="151.9,132.0 190.0,154.0 190.0,110.0 151.9,88.0" fill="#a9c1e6" stroke="#1a2b6d" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="151.9,88.0 190.0,110.0 151.9,132.0 113.8,110.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="190.0,154.0 151.9,176.0 151.9,132.0 190.0,110.0" fill="#7f9fd4" stroke="#1a2b6d" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="113.8,154.0 151.9,176.0 151.9,132.0 113.8,110.0" fill="#a9c1e6" stroke="#1a2b6d" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="228.1,88.0 266.2,110.0 228.1,132.0 190.0,110.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="266.2,154.0 228.1,176.0 228.1,132.0 266.2,110.0" fill="#7f9fd4" stroke="#1a2b6d" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="190.0,154.0 228.1,176.0 228.1,132.0 190.0,110.0" fill="#a9c1e6" stroke="#1a2b6d" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="190.0,22.0 228.1,44.0 190.0,66.0 151.9,44.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="228.1,88.0 190.0,110.0 190.0,66.0 228.1,44.0" fill="#7f9fd4" stroke="#1a2b6d" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="151.9,88.0 190.0,110.0 190.0,66.0 151.9,44.0" fill="#a9c1e6" stroke="#1a2b6d" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="190.0,110.0 228.1,132.0 190.0,154.0 151.9,132.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="228.1,176.0 190.0,198.0 190.0,154.0 228.1,132.0" fill="#7f9fd4" stroke="#1a2b6d" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="151.9,176.0 190.0,198.0 190.0,154.0 151.9,132.0" fill="#a9c1e6" stroke="#1a2b6d" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="266.2,110.0 304.3,132.0 266.2,154.0 228.1,132.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="304.3,176.0 266.2,198.0 266.2,154.0 304.3,132.0" fill="#7f9fd4" stroke="#1a2b6d" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="228.1,176.0 266.2,198.0 266.2,154.0 228.1,132.0" fill="#a9c1e6" stroke="#1a2b6d" stroke-width="1.6" stroke-linejoin="round"/>
+<line x1="72.8" y1="209.0" x2="120.8" y2="175.0" stroke="#c9661a" stroke-width="2" />
+<polygon points="120.8,175.0 109.0,177.3 114.8,185.4" fill="#c9661a"/>
+<text x="66.8" y="219.0" font-size="15" text-anchor="end" dominant-baseline="central" font-weight="bold" fill="#c9661a">Front</text>
+<line x1="345.3" y1="231.0" x2="297.3" y2="197.0" stroke="#c9661a" stroke-width="2" />
+<polygon points="297.3,197.0 303.3,207.4 309.1,199.3" fill="#c9661a"/>
+<text x="351.3" y="241.0" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#c9661a">Side</text>
+<text x="190.0" y="290.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">(a) The stack</text>
+<rect x="400.0" y="156.0" width="36.0" height="36.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="2"/>
+<rect x="400.0" y="120.0" width="36.0" height="36.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="2"/>
+<rect x="436.0" y="156.0" width="36.0" height="36.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="2"/>
+<rect x="472.0" y="156.0" width="36.0" height="36.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="2"/>
+<text x="454.0" y="214.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">(b) Front view</text>
+<rect x="570.0" y="156.0" width="36.0" height="36.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="2"/>
+<rect x="570.0" y="120.0" width="36.0" height="36.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="2"/>
+<rect x="606.0" y="156.0" width="36.0" height="36.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="2"/>
+<text x="606.0" y="214.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">(c) Side view</text>
+<rect x="710.0" y="120.0" width="36.0" height="36.0" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="2"/>
+<rect x="746.0" y="120.0" width="36.0" height="36.0" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="2"/>
+<rect x="782.0" y="120.0" width="36.0" height="36.0" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="2"/>
+<rect x="710.0" y="156.0" width="36.0" height="36.0" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="2"/>
+<rect x="746.0" y="156.0" width="36.0" height="36.0" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="2"/>
+<text x="764.0" y="214.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">(d) Top view</text>
+<text x="764.0" y="102.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#6b6b6b">back</text>
+</svg>

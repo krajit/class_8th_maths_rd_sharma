@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="670" height="380" viewBox="0 0 670 380" font-family="Arial, Helvetica, sans-serif">
+<title>Distance-time line graph of a bus from 7:00 to 10:00; flat between 8:00 and 8:30 at 40 km; 105 km at 10:00</title>
+<rect x="0" y="0" width="670" height="380" fill="#ffffff"/>
+<line x1="90.0" y1="320.0" x2="630.0" y2="320.0" stroke="#d9d9d9" stroke-width="1" />
+<text x="80.0" y="320.0" font-size="14" text-anchor="end" dominant-baseline="central" font-weight="normal" fill="#000000">0</text>
+<line x1="90.0" y1="296.4" x2="630.0" y2="296.4" stroke="#d9d9d9" stroke-width="1" />
+<text x="80.0" y="296.4" font-size="14" text-anchor="end" dominant-baseline="central" font-weight="normal" fill="#000000">10</text>
+<line x1="90.0" y1="272.7" x2="630.0" y2="272.7" stroke="#d9d9d9" stroke-width="1" />
+<text x="80.0" y="272.7" font-size="14" text-anchor="end" dominant-baseline="central" font-weight="normal" fill="#000000">20</text>
+<line x1="90.0" y1="249.1" x2="630.0" y2="249.1" stroke="#d9d9d9" stroke-width="1" />
+<text x="80.0" y="249.1" font-size="14" text-anchor="end" dominant-baseline="central" font-weight="normal" fill="#000000">30</text>
+<line x1="90.0" y1="225.5" x2="630.0" y2="225.5" stroke="#d9d9d9" stroke-width="1" />
+<text x="80.0" y="225.5" font-size="14" text-anchor="end" dominant-baseline="central" font-weight="normal" fill="#000000">40</text>
+<line x1="90.0" y1="201.8" x2="630.0" y2="201.8" stroke="#d9d9d9" stroke-width="1" />
+<text x="80.0" y="201.8" font-size="14" text-anchor="end" dominant-baseline="central" font-weight="normal" fill="#000000">50</text>
+<line x1="90.0" y1="178.2" x2="630.0" y2="178.2" stroke="#d9d9d9" stroke-width="1" />
+<text x="80.0" y="178.2" font-size="14" text-anchor="end" dominant-baseline="central" font-weight="normal" fill="#000000">60</text>
+<line x1="90.0" y1="154.5" x2="630.0" y2="154.5" stroke="#d9d9d9" stroke-width="1" />
+<text x="80.0" y="154.5" font-size="14" text-anchor="end" dominant-baseline="central" font-weight="normal" fill="#000000">70</text>
+<line x1="90.0" y1="130.9" x2="630.0" y2="130.9" stroke="#d9d9d9" stroke-width="1" />
+<text x="80.0" y="130.9" font-size="14" text-anchor="end" dominant-baseline="central" font-weight="normal" fill="#000000">80</text>
+<line x1="90.0" y1="107.3" x2="630.0" y2="107.3" stroke="#d9d9d9" stroke-width="1" />
+<text x="80.0" y="107.3" font-size="14" text-anchor="end" dominant-baseline="central" font-weight="normal" fill="#000000">90</text>
+<line x1="90.0" y1="83.6" x2="630.0" y2="83.6" stroke="#d9d9d9" stroke-width="1" />
+<text x="80.0" y="83.6" font-size="14" text-anchor="end" dominant-baseline="central" font-weight="normal" fill="#000000">100</text>
+<line x1="90.0" y1="60.0" x2="630.0" y2="60.0" stroke="#d9d9d9" stroke-width="1" />
+<text x="80.0" y="60.0" font-size="14" text-anchor="end" dominant-baseline="central" font-weight="normal" fill="#000000">110</text>
+<line x1="90.0" y1="320.0" x2="90.0" y2="325.0" stroke="#1a2b6d" stroke-width="1.6" />
+<text x="90.0" y="340.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">7:00</text>
+<line x1="180.0" y1="320.0" x2="180.0" y2="325.0" stroke="#1a2b6d" stroke-width="1.6" />
+<text x="180.0" y="340.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">7:30</text>
+<line x1="270.0" y1="320.0" x2="270.0" y2="325.0" stroke="#1a2b6d" stroke-width="1.6" />
+<text x="270.0" y="340.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">8:00</text>
+<line x1="360.0" y1="320.0" x2="360.0" y2="325.0" stroke="#1a2b6d" stroke-width="1.6" />
+<text x="360.0" y="340.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">8:30</text>
+<line x1="450.0" y1="320.0" x2="450.0" y2="325.0" stroke="#1a2b6d" stroke-width="1.6" />
+<text x="450.0" y="340.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">9:00</text>
+<line x1="540.0" y1="320.0" x2="540.0" y2="325.0" stroke="#1a2b6d" stroke-width="1.6" />
+<text x="540.0" y="340.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">9:30</text>
+<line x1="630.0" y1="320.0" x2="630.0" y2="325.0" stroke="#1a2b6d" stroke-width="1.6" />
+<text x="630.0" y="340.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">10:00</text>
+<line x1="90.0" y1="320.0" x2="640.0" y2="320.0" stroke="#1a2b6d" stroke-width="2" />
+<line x1="90.0" y1="320.0" x2="90.0" y2="50.0" stroke="#1a2b6d" stroke-width="2" />
+<text x="360.0" y="364.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">time</text>
+<text x="38.0" y="190.0" font-size="15" text-anchor="middle" font-weight="bold" fill="#1a1a1a" transform="rotate(-90 38.0 190.0)">distance from depot (km)</text>
+<polyline points="90.0,320.0 180.0,277.5 270.0,225.5 360.0,225.5 450.0,154.5 540.0,102.5 630.0,71.8" fill="none" stroke="#1f3b73" stroke-width="2.5"/>
+<circle cx="90.0" cy="320.0" r="5" fill="#1f3b73" stroke="#1f3b73" stroke-width="1"/>
+<circle cx="180.0" cy="277.5" r="5" fill="#1f3b73" stroke="#1f3b73" stroke-width="1"/>
+<circle cx="270.0" cy="225.5" r="5" fill="#1f3b73" stroke="#1f3b73" stroke-width="1"/>
+<circle cx="360.0" cy="225.5" r="5" fill="#1f3b73" stroke="#1f3b73" stroke-width="1"/>
+<circle cx="450.0" cy="154.5" r="5" fill="#1f3b73" stroke="#1f3b73" stroke-width="1"/>
+<circle cx="540.0" cy="102.5" r="5" fill="#1f3b73" stroke="#1f3b73" stroke-width="1"/>
+<circle cx="630.0" cy="71.8" r="5" fill="#1f3b73" stroke="#1f3b73" stroke-width="1"/>
+<text x="360.0" y="30.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">A bus journey</text>
+</svg>

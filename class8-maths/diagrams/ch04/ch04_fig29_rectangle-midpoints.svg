@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="360" viewBox="0 0 500 360" font-family="Arial, Helvetica, sans-serif">
+<title>Rectangle ABCD, 8 cm by 6 cm, with P, Q, R, S the midpoints of AB, BC, CD, DA joined to form PQRS; PR and QS dashed</title>
+<rect x="0" y="0" width="500" height="360" fill="#ffffff"/>
+<polygon points="70.0,310.0 430.0,310.0 430.0,40.0 70.0,40.0" fill="#dce8f8" stroke="#1a2b6d" stroke-width="2.4" stroke-linejoin="round"/>
+<polygon points="250.0,310.0 430.0,175.0 250.0,40.0 70.0,175.0" fill="#fbe3c4" stroke="#1a2b6d" stroke-width="2.4" stroke-linejoin="round"/>
+<line x1="250.0" y1="310.0" x2="250.0" y2="40.0" stroke="#1a2b6d" stroke-width="1.6" stroke-dasharray="7 5"/>
+<line x1="430.0" y1="175.0" x2="70.0" y2="175.0" stroke="#1a2b6d" stroke-width="1.6" stroke-dasharray="7 5"/>
+<polyline points="83.0,310.0 83.0,297.0 70.0,297.0" fill="none" stroke="#1a2b6d" stroke-width="1.5"/>
+<polyline points="430.0,297.0 417.0,297.0 417.0,310.0" fill="none" stroke="#1a2b6d" stroke-width="1.5"/>
+<polyline points="417.0,40.0 417.0,53.0 430.0,53.0" fill="none" stroke="#1a2b6d" stroke-width="1.5"/>
+<polyline points="70.0,53.0 83.0,53.0 83.0,40.0" fill="none" stroke="#1a2b6d" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="160.0" y="292.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">4 cm</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="340.0" y="292.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">4 cm</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="404.0" y="242.5" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">3 cm</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="404.0" y="107.5" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">3 cm</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="54.0" y="322.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">A</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="446.0" y="322.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">B</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="446.0" y="28.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">C</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="54.0" y="28.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">D</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="250.0" y="332.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">P</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="450.0" y="175.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">Q</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="250.0" y="20.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">R</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="50.0" y="175.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">S</text>
+</svg>

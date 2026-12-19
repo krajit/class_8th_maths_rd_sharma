@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="247" viewBox="0 0 820 247" font-family="Arial, Helvetica, sans-serif">
+<title>Sierpinski triangle: steps 0 to 3</title>
+<rect x="0" y="0" width="820" height="247" fill="#ffffff"/>
+<polygon points="110.0,30.0 25.0,177.2 195.0,177.2" fill="#ffffff" stroke="#1a2b6d" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="110.0,30.0 25.0,177.2 195.0,177.2" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="110.0,30.0 25.0,177.2 195.0,177.2" fill="none" stroke="#1a2b6d" stroke-width="2" stroke-linejoin="round"/>
+<text x="110.0" y="201.2" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">Step 0</text>
+<text x="110.0" y="225.2" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#1f3b73">1 triangle</text>
+<polygon points="310.0,30.0 225.0,177.2 395.0,177.2" fill="#ffffff" stroke="#1a2b6d" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="310.0,30.0 267.5,103.6 352.5,103.6" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="267.5,103.6 225.0,177.2 310.0,177.2" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="352.5,103.6 310.0,177.2 395.0,177.2" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="310.0,30.0 225.0,177.2 395.0,177.2" fill="none" stroke="#1a2b6d" stroke-width="2" stroke-linejoin="round"/>
+<text x="310.0" y="201.2" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">Step 1</text>
+<text x="310.0" y="225.2" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#1f3b73">3 triangles</text>
+<polygon points="510.0,30.0 425.0,177.2 595.0,177.2" fill="#ffffff" stroke="#1a2b6d" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="510.0,30.0 488.8,66.8 531.2,66.8" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="488.8,66.8 467.5,103.6 510.0,103.6" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="531.2,66.8 510.0,103.6 552.5,103.6" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="467.5,103.6 446.2,140.4 488.8,140.4" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="446.2,140.4 425.0,177.2 467.5,177.2" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="488.8,140.4 467.5,177.2 510.0,177.2" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="552.5,103.6 531.2,140.4 573.8,140.4" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="531.2,140.4 510.0,177.2 552.5,177.2" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="573.8,140.4 552.5,177.2 595.0,177.2" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="510.0,30.0 425.0,177.2 595.0,177.2" fill="none" stroke="#1a2b6d" stroke-width="2" stroke-linejoin="round"/>
+<text x="510.0" y="201.2" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">Step 2</text>
+<text x="510.0" y="225.2" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#1f3b73">9 triangles</text>
+<polygon points="710.0,30.0 625.0,177.2 795.0,177.2" fill="#ffffff" stroke="#1a2b6d" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="710.0,30.0 699.4,48.4 720.6,48.4" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="699.4,48.4 688.8,66.8 710.0,66.8" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="720.6,48.4 710.0,66.8 731.2,66.8" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="688.8,66.8 678.1,85.2 699.4,85.2" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="678.1,85.2 667.5,103.6 688.8,103.6" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="699.4,85.2 688.8,103.6 710.0,103.6" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="731.2,66.8 720.6,85.2 741.9,85.2" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="720.6,85.2 710.0,103.6 731.2,103.6" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="741.9,85.2 731.2,103.6 752.5,103.6" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="667.5,103.6 656.9,122.0 678.1,122.0" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="656.9,122.0 646.2,140.4 667.5,140.4" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="678.1,122.0 667.5,140.4 688.8,140.4" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="646.2,140.4 635.6,158.8 656.9,158.8" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="635.6,158.8 625.0,177.2 646.2,177.2" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="656.9,158.8 646.2,177.2 667.5,177.2" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="688.8,140.4 678.1,158.8 699.4,158.8" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="678.1,158.8 667.5,177.2 688.8,177.2" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="699.4,158.8 688.8,177.2 710.0,177.2" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="752.5,103.6 741.9,122.0 763.1,122.0" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="741.9,122.0 731.2,140.4 752.5,140.4" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="763.1,122.0 752.5,140.4 773.8,140.4" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="731.2,140.4 720.6,158.8 741.9,158.8" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="720.6,158.8 710.0,177.2 731.2,177.2" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="741.9,158.8 731.2,177.2 752.5,177.2" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="773.8,140.4 763.1,158.8 784.4,158.8" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="763.1,158.8 752.5,177.2 773.8,177.2" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="784.4,158.8 773.8,177.2 795.0,177.2" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="710.0,30.0 625.0,177.2 795.0,177.2" fill="none" stroke="#1a2b6d" stroke-width="2" stroke-linejoin="round"/>
+<text x="710.0" y="201.2" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">Step 3</text>
+<text x="710.0" y="225.2" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#1f3b73">27 triangles</text>
+</svg>

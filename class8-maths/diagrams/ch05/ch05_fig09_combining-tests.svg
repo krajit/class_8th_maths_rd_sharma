@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="340" viewBox="0 0 800 340" font-family="Arial, Helvetica, sans-serif">
+<title>Checking divisibility by 36 with the tests for 4 and 9 works because 4 and 9 share no factor; using 3 and 12 fails because 12 passes both but is not a multiple of 36; a list of useful factor pairs</title>
+<rect x="0" y="0" width="800" height="340" fill="#ffffff"/>
+<rect x="20.0" y="20.0" width="370.0" height="200.0" rx="10" fill="#eef3fb" stroke="#1f3b73" stroke-width="2"/>
+<text x="205.0" y="50.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">This works: 36 = 4 × 9</text>
+<text x="205.0" y="76.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">4 and 9 have no common factor except 1</text>
+<text x="205.0" y="112.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">Divisible by 4? (last two digits)</text>
+<text x="205.0" y="138.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">Divisible by 9? (digit sum)</text>
+<text x="205.0" y="176.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">Both yes  ⇒  divisible by 36</text>
+<rect x="410.0" y="20.0" width="370.0" height="200.0" rx="10" fill="#fbefe4" stroke="#c9661a" stroke-width="2"/>
+<text x="595.0" y="50.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">This does NOT work: 36 = 3 × 12</text>
+<text x="595.0" y="76.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">3 and 12 share the factor 3</text>
+<text x="595.0" y="112.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">12 is divisible by 3 and by 12,</text>
+<text x="595.0" y="138.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">but 12 is not divisible by 36.</text>
+<text x="595.0" y="176.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">Use factors with no common factor</text>
+<text x="400.0" y="255.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">Useful pairs:</text>
+<text x="70.0" y="287.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">6 = 2 × 3</text>
+<text x="290.0" y="287.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">12 = 3 × 4</text>
+<text x="510.0" y="287.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">15 = 3 × 5</text>
+<text x="730.0" y="287.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">18 = 2 × 9</text>
+<text x="70.0" y="315.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">36 = 4 × 9</text>
+<text x="290.0" y="315.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">45 = 5 × 9</text>
+<text x="510.0" y="315.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">72 = 8 × 9</text>
+<text x="730.0" y="315.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">88 = 8 × 11</text>
+</svg>

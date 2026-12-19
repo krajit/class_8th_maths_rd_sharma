@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="610" height="370" viewBox="0 0 610 370" font-family="Arial, Helvetica, sans-serif">
+<title>Map with scale 1 cm = 4 km. Rampur and Sitapur are 3.5 cm apart on a straight road. A second route goes through Kheda: Rampur to Kheda 2.4 cm and Kheda to Sitapur 2.1 cm</title>
+<rect x="0" y="0" width="610" height="370" fill="#ffffff"/>
+<rect x="20.0" y="20.0" width="570.0" height="330.0" fill="#fbfaf3" stroke="#6b6b6b" stroke-width="1.5"/>
+<line x1="90.0" y1="250.0" x2="510.0" y2="250.0" stroke="#1f3b73" stroke-width="3" />
+<line x1="90.0" y1="250.0" x2="323.1" y2="80.9" stroke="#c9661a" stroke-width="3" />
+<line x1="323.1" y1="80.9" x2="510.0" y2="250.0" stroke="#c9661a" stroke-width="3" />
+<circle cx="90.0" cy="250.0" r="7.0" fill="#1a2b6d" stroke="#1a2b6d" stroke-width="2"/>
+<text x="90.0" y="280.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">Rampur</text>
+<circle cx="510.0" cy="250.0" r="7.0" fill="#1a2b6d" stroke="#1a2b6d" stroke-width="2"/>
+<text x="510.0" y="280.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">Sitapur</text>
+<circle cx="323.1" cy="80.9" r="7.0" fill="#1a2b6d" stroke="#1a2b6d" stroke-width="2"/>
+<text x="323.1" y="64.9" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">Kheda</text>
+<text x="300.0" y="236.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">3.5 cm</text>
+<text x="192.6" y="165.5" font-size="15" text-anchor="end" dominant-baseline="central" font-weight="bold" fill="#c9661a">2.4 cm</text>
+<text x="430.6" y="165.5" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#c9661a">2.1 cm</text>
+<rect x="60.0" y="312.0" width="120.0" height="8.0" fill="#1a2b6d" stroke="#1a2b6d" stroke-width="1"/>
+<text x="192.0" y="320.0" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#000000">1 cm on the map = 4 km</text>
+<polygon points="550.0,60.0 541.0,86.0 559.0,86.0" fill="#1a2b6d" stroke="#1a2b6d" stroke-width="2"/>
+<text x="550.0" y="106.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">N</text>
+</svg>

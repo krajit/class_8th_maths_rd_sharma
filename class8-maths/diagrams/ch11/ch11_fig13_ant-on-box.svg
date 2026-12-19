@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="290" viewBox="0 0 900 290" font-family="Arial, Helvetica, sans-serif">
+<title>Ant at one corner of a 12 cm by 3 cm by 2 cm box and sugar at the opposite corner; on the net the path is a straight line of 13 cm</title>
+<rect x="0" y="0" width="900" height="290" fill="#ffffff"/>
+<polygon points="50.0,200.0 362.0,200.0 362.0,148.0 50.0,148.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="50.0,148.0 362.0,148.0 395.1,114.9 83.1,114.9" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="362.0,200.0 395.1,166.9 395.1,114.9 362.0,148.0" fill="#a9c1e6" stroke="#1a2b6d" stroke-width="2.2" stroke-linejoin="round"/>
+<line x1="83.1" y1="166.9" x2="395.1" y2="166.9" stroke="#6b6b6b" stroke-width="1.6" stroke-dasharray="6,5"/>
+<line x1="83.1" y1="166.9" x2="83.1" y2="114.9" stroke="#6b6b6b" stroke-width="1.6" stroke-dasharray="6,5"/>
+<line x1="83.1" y1="166.9" x2="50.0" y2="200.0" stroke="#6b6b6b" stroke-width="1.6" stroke-dasharray="6,5"/>
+<line x1="50.0" y1="200.0" x2="174.8" y2="148.0" stroke="#c9661a" stroke-width="3" />
+<line x1="174.8" y1="148.0" x2="395.1" y2="114.9" stroke="#c9661a" stroke-width="3" />
+<circle cx="50.0" cy="200.0" r="5" fill="#c9661a" stroke="#c9661a" stroke-width="1"/>
+<circle cx="395.1" cy="114.9" r="5" fill="#c9661a" stroke="#c9661a" stroke-width="1"/>
+<text x="50.0" y="220.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">Ant</text>
+<text x="405.1" y="102.9" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#000000">Sugar</text>
+<text x="206.0" y="220.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">12 cm</text>
+<text x="390.5" y="191.5" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#1f3b73">3 cm</text>
+<text x="42.0" y="174.0" font-size="15" text-anchor="end" dominant-baseline="central" font-weight="bold" fill="#1f3b73">2 cm</text>
+<text x="200.0" y="270.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">(a) Path on the box</text>
+<rect x="530.0" y="50.0" width="288.0" height="72.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="2"/>
+<rect x="530.0" y="122.0" width="288.0" height="48.0" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="2"/>
+<text x="578.0" y="86.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">top</text>
+<text x="746.0" y="150.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">front</text>
+<line x1="530.0" y1="170.0" x2="818.0" y2="50.0" stroke="#c9661a" stroke-width="3" />
+<circle cx="530.0" cy="170.0" r="5" fill="#c9661a" stroke="#c9661a" stroke-width="1"/>
+<circle cx="818.0" cy="50.0" r="5" fill="#c9661a" stroke="#c9661a" stroke-width="1"/>
+<text x="674.0" y="192.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">12 cm</text>
+<text x="520.0" y="110.0" font-size="15" text-anchor="end" dominant-baseline="central" font-weight="bold" fill="#1f3b73">5 cm</text>
+<text x="630.8" y="84.8" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">13 cm</text>
+<text x="522.0" y="174.0" font-size="15" text-anchor="end" dominant-baseline="central" font-weight="bold" fill="#000000">Ant</text>
+<text x="826.0" y="46.0" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#000000">Sugar</text>
+<text x="674.0" y="270.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">(b) Top and front faces unfolded</text>
+</svg>

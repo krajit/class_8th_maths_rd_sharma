@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="510" height="400" viewBox="0 0 510 400" font-family="Arial, Helvetica, sans-serif">
+<title>A right triangle with sides 3, 4 and 5 units. The squares on the sides are drawn as grids of 9, 16 and 25 unit squares, and 9 + 16 = 25.</title>
+<rect x="0" y="0" width="510" height="400" fill="#ffffff"/>
+<rect x="130.0" y="250.0" width="120.0" height="120.0" fill="#dbe6f5" stroke="#1f3b73" stroke-width="2"/>
+<line x1="160.0" y1="250.0" x2="160.0" y2="370.0" stroke="#1f3b73" stroke-width="0.8" />
+<line x1="130.0" y1="280.0" x2="250.0" y2="280.0" stroke="#1f3b73" stroke-width="0.8" />
+<line x1="190.0" y1="250.0" x2="190.0" y2="370.0" stroke="#1f3b73" stroke-width="0.8" />
+<line x1="130.0" y1="310.0" x2="250.0" y2="310.0" stroke="#1f3b73" stroke-width="0.8" />
+<line x1="220.0" y1="250.0" x2="220.0" y2="370.0" stroke="#1f3b73" stroke-width="0.8" />
+<line x1="130.0" y1="340.0" x2="250.0" y2="340.0" stroke="#1f3b73" stroke-width="0.8" />
+<rect x="40.0" y="160.0" width="90.0" height="90.0" fill="#e2efd9" stroke="#3f6b2a" stroke-width="2"/>
+<line x1="70.0" y1="160.0" x2="70.0" y2="250.0" stroke="#3f6b2a" stroke-width="0.8" />
+<line x1="40.0" y1="190.0" x2="130.0" y2="190.0" stroke="#3f6b2a" stroke-width="0.8" />
+<line x1="100.0" y1="160.0" x2="100.0" y2="250.0" stroke="#3f6b2a" stroke-width="0.8" />
+<line x1="40.0" y1="220.0" x2="130.0" y2="220.0" stroke="#3f6b2a" stroke-width="0.8" />
+<polygon points="250.0,250.0 340.0,130.0 220.0,40.0 130.0,160.0" fill="#f6dcc4" stroke="#c9661a" stroke-width="2" stroke-linejoin="round"/>
+<line x1="154.0" y1="178.0" x2="244.0" y2="58.0" stroke="#c9661a" stroke-width="0.8" />
+<line x1="148.0" y1="136.0" x2="268.0" y2="226.0" stroke="#c9661a" stroke-width="0.8" />
+<line x1="178.0" y1="196.0" x2="268.0" y2="76.0" stroke="#c9661a" stroke-width="0.8" />
+<line x1="166.0" y1="112.0" x2="286.0" y2="202.0" stroke="#c9661a" stroke-width="0.8" />
+<line x1="202.0" y1="214.0" x2="292.0" y2="94.0" stroke="#c9661a" stroke-width="0.8" />
+<line x1="184.0" y1="88.0" x2="304.0" y2="178.0" stroke="#c9661a" stroke-width="0.8" />
+<line x1="226.0" y1="232.0" x2="316.0" y2="112.0" stroke="#c9661a" stroke-width="0.8" />
+<line x1="202.0" y1="64.0" x2="322.0" y2="154.0" stroke="#c9661a" stroke-width="0.8" />
+<polygon points="130.0,250.0 250.0,250.0 130.0,160.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="144.0,250.0 144.0,236.0 130.0,236.0" fill="none" stroke="#1a2b6d" stroke-width="1.5"/>
+<text x="144.0" y="205.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1a2b6d">3</text>
+<text x="190.0" y="236.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1a2b6d">4</text>
+<text x="182.2" y="215.4" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1a2b6d">5</text>
+<text x="190.0" y="310.0" font-size="22" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">16</text>
+<text x="85.0" y="205.0" font-size="22" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#3f6b2a">9</text>
+<text x="235.0" y="145.0" font-size="22" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">25</text>
+<text x="400.0" y="310.0" font-size="20" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">9 + 16 = 25</text>
+<text x="400.0" y="338.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">3² + 4² = 5²</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="370" viewBox="0 0 960 370" font-family="Arial, Helvetica, sans-serif">
+<title>A kite ABCD with AB equal to AD and CB equal to CD and diagonals meeting at right angles at O; a trapezium PQRS with PQ parallel to SR; an isosceles trapezium WXYZ with equal legs and equal base angles</title>
+<rect x="0" y="0" width="960" height="370" fill="#ffffff"/>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="170.0" y="30.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">Kite</text>
+<polygon points="170.0,80.0 83.9,138.1 170.0,300.0 256.1,138.1" fill="#dce8f8" stroke="#1a2b6d" stroke-width="2.4" stroke-linejoin="round"/>
+<line x1="170.0" y1="80.0" x2="170.0" y2="300.0" stroke="#1a2b6d" stroke-width="2" />
+<line x1="83.9" y1="138.1" x2="256.1" y2="138.1" stroke="#1a2b6d" stroke-width="2" />
+<line x1="132.0" y1="116.5" x2="121.9" y2="101.6" stroke="#1a2b6d" stroke-width="2" />
+<line x1="218.1" y1="101.6" x2="208.0" y2="116.5" stroke="#1a2b6d" stroke-width="2" />
+<line x1="133.5" y1="212.2" x2="117.6" y2="220.6" stroke="#1a2b6d" stroke-width="2" />
+<line x1="136.3" y1="217.5" x2="120.4" y2="225.9" stroke="#1a2b6d" stroke-width="2" />
+<line x1="222.4" y1="220.6" x2="206.5" y2="212.2" stroke="#1a2b6d" stroke-width="2" />
+<line x1="219.6" y1="225.9" x2="203.7" y2="217.5" stroke="#1a2b6d" stroke-width="2" />
+<polyline points="182.0,138.1 182.0,126.1 170.0,126.1" fill="none" stroke="#1a2b6d" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="170.0" y="60.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">A</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="64.8" y="132.3" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">B</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="170.0" y="320.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">C</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="275.2" y="132.3" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">D</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="186.0" y="154.1" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">O</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="170.0" y="345.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">AB = AD, CB = CD</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="490.0" y="30.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">Trapezium</text>
+<polygon points="375.0,247.5 605.0,247.5 539.8,132.5 428.7,132.5" fill="#fbe3c4" stroke="#1a2b6d" stroke-width="2.4" stroke-linejoin="round"/>
+<polyline points="485.0,253.8 494.0,247.5 485.0,241.2" fill="none" stroke="#1a2b6d" stroke-width="2"/>
+<polyline points="479.2,138.8 488.2,132.5 479.2,126.2" fill="none" stroke="#1a2b6d" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="357.2" y="256.6" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">P</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="623.0" y="256.3" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">Q</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="553.3" y="117.8" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">R</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="414.4" y="118.5" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">S</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="490.0" y="229.5" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">base</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="484.2" y="114.5" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">base</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="551.5" y="201.8" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">leg</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="423.6" y="200.1" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">leg</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="490.0" y="345.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">PQ ∥ SR</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="810.0" y="30.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">Isosceles trapezium</text>
+<polygon points="695.0,247.5 925.0,247.5 871.3,132.5 748.7,132.5" fill="#d9f0d9" stroke="#1a2b6d" stroke-width="2.4" stroke-linejoin="round"/>
+<polyline points="805.0,253.8 814.0,247.5 805.0,241.2" fill="none" stroke="#1a2b6d" stroke-width="2"/>
+<polyline points="805.0,138.8 814.0,132.5 805.0,126.2" fill="none" stroke="#1a2b6d" stroke-width="2"/>
+<line x1="890.0" y1="193.8" x2="906.3" y2="186.2" stroke="#1a2b6d" stroke-width="2" />
+<line x1="730.0" y1="193.8" x2="713.7" y2="186.2" stroke="#1a2b6d" stroke-width="2" />
+<polyline points="719.0,247.5 718.9,245.8 718.8,244.1 718.5,242.4 718.0,240.8 717.5,239.2 716.9,237.6 716.1,236.1 715.2,234.6 714.3,233.2 713.2,231.9 712.1,230.6 710.8,229.5 709.5,228.4 708.1,227.4 706.7,226.5 705.1,225.8" fill="none" stroke="#1a2b6d" stroke-width="1.6"/>
+<polyline points="914.9,225.8 913.3,226.5 911.9,227.4 910.5,228.4 909.2,229.5 907.9,230.6 906.8,231.9 905.7,233.2 904.8,234.6 903.9,236.1 903.1,237.6 902.5,239.2 902.0,240.8 901.5,242.4 901.2,244.1 901.1,245.8 901.0,247.5" fill="none" stroke="#1a2b6d" stroke-width="1.6"/>
+<polyline points="851.3,132.5 851.4,133.9 851.5,135.4 851.8,136.8 852.2,138.2 852.6,139.5 853.2,140.8 853.8,142.1 854.5,143.4 855.4,144.5 856.3,145.6 857.2,146.7 858.3,147.7 859.4,148.6 860.6,149.4 861.8,150.1 863.1,150.7 864.4,151.3 865.8,151.7 867.2,152.1 868.6,152.3 870.0,152.5 871.5,152.5 872.9,152.4 874.3,152.3 875.7,152.0 877.1,151.6 878.5,151.2 879.8,150.6" fill="none" stroke="#1a2b6d" stroke-width="1.6"/>
+<polyline points="846.3,132.5 846.4,134.3 846.6,136.1 846.9,137.8 847.4,139.6 847.9,141.3 848.6,142.9 849.4,144.5 850.3,146.1 851.4,147.5 852.5,148.9 853.7,150.2 855.0,151.5 856.4,152.6 857.9,153.6 859.4,154.5 861.1,155.3 862.7,156.0 864.4,156.5 866.2,157.0 867.9,157.3 869.7,157.4 871.5,157.5 873.3,157.4 875.1,157.2 876.8,156.9 878.6,156.4 880.3,155.9 881.9,155.2" fill="none" stroke="#1a2b6d" stroke-width="1.6"/>
+<polyline points="740.2,150.6 741.5,151.2 742.9,151.6 744.3,152.0 745.7,152.3 747.1,152.4 748.5,152.5 750.0,152.5 751.4,152.3 752.8,152.1 754.2,151.7 755.6,151.3 756.9,150.7 758.2,150.1 759.4,149.4 760.6,148.6 761.7,147.7 762.8,146.7 763.7,145.6 764.6,144.5 765.5,143.4 766.2,142.1 766.8,140.8 767.4,139.5 767.8,138.2 768.2,136.8 768.5,135.4 768.6,133.9 768.7,132.5" fill="none" stroke="#1a2b6d" stroke-width="1.6"/>
+<polyline points="738.1,155.2 739.7,155.9 741.4,156.4 743.2,156.9 744.9,157.2 746.7,157.4 748.5,157.5 750.3,157.4 752.1,157.3 753.8,157.0 755.6,156.5 757.3,156.0 758.9,155.3 760.6,154.5 762.1,153.6 763.6,152.6 765.0,151.5 766.3,150.2 767.5,148.9 768.6,147.5 769.7,146.1 770.6,144.5 771.4,142.9 772.1,141.3 772.6,139.6 773.1,137.8 773.4,136.1 773.6,134.3 773.7,132.5" fill="none" stroke="#1a2b6d" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="677.1" y="256.4" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">W</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="942.9" y="256.4" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">X</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="885.9" y="118.8" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">Y</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="734.1" y="118.8" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">Z</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="810.0" y="345.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">WX ∥ ZY, XY = WZ</text>
+<line x1="330.0" y1="20.0" x2="330.0" y2="360.0" stroke="#6b6b6b" stroke-width="1.2" stroke-dasharray="4 4"/>
+<line x1="650.0" y1="20.0" x2="650.0" y2="360.0" stroke="#6b6b6b" stroke-width="1.2" stroke-dasharray="4 4"/>
+</svg>

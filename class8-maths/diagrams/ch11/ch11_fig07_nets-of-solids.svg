@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="345" viewBox="0 0 820 345" font-family="Arial, Helvetica, sans-serif">
+<title>Nets of a regular tetrahedron, a square pyramid and a triangular prism</title>
+<rect x="0" y="0" width="820" height="345" fill="#ffffff"/>
+<polygon points="130.0,50.0 82.5,132.3 177.5,132.3" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="82.5,132.3 35.0,214.5 130.0,214.5" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="177.5,132.3 130.0,214.5 225.0,214.5" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="82.5,132.3 130.0,214.5 177.5,132.3" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="2" stroke-linejoin="round"/>
+<text x="130.0" y="300.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">(a) Regular tetrahedron</text>
+<text x="130.0" y="324.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#1f3b73">4 equilateral triangles</text>
+<polygon points="370.0,125.0 450.0,125.0 450.0,205.0 370.0,205.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="370.0,125.0 450.0,125.0 410.0,59.0" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="450.0,125.0 450.0,205.0 516.0,165.0" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="450.0,205.0 370.0,205.0 410.0,271.0" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="370.0,205.0 370.0,125.0 304.0,165.0" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="2" stroke-linejoin="round"/>
+<text x="410.0" y="300.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">(b) Square pyramid</text>
+<text x="410.0" y="324.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#1f3b73">1 square + 4 triangles</text>
+<rect x="590.0" y="95.0" width="62.0" height="130.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="2"/>
+<rect x="652.0" y="95.0" width="62.0" height="130.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="2"/>
+<rect x="714.0" y="95.0" width="62.0" height="130.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="2"/>
+<polygon points="652.0,95.0 714.0,95.0 683.0,41.3" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="652.0,225.0 714.0,225.0 683.0,278.7" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="2" stroke-linejoin="round"/>
+<text x="683.0" y="300.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">(c) Triangular prism</text>
+<text x="683.0" y="324.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#1f3b73">3 rectangles + 2 triangles</text>
+</svg>

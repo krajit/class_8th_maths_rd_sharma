@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="230" viewBox="0 0 300 230" font-family="Arial, Helvetica, sans-serif">
+<title>Net of a dice with the numbers 1 to 6 on its squares</title>
+<rect x="0" y="0" width="300" height="230" fill="#ffffff"/>
+<rect x="90.0" y="25.0" width="60.0" height="60.0" fill="#e2efd9" stroke="#1a2b6d" stroke-width="2"/>
+<text x="120.0" y="55.0" font-size="20" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">2</text>
+<rect x="30.0" y="85.0" width="60.0" height="60.0" fill="#e2efd9" stroke="#1a2b6d" stroke-width="2"/>
+<text x="60.0" y="115.0" font-size="20" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">3</text>
+<rect x="90.0" y="85.0" width="60.0" height="60.0" fill="#e2efd9" stroke="#1a2b6d" stroke-width="2"/>
+<text x="120.0" y="115.0" font-size="20" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">1</text>
+<rect x="150.0" y="85.0" width="60.0" height="60.0" fill="#e2efd9" stroke="#1a2b6d" stroke-width="2"/>
+<text x="180.0" y="115.0" font-size="20" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">4</text>
+<rect x="210.0" y="85.0" width="60.0" height="60.0" fill="#e2efd9" stroke="#1a2b6d" stroke-width="2"/>
+<text x="240.0" y="115.0" font-size="20" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">6</text>
+<rect x="90.0" y="145.0" width="60.0" height="60.0" fill="#e2efd9" stroke="#1a2b6d" stroke-width="2"/>
+<text x="120.0" y="175.0" font-size="20" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">5</text>
+</svg>

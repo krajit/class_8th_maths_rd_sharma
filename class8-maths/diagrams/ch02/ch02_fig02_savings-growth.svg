@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="394" viewBox="0 0 720 394" font-family="Arial, Helvetica, sans-serif">
+<title>Bar chart for days 1 to 10. Scheme A grows by 100 rupees a day to 1000; Scheme B doubles from 2 to 1024 and passes A on day 10</title>
+<rect x="0" y="0" width="720" height="394" fill="#ffffff"/>
+<line x1="90.0" y1="330.0" x2="690.0" y2="330.0" stroke="#c8cfe0" stroke-width="1" />
+<text x="80.0" y="330.0" font-size="14" text-anchor="end" dominant-baseline="central" font-weight="normal" fill="#000000">0</text>
+<line x1="90.0" y1="279.1" x2="690.0" y2="279.1" stroke="#c8cfe0" stroke-width="1" />
+<text x="80.0" y="279.1" font-size="14" text-anchor="end" dominant-baseline="central" font-weight="normal" fill="#000000">200</text>
+<line x1="90.0" y1="228.2" x2="690.0" y2="228.2" stroke="#c8cfe0" stroke-width="1" />
+<text x="80.0" y="228.2" font-size="14" text-anchor="end" dominant-baseline="central" font-weight="normal" fill="#000000">400</text>
+<line x1="90.0" y1="177.3" x2="690.0" y2="177.3" stroke="#c8cfe0" stroke-width="1" />
+<text x="80.0" y="177.3" font-size="14" text-anchor="end" dominant-baseline="central" font-weight="normal" fill="#000000">600</text>
+<line x1="90.0" y1="126.4" x2="690.0" y2="126.4" stroke="#c8cfe0" stroke-width="1" />
+<text x="80.0" y="126.4" font-size="14" text-anchor="end" dominant-baseline="central" font-weight="normal" fill="#000000">800</text>
+<line x1="90.0" y1="75.5" x2="690.0" y2="75.5" stroke="#c8cfe0" stroke-width="1" />
+<text x="80.0" y="75.5" font-size="14" text-anchor="end" dominant-baseline="central" font-weight="normal" fill="#000000">1000</text>
+<rect x="98.6" y="304.5" width="20.4" height="25.5" fill="#dce8f8" stroke="#1a2b6d" stroke-width="1.5"/>
+<rect x="121.0" y="329.5" width="20.4" height="0.5" fill="#c9661a" stroke="#c9661a" stroke-width="1.5"/>
+<text x="120.0" y="348.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">1</text>
+<rect x="158.6" y="279.1" width="20.4" height="50.9" fill="#dce8f8" stroke="#1a2b6d" stroke-width="1.5"/>
+<rect x="181.0" y="329.0" width="20.4" height="1.0" fill="#c9661a" stroke="#c9661a" stroke-width="1.5"/>
+<text x="180.0" y="348.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">2</text>
+<rect x="218.6" y="253.6" width="20.4" height="76.4" fill="#dce8f8" stroke="#1a2b6d" stroke-width="1.5"/>
+<rect x="241.0" y="328.0" width="20.4" height="2.0" fill="#c9661a" stroke="#c9661a" stroke-width="1.5"/>
+<text x="240.0" y="348.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">3</text>
+<rect x="278.6" y="228.2" width="20.4" height="101.8" fill="#dce8f8" stroke="#1a2b6d" stroke-width="1.5"/>
+<rect x="301.0" y="325.9" width="20.4" height="4.1" fill="#c9661a" stroke="#c9661a" stroke-width="1.5"/>
+<text x="300.0" y="348.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">4</text>
+<rect x="338.6" y="202.7" width="20.4" height="127.3" fill="#dce8f8" stroke="#1a2b6d" stroke-width="1.5"/>
+<rect x="361.0" y="321.9" width="20.4" height="8.1" fill="#c9661a" stroke="#c9661a" stroke-width="1.5"/>
+<text x="360.0" y="348.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">5</text>
+<rect x="398.6" y="177.3" width="20.4" height="152.7" fill="#dce8f8" stroke="#1a2b6d" stroke-width="1.5"/>
+<rect x="421.0" y="313.7" width="20.4" height="16.3" fill="#c9661a" stroke="#c9661a" stroke-width="1.5"/>
+<text x="420.0" y="348.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">6</text>
+<rect x="458.6" y="151.8" width="20.4" height="178.2" fill="#dce8f8" stroke="#1a2b6d" stroke-width="1.5"/>
+<rect x="481.0" y="297.4" width="20.4" height="32.6" fill="#c9661a" stroke="#c9661a" stroke-width="1.5"/>
+<text x="480.0" y="348.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">7</text>
+<rect x="518.6" y="126.4" width="20.4" height="203.6" fill="#dce8f8" stroke="#1a2b6d" stroke-width="1.5"/>
+<rect x="541.0" y="264.8" width="20.4" height="65.2" fill="#c9661a" stroke="#c9661a" stroke-width="1.5"/>
+<text x="540.0" y="348.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">8</text>
+<rect x="578.6" y="100.9" width="20.4" height="229.1" fill="#dce8f8" stroke="#1a2b6d" stroke-width="1.5"/>
+<rect x="601.0" y="199.7" width="20.4" height="130.3" fill="#c9661a" stroke="#c9661a" stroke-width="1.5"/>
+<text x="600.0" y="348.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">9</text>
+<rect x="638.6" y="75.5" width="20.4" height="254.5" fill="#dce8f8" stroke="#1a2b6d" stroke-width="1.5"/>
+<rect x="661.0" y="69.3" width="20.4" height="260.7" fill="#c9661a" stroke="#c9661a" stroke-width="1.5"/>
+<text x="660.0" y="348.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">10</text>
+<line x1="90.0" y1="330.0" x2="690.0" y2="330.0" stroke="#1a2b6d" stroke-width="2" />
+<line x1="90.0" y1="330.0" x2="90.0" y2="40.0" stroke="#1a2b6d" stroke-width="2" />
+<text x="390.0" y="374.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">Day</text>
+<text x="26" y="190.0" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 26 190.0)">Amount saved (₹)</text>
+<rect x="110.0" y="16.0" width="16.0" height="16.0" fill="#dce8f8" stroke="#1a2b6d" stroke-width="1.5"/>
+<text x="134.0" y="24.0" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#000000">Scheme A: ₹100 more each day</text>
+<rect x="410.0" y="16.0" width="16.0" height="16.0" fill="#c9661a" stroke="#c9661a" stroke-width="1.5"/>
+<text x="434.0" y="24.0" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#000000">Scheme B: doubles each day</text>
+</svg>

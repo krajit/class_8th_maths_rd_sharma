@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="566" height="270" viewBox="0 0 566 270" font-family="Arial, Helvetica, sans-serif">
+<title>Trapezium ABCD with parallel sides a and b and height h, and a half-turned copy joined along BC; together they make a parallelogram with base a + b and height h</title>
+<rect x="0" y="0" width="566" height="270" fill="#ffffff"/>
+<polygon points="40.0,200.0 320.0,200.0 236.0,88.0 68.0,88.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="320.0,200.0 488.0,200.0 516.0,88.0 236.0,88.0" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="30.0" y="212.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">D</text>
+<text x="320.0" y="216.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">C</text>
+<text x="236.0" y="76.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">B</text>
+<text x="62.0" y="76.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">A</text>
+<text x="498.0" y="214.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">A′</text>
+<text x="528.0" y="78.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">D′</text>
+<text x="152.0" y="76.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">a</text>
+<text x="180.0" y="216.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">b</text>
+<text x="376.0" y="76.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">b</text>
+<text x="404.0" y="216.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">a</text>
+<line x1="124.0" y1="200.0" x2="124.0" y2="88.0" stroke="#c9661a" stroke-width="1.6" stroke-dasharray="6 5"/>
+<text x="128.2" y="144.0" font-size="16" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#c9661a">h</text>
+<line x1="40.0" y1="233.6" x2="488.0" y2="233.6" stroke="#1a2b6d" stroke-width="1.4" />
+<line x1="40.0" y1="228.0" x2="40.0" y2="239.2" stroke="#1a2b6d" stroke-width="1.4" />
+<line x1="488.0" y1="228.0" x2="488.0" y2="239.2" stroke="#1a2b6d" stroke-width="1.4" />
+<text x="264.0" y="247.6" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">a + b</text>
+</svg>

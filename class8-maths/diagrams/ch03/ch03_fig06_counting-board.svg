@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="425" viewBox="0 0 660 425" font-family="Arial, Helvetica, sans-serif">
+<title>A counting board with lines for 1000, 100, 10 and 1 showing the number 2618</title>
+<rect x="0" y="0" width="660" height="425" fill="#ffffff"/>
+<text x="30.0" y="30.0" font-size="18" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#000000">A counting board showing 2,618</text>
+<line x1="140.0" y1="90.0" x2="420.0" y2="90.0" stroke="#1a2b6d" stroke-width="2.4" />
+<text x="125.0" y="90.0" font-size="18" text-anchor="end" dominant-baseline="central" font-weight="bold" fill="#000000">1,000</text>
+<circle cx="170.0" cy="90.0" r="11" fill="#1a2b6d" stroke="#1a2b6d" stroke-width="1.5"/>
+<circle cx="200.0" cy="90.0" r="11" fill="#1a2b6d" stroke="#1a2b6d" stroke-width="1.5"/>
+<text x="440.0" y="90.0" font-size="16" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#000000">2 thousands</text>
+<line x1="140.0" y1="170.0" x2="420.0" y2="170.0" stroke="#1a2b6d" stroke-width="2.4" />
+<text x="125.0" y="170.0" font-size="18" text-anchor="end" dominant-baseline="central" font-weight="bold" fill="#000000">100</text>
+<circle cx="170.0" cy="138.0" r="11" fill="#c9661a" stroke="#c9661a" stroke-width="1.5"/>
+<circle cx="204.0" cy="170.0" r="11" fill="#1a2b6d" stroke="#1a2b6d" stroke-width="1.5"/>
+<text x="440.0" y="170.0" font-size="16" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#000000">5 + 1 = 6 hundreds</text>
+<line x1="140.0" y1="250.0" x2="420.0" y2="250.0" stroke="#1a2b6d" stroke-width="2.4" />
+<text x="125.0" y="250.0" font-size="18" text-anchor="end" dominant-baseline="central" font-weight="bold" fill="#000000">10</text>
+<circle cx="170.0" cy="250.0" r="11" fill="#1a2b6d" stroke="#1a2b6d" stroke-width="1.5"/>
+<text x="440.0" y="250.0" font-size="16" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#000000">1 ten</text>
+<line x1="140.0" y1="330.0" x2="420.0" y2="330.0" stroke="#1a2b6d" stroke-width="2.4" />
+<text x="125.0" y="330.0" font-size="18" text-anchor="end" dominant-baseline="central" font-weight="bold" fill="#000000">1</text>
+<circle cx="170.0" cy="298.0" r="11" fill="#c9661a" stroke="#c9661a" stroke-width="1.5"/>
+<circle cx="204.0" cy="330.0" r="11" fill="#1a2b6d" stroke="#1a2b6d" stroke-width="1.5"/>
+<circle cx="234.0" cy="330.0" r="11" fill="#1a2b6d" stroke="#1a2b6d" stroke-width="1.5"/>
+<circle cx="264.0" cy="330.0" r="11" fill="#1a2b6d" stroke="#1a2b6d" stroke-width="1.5"/>
+<text x="440.0" y="330.0" font-size="16" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#000000">5 + 3 = 8 ones</text>
+<circle cx="48.0" cy="398.0" r="11" fill="#c9661a" stroke="#c9661a" stroke-width="1.5"/>
+<text x="68.0" y="398.0" font-size="16" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#000000">A counter just above a line stands for 5 of that line.</text>
+</svg>

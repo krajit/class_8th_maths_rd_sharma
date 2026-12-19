@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="330" viewBox="0 0 560 330" font-family="Arial, Helvetica, sans-serif">
+<title>(a) Rhombus with diagonals 24 cm and 10 cm crossing at right angles; (b) kite with sticks 60 cm and 40 cm crossing at right angles</title>
+<rect x="0" y="0" width="560" height="330" fill="#ffffff"/>
+<polygon points="40.0,160.0 184.0,220.0 328.0,160.0 184.0,100.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="2.2" stroke-linejoin="round"/>
+<line x1="40.0" y1="160.0" x2="328.0" y2="160.0" stroke="#c9661a" stroke-width="1.6" stroke-dasharray="6 5"/>
+<line x1="184.0" y1="220.0" x2="184.0" y2="100.0" stroke="#3f6b2a" stroke-width="1.6" stroke-dasharray="6 5"/>
+<polygon points="194.8,160.0 194.8,149.2 184.0,149.2" fill="none" stroke="#1a2b6d" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="106.0" y="144.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#c9661a">24 cm</text>
+<text x="191.2" y="191.2" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#3f6b2a">10 cm</text>
+<text x="184.0" y="256.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">(a) Rhombus</text>
+<polygon points="420.0,40.0 340.0,100.0 420.0,280.0 500.0,100.0" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="2.2" stroke-linejoin="round"/>
+<line x1="420.0" y1="40.0" x2="420.0" y2="280.0" stroke="#c9661a" stroke-width="1.6" stroke-dasharray="6 5"/>
+<line x1="340.0" y1="100.0" x2="500.0" y2="100.0" stroke="#3f6b2a" stroke-width="1.6" stroke-dasharray="6 5"/>
+<polygon points="432.0,100.0 432.0,88.0 420.0,88.0" fill="none" stroke="#1a2b6d" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="426.0" y="180.0" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#c9661a">60 cm</text>
+<text x="380.0" y="116.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#3f6b2a">40 cm</text>
+<text x="420.0" y="308.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">(b) Kite (patang)</text>
+</svg>

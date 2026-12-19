@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="200" viewBox="0 0 750 200" font-family="Arial, Helvetica, sans-serif">
+<title>Bar model: a row of 3 blue blocks for boys and a row of 5 orange blocks for girls; boys to girls is 3 : 5 and girls to boys is 5 : 3</title>
+<rect x="0" y="0" width="750" height="200" fill="#ffffff"/>
+<text x="104.0" y="71.0" font-size="16" text-anchor="end" dominant-baseline="central" font-weight="bold" fill="#1f3b73">Boys</text>
+<rect x="120.0" y="40.0" width="50.0" height="50.0" fill="#dbe6f5" stroke="#1f3b73" stroke-width="2"/>
+<rect x="170.0" y="40.0" width="50.0" height="50.0" fill="#dbe6f5" stroke="#1f3b73" stroke-width="2"/>
+<rect x="220.0" y="40.0" width="50.0" height="50.0" fill="#dbe6f5" stroke="#1f3b73" stroke-width="2"/>
+<text x="104.0" y="151.0" font-size="16" text-anchor="end" dominant-baseline="central" font-weight="bold" fill="#c9661a">Girls</text>
+<rect x="120.0" y="120.0" width="50.0" height="50.0" fill="#f6dcc4" stroke="#c9661a" stroke-width="2"/>
+<rect x="170.0" y="120.0" width="50.0" height="50.0" fill="#f6dcc4" stroke="#c9661a" stroke-width="2"/>
+<rect x="220.0" y="120.0" width="50.0" height="50.0" fill="#f6dcc4" stroke="#c9661a" stroke-width="2"/>
+<rect x="270.0" y="120.0" width="50.0" height="50.0" fill="#f6dcc4" stroke="#c9661a" stroke-width="2"/>
+<rect x="320.0" y="120.0" width="50.0" height="50.0" fill="#f6dcc4" stroke="#c9661a" stroke-width="2"/>
+<text x="410.0" y="58.0" font-size="16" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#1a2b6d">For every 3 boys there are 5 girls.</text>
+<text x="410.0" y="90.0" font-size="16" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#1f3b73">boys : girls = 3 : 5</text>
+<text x="410.0" y="122.0" font-size="16" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#c9661a">girls : boys = 5 : 3</text>
+<text x="410.0" y="154.0" font-size="16" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#1a2b6d">Order matters!</text>
+</svg>

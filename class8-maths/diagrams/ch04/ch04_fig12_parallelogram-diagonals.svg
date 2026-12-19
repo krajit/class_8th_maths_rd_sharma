@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="380" viewBox="0 0 600 380" font-family="Arial, Helvetica, sans-serif">
+<title>Parallelogram ABCD with AB 10 cm and diagonals AC 18 cm and BD 12 cm meeting at O; triangle OCD shaded</title>
+<rect x="0" y="0" width="600" height="380" fill="#ffffff"/>
+<polygon points="94.7,320.0 357.2,320.0 475.3,40.0 212.8,40.0" fill="none" stroke="#1a2b6d" stroke-width="2.4" stroke-linejoin="round"/>
+<polygon points="285.0,180.0 475.3,40.0 212.8,40.0" fill="#fbe3c4" stroke="#fbe3c4" stroke-width="0.1" stroke-linejoin="round"/>
+<polygon points="94.7,320.0 357.2,320.0 475.3,40.0 212.8,40.0" fill="none" stroke="#1a2b6d" stroke-width="2.4" stroke-linejoin="round"/>
+<line x1="94.7" y1="320.0" x2="475.3" y2="40.0" stroke="#1a2b6d" stroke-width="2" />
+<line x1="357.2" y1="320.0" x2="212.8" y2="40.0" stroke="#1a2b6d" stroke-width="2" />
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="78.6" y="331.9" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">A</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="366.4" y="337.8" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">B</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="491.4" y="28.1" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">C</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="203.6" y="22.2" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">D</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="285.0" y="204.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">O</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="225.9" y="300.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">AB = 10 cm</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="320.0" y="360.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">AC = 18 cm,  BD = 12 cm</text>
+</svg>

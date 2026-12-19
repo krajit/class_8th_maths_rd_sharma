@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="365" viewBox="0 0 560 365" font-family="Arial, Helvetica, sans-serif">
+<title>Rectangle WXYZ with diagonals meeting at O and angle OWX equal to 35 degrees</title>
+<rect x="0" y="0" width="560" height="365" fill="#ffffff"/>
+<polygon points="89.3,300.0 460.7,300.0 460.7,40.0 89.3,40.0" fill="#dce8f8" stroke="#1a2b6d" stroke-width="2.4" stroke-linejoin="round"/>
+<line x1="89.3" y1="300.0" x2="460.7" y2="40.0" stroke="#1a2b6d" stroke-width="2" />
+<line x1="460.7" y1="300.0" x2="89.3" y2="40.0" stroke="#1a2b6d" stroke-width="2" />
+<polyline points="102.3,300.0 102.3,287.0 89.3,287.0" fill="none" stroke="#1a2b6d" stroke-width="1.5"/>
+<polyline points="460.7,287.0 447.7,287.0 447.7,300.0" fill="none" stroke="#1a2b6d" stroke-width="1.5"/>
+<polyline points="447.7,40.0 447.7,53.0 460.7,53.0" fill="none" stroke="#1a2b6d" stroke-width="1.5"/>
+<polyline points="89.3,53.0 102.3,53.0 102.3,40.0" fill="none" stroke="#1a2b6d" stroke-width="1.5"/>
+<polyline points="149.3,300.0 149.2,295.4 148.6,290.9 147.8,286.4 146.6,282.0 145.0,277.6 143.2,273.5 141.0,269.4 138.5,265.6" fill="none" stroke="#c9661a" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="167.5" y="275.3" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">35°</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="73.0" y="311.5" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">W</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="477.0" y="311.5" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">X</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="477.0" y="28.5" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">Y</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="73.0" y="28.5" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">Z</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="275.0" y="148.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">O</text>
+<text stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke" x="275.0" y="345.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">Diagonal WY = 14 cm</text>
+</svg>

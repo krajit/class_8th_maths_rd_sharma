@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360" font-family="Arial, Helvetica, sans-serif">
+<title>The same sales (520, 540, 560, 580 bags) drawn twice: with the axis starting at 500 the last bar looks four times the first; with the axis starting at 0 the bars look almost equal</title>
+<rect x="0" y="0" width="800" height="360" fill="#ffffff"/>
+<line x1="90.0" y1="300.0" x2="370.0" y2="300.0" stroke="#d9d9d9" stroke-width="1" />
+<text x="82.0" y="300.0" font-size="14" text-anchor="end" dominant-baseline="central" font-weight="normal" fill="#000000">500</text>
+<line x1="90.0" y1="256.0" x2="370.0" y2="256.0" stroke="#d9d9d9" stroke-width="1" />
+<text x="82.0" y="256.0" font-size="14" text-anchor="end" dominant-baseline="central" font-weight="normal" fill="#000000">520</text>
+<line x1="90.0" y1="212.0" x2="370.0" y2="212.0" stroke="#d9d9d9" stroke-width="1" />
+<text x="82.0" y="212.0" font-size="14" text-anchor="end" dominant-baseline="central" font-weight="normal" fill="#000000">540</text>
+<line x1="90.0" y1="168.0" x2="370.0" y2="168.0" stroke="#d9d9d9" stroke-width="1" />
+<text x="82.0" y="168.0" font-size="14" text-anchor="end" dominant-baseline="central" font-weight="normal" fill="#000000">560</text>
+<line x1="90.0" y1="124.0" x2="370.0" y2="124.0" stroke="#d9d9d9" stroke-width="1" />
+<text x="82.0" y="124.0" font-size="14" text-anchor="end" dominant-baseline="central" font-weight="normal" fill="#000000">580</text>
+<line x1="90.0" y1="80.0" x2="370.0" y2="80.0" stroke="#d9d9d9" stroke-width="1" />
+<text x="82.0" y="80.0" font-size="14" text-anchor="end" dominant-baseline="central" font-weight="normal" fill="#000000">600</text>
+<rect x="110.0" y="256.0" width="42.0" height="44.0" fill="#c9661a" stroke="#1a2b6d" stroke-width="1.4"/>
+<text x="131.0" y="318.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">Jul</text>
+<rect x="175.0" y="212.0" width="42.0" height="88.0" fill="#c9661a" stroke="#1a2b6d" stroke-width="1.4"/>
+<text x="196.0" y="318.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">Aug</text>
+<rect x="240.0" y="168.0" width="42.0" height="132.0" fill="#c9661a" stroke="#1a2b6d" stroke-width="1.4"/>
+<text x="261.0" y="318.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">Sep</text>
+<rect x="305.0" y="124.0" width="42.0" height="176.0" fill="#c9661a" stroke="#1a2b6d" stroke-width="1.4"/>
+<text x="326.0" y="318.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">Oct</text>
+<line x1="90.0" y1="300.0" x2="370.0" y2="300.0" stroke="#1a2b6d" stroke-width="2" />
+<line x1="90.0" y1="300.0" x2="90.0" y2="72.0" stroke="#1a2b6d" stroke-width="2" />
+<text x="230.0" y="40.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">(a) Axis starts at 500</text>
+<text x="230.0" y="344.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">school bags sold</text>
+<line x1="470.0" y1="300.0" x2="750.0" y2="300.0" stroke="#d9d9d9" stroke-width="1" />
+<text x="462.0" y="300.0" font-size="14" text-anchor="end" dominant-baseline="central" font-weight="normal" fill="#000000">0</text>
+<line x1="470.0" y1="263.3" x2="750.0" y2="263.3" stroke="#d9d9d9" stroke-width="1" />
+<text x="462.0" y="263.3" font-size="14" text-anchor="end" dominant-baseline="central" font-weight="normal" fill="#000000">100</text>
+<line x1="470.0" y1="226.7" x2="750.0" y2="226.7" stroke="#d9d9d9" stroke-width="1" />
+<text x="462.0" y="226.7" font-size="14" text-anchor="end" dominant-baseline="central" font-weight="normal" fill="#000000">200</text>
+<line x1="470.0" y1="190.0" x2="750.0" y2="190.0" stroke="#d9d9d9" stroke-width="1" />
+<text x="462.0" y="190.0" font-size="14" text-anchor="end" dominant-baseline="central" font-weight="normal" fill="#000000">300</text>
+<line x1="470.0" y1="153.3" x2="750.0" y2="153.3" stroke="#d9d9d9" stroke-width="1" />
+<text x="462.0" y="153.3" font-size="14" text-anchor="end" dominant-baseline="central" font-weight="normal" fill="#000000">400</text>
+<line x1="470.0" y1="116.7" x2="750.0" y2="116.7" stroke="#d9d9d9" stroke-width="1" />
+<text x="462.0" y="116.7" font-size="14" text-anchor="end" dominant-baseline="central" font-weight="normal" fill="#000000">500</text>
+<line x1="470.0" y1="80.0" x2="750.0" y2="80.0" stroke="#d9d9d9" stroke-width="1" />
+<text x="462.0" y="80.0" font-size="14" text-anchor="end" dominant-baseline="central" font-weight="normal" fill="#000000">600</text>
+<rect x="490.0" y="109.3" width="42.0" height="190.7" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="1.4"/>
+<text x="511.0" y="318.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">Jul</text>
+<rect x="555.0" y="102.0" width="42.0" height="198.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="1.4"/>
+<text x="576.0" y="318.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">Aug</text>
+<rect x="620.0" y="94.7" width="42.0" height="205.3" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="1.4"/>
+<text x="641.0" y="318.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">Sep</text>
+<rect x="685.0" y="87.3" width="42.0" height="212.7" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="1.4"/>
+<text x="706.0" y="318.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">Oct</text>
+<line x1="470.0" y1="300.0" x2="750.0" y2="300.0" stroke="#1a2b6d" stroke-width="2" />
+<line x1="470.0" y1="300.0" x2="470.0" y2="72.0" stroke="#1a2b6d" stroke-width="2" />
+<text x="610.0" y="40.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">(b) Axis starts at 0</text>
+<text x="610.0" y="344.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">school bags sold</text>
+</svg>

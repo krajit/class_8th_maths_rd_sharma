@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1026" height="224" viewBox="0 0 1026 224" font-family="Arial, Helvetica, sans-serif">
+<title>Place-value chart with columns 10 to the 4 down to 10 to the minus 3, showing the digits of 30592 and 7.408</title>
+<rect x="0" y="0" width="1026" height="224" fill="#ffffff"/>
+<rect x="30.0" y="20.0" width="112.0" height="40.0" fill="#dce8f8" stroke="#1a2b6d" stroke-width="1.5"/>
+<text x="86.0" y="40.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">Ten thousands</text>
+<rect x="30.0" y="60.0" width="112.0" height="40.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="1.5"/>
+<text x="86.0" y="80.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">10⁴</text>
+<rect x="142.0" y="20.0" width="112.0" height="40.0" fill="#dce8f8" stroke="#1a2b6d" stroke-width="1.5"/>
+<text x="198.0" y="40.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">Thousands</text>
+<rect x="142.0" y="60.0" width="112.0" height="40.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="1.5"/>
+<text x="198.0" y="80.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">10³</text>
+<rect x="254.0" y="20.0" width="112.0" height="40.0" fill="#dce8f8" stroke="#1a2b6d" stroke-width="1.5"/>
+<text x="310.0" y="40.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">Hundreds</text>
+<rect x="254.0" y="60.0" width="112.0" height="40.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="1.5"/>
+<text x="310.0" y="80.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">10²</text>
+<rect x="366.0" y="20.0" width="112.0" height="40.0" fill="#dce8f8" stroke="#1a2b6d" stroke-width="1.5"/>
+<text x="422.0" y="40.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">Tens</text>
+<rect x="366.0" y="60.0" width="112.0" height="40.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="1.5"/>
+<text x="422.0" y="80.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">10¹</text>
+<rect x="478.0" y="20.0" width="112.0" height="40.0" fill="#dce8f8" stroke="#1a2b6d" stroke-width="1.5"/>
+<text x="534.0" y="40.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">Ones</text>
+<rect x="478.0" y="60.0" width="112.0" height="40.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="1.5"/>
+<text x="534.0" y="80.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">10⁰</text>
+<rect x="590.0" y="20.0" width="112.0" height="40.0" fill="#fbe3c4" stroke="#1a2b6d" stroke-width="1.5"/>
+<text x="646.0" y="40.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">Tenths</text>
+<rect x="590.0" y="60.0" width="112.0" height="40.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="1.5"/>
+<text x="646.0" y="80.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">10⁻¹</text>
+<rect x="702.0" y="20.0" width="112.0" height="40.0" fill="#fbe3c4" stroke="#1a2b6d" stroke-width="1.5"/>
+<text x="758.0" y="40.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">Hundredths</text>
+<rect x="702.0" y="60.0" width="112.0" height="40.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="1.5"/>
+<text x="758.0" y="80.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">10⁻²</text>
+<rect x="814.0" y="20.0" width="112.0" height="40.0" fill="#fbe3c4" stroke="#1a2b6d" stroke-width="1.5"/>
+<text x="870.0" y="40.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">Thousandths</text>
+<rect x="814.0" y="60.0" width="112.0" height="40.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="1.5"/>
+<text x="870.0" y="80.0" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">10⁻³</text>
+<rect x="30.0" y="100.0" width="112.0" height="40.0" fill="none" stroke="#1a2b6d" stroke-width="1.5"/>
+<text x="86.0" y="120.0" font-size="20" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">3</text>
+<rect x="142.0" y="100.0" width="112.0" height="40.0" fill="none" stroke="#1a2b6d" stroke-width="1.5"/>
+<text x="198.0" y="120.0" font-size="20" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">0</text>
+<rect x="254.0" y="100.0" width="112.0" height="40.0" fill="none" stroke="#1a2b6d" stroke-width="1.5"/>
+<text x="310.0" y="120.0" font-size="20" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">5</text>
+<rect x="366.0" y="100.0" width="112.0" height="40.0" fill="none" stroke="#1a2b6d" stroke-width="1.5"/>
+<text x="422.0" y="120.0" font-size="20" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">9</text>
+<rect x="478.0" y="100.0" width="112.0" height="40.0" fill="none" stroke="#1a2b6d" stroke-width="1.5"/>
+<text x="534.0" y="120.0" font-size="20" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">2</text>
+<rect x="590.0" y="100.0" width="112.0" height="40.0" fill="none" stroke="#1a2b6d" stroke-width="1.5"/>
+<rect x="702.0" y="100.0" width="112.0" height="40.0" fill="none" stroke="#1a2b6d" stroke-width="1.5"/>
+<rect x="814.0" y="100.0" width="112.0" height="40.0" fill="none" stroke="#1a2b6d" stroke-width="1.5"/>
+<text x="942.0" y="120.0" font-size="18" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#000000">30592</text>
+<rect x="30.0" y="140.0" width="112.0" height="40.0" fill="none" stroke="#1a2b6d" stroke-width="1.5"/>
+<rect x="142.0" y="140.0" width="112.0" height="40.0" fill="none" stroke="#1a2b6d" stroke-width="1.5"/>
+<rect x="254.0" y="140.0" width="112.0" height="40.0" fill="none" stroke="#1a2b6d" stroke-width="1.5"/>
+<rect x="366.0" y="140.0" width="112.0" height="40.0" fill="none" stroke="#1a2b6d" stroke-width="1.5"/>
+<rect x="478.0" y="140.0" width="112.0" height="40.0" fill="none" stroke="#1a2b6d" stroke-width="1.5"/>
+<text x="534.0" y="160.0" font-size="20" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">7</text>
+<rect x="590.0" y="140.0" width="112.0" height="40.0" fill="none" stroke="#1a2b6d" stroke-width="1.5"/>
+<text x="646.0" y="160.0" font-size="20" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">4</text>
+<rect x="702.0" y="140.0" width="112.0" height="40.0" fill="none" stroke="#1a2b6d" stroke-width="1.5"/>
+<text x="758.0" y="160.0" font-size="20" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">0</text>
+<rect x="814.0" y="140.0" width="112.0" height="40.0" fill="none" stroke="#1a2b6d" stroke-width="1.5"/>
+<text x="870.0" y="160.0" font-size="20" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">8</text>
+<text x="942.0" y="160.0" font-size="18" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#000000">7.408</text>
+<line x1="590.0" y1="20.0" x2="590.0" y2="180.0" stroke="#c9661a" stroke-width="4" />
+<circle cx="590.0" cy="170.0" r="5" fill="#c9661a" stroke="#c9661a" stroke-width="1"/>
+<text x="590.0" y="202.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">decimal point</text>
+</svg>

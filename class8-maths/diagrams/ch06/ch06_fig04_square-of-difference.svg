@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="792" height="372" viewBox="0 0 792 372" font-family="Arial, Helvetica, sans-serif">
+<title>Square of side a containing a square of side a minus b; two strips, each a by b, overlap in a corner square b squared</title>
+<rect x="0" y="0" width="792" height="372" fill="#ffffff"/>
+<rect x="80.0" y="60.0" width="252.0" height="252.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="2"/>
+<rect x="80.0" y="60.0" width="176.4" height="176.4" fill="#dbe6f5" stroke="#1f3b73" stroke-width="2"/>
+<rect x="256.4" y="60.0" width="75.6" height="252.0" fill="#f6dcc4" stroke="#c9661a" stroke-width="2"/>
+<rect x="80.0" y="236.4" width="252.0" height="75.6" fill="#f6dcc4" stroke="#c9661a" stroke-width="2"/>
+<rect x="256.4" y="236.4" width="75.6" height="75.6" fill="#e6b48a" stroke="#c9661a" stroke-width="2"/>
+<text x="168.2" y="154.2" font-size="18" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">(a − b)²</text>
+<text x="294.2" y="144.2" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">strip</text>
+<text x="294.2" y="164.2" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">1</text>
+<text x="168.2" y="280.2" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">strip 2</text>
+<text x="294.2" y="280.2" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1a2b6d">b²</text>
+<line x1="80.0" y1="46.0" x2="256.4" y2="46.0" stroke="#1a2b6d" stroke-width="1.3" />
+<line x1="80.0" y1="41.0" x2="80.0" y2="51.0" stroke="#1a2b6d" stroke-width="1.3" />
+<line x1="256.4" y1="41.0" x2="256.4" y2="51.0" stroke="#1a2b6d" stroke-width="1.3" />
+<text x="168.2" y="34.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1a2b6d">a − b</text>
+<line x1="256.4" y1="46.0" x2="332.0" y2="46.0" stroke="#1a2b6d" stroke-width="1.3" />
+<line x1="256.4" y1="41.0" x2="256.4" y2="51.0" stroke="#1a2b6d" stroke-width="1.3" />
+<line x1="332.0" y1="41.0" x2="332.0" y2="51.0" stroke="#1a2b6d" stroke-width="1.3" />
+<text x="294.2" y="34.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1a2b6d">b</text>
+<line x1="66.0" y1="60.0" x2="66.0" y2="312.0" stroke="#1a2b6d" stroke-width="1.3" />
+<line x1="61.0" y1="60.0" x2="71.0" y2="60.0" stroke="#1a2b6d" stroke-width="1.3" />
+<line x1="61.0" y1="312.0" x2="71.0" y2="312.0" stroke="#1a2b6d" stroke-width="1.3" />
+<text x="56.0" y="192.0" font-size="16" text-anchor="end" dominant-baseline="central" font-weight="bold" fill="#1a2b6d">a</text>
+<line x1="80.0" y1="334.0" x2="332.0" y2="334.0" stroke="#1a2b6d" stroke-width="1.3" />
+<line x1="80.0" y1="329.0" x2="80.0" y2="339.0" stroke="#1a2b6d" stroke-width="1.3" />
+<line x1="332.0" y1="329.0" x2="332.0" y2="339.0" stroke="#1a2b6d" stroke-width="1.3" />
+<text x="206.0" y="354.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1a2b6d">a</text>
+<text x="362.0" y="100.0" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#1a2b6d">Start with the big square: a²</text>
+<text x="362.0" y="130.0" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#1a2b6d">Take away strips 1 and 2 (each a × b): a² − 2ab</text>
+<text x="362.0" y="160.0" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="normal" fill="#1a2b6d">The corner b² was taken away twice,</text>
+<text x="362.0" y="190.0" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#1f3b73">so add it back once: a² − 2ab + b²</text>
+<text x="362.0" y="250.0" font-size="18" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#1f3b73">(a − b)² = a² − 2ab + b²</text>
+</svg>

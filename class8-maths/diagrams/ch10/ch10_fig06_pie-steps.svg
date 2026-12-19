@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="310" viewBox="0 0 900 310" font-family="Arial, Helvetica, sans-serif">
+<title>Drawing a pie chart in three steps. Step 1: a circle with one radius. Step 2: a 144 degree sector for cricket, measured with a protractor from that radius. Step 3: the finished chart with cricket 144, football 90, kabaddi 72 and badminton 54 degrees.</title>
+<rect x="0" y="0" width="900" height="310" fill="#ffffff"/>
+<circle cx="145.0" cy="178.0" r="85" fill="#ffffff" stroke="#1a2b6d" stroke-width="2"/>
+<line x1="145.0" y1="178.0" x2="230.0" y2="178.0" stroke="#1a2b6d" stroke-width="2.5" />
+<circle cx="145.0" cy="178.0" r="3" fill="#1a2b6d" stroke="#1a2b6d" stroke-width="1"/>
+<text x="145.0" y="26.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">Step 1: circle and a radius</text>
+<circle cx="425.0" cy="178.0" r="85" fill="#ffffff" stroke="#1a2b6d" stroke-width="2"/>
+<path d="M 425.0 178.0 L 510.0 178.0 A 85 85 0 0 0 356.2 128.0 Z" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="2"/>
+<path d="M 451.0 178.0 A 26 26 0 0 0 404.0 162.7" fill="none" stroke="#c9661a" stroke-width="1.8"/>
+<text x="438.0" y="138.1" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">144°</text>
+<text x="425.0" y="26.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">Step 2: measure 144°</text>
+<text x="456.8" y="80.0" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#1f3b73">Cricket</text>
+<path d="M 715.0 178.0 L 800.0 178.0 A 85 85 0 0 0 646.2 128.0 Z" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="2"/>
+<text x="731.3" y="127.9" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">144°</text>
+<text x="746.8" y="80.0" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#1f3b73">Cricket</text>
+<path d="M 715.0 178.0 L 646.2 128.0 A 85 85 0 0 0 665.0 246.8 Z" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="2"/>
+<text x="662.9" y="186.2" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">90°</text>
+<text x="613.3" y="194.1" font-size="15" text-anchor="end" dominant-baseline="central" font-weight="bold" fill="#1f3b73">Football</text>
+<path d="M 715.0 178.0 L 665.0 246.8 A 85 85 0 0 0 765.0 246.8 Z" fill="#e2efd9" stroke="#1a2b6d" stroke-width="2"/>
+<text x="715.0" y="230.7" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">72°</text>
+<text x="715.0" y="281.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">Kabaddi</text>
+<path d="M 715.0 178.0 L 765.0 246.8 A 85 85 0 0 0 800.0 178.0 Z" fill="#ece3f3" stroke="#1a2b6d" stroke-width="2"/>
+<text x="762.0" y="201.9" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">54°</text>
+<text x="806.8" y="224.8" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#1f3b73">Badminton</text>
+<text x="715.0" y="26.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#1f3b73">Step 3: the other angles</text>
+</svg>

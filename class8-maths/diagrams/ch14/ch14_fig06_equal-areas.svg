@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="754" height="260" viewBox="0 0 754 260" font-family="Arial, Helvetica, sans-serif">
+<title>(a) Median AM splits triangle ABC into two triangles of equal area; (b) triangles PBC, QBC, RBC on base BC with apexes on line l parallel to BC have equal areas</title>
+<rect x="0" y="0" width="754" height="260" fill="#ffffff"/>
+<polygon points="40.0,230.0 170.0,230.0 118.0,74.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="170.0,230.0 300.0,230.0 118.0,74.0" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="2" stroke-linejoin="round"/>
+<line x1="118.0" y1="74.0" x2="118.0" y2="230.0" stroke="#c9661a" stroke-width="1.6" stroke-dasharray="6 5"/>
+<text x="118.0" y="62.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">A</text>
+<text x="30.0" y="240.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">B</text>
+<text x="310.0" y="240.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">C</text>
+<text x="170.0" y="246.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">M</text>
+<text x="105.0" y="230.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">|</text>
+<text x="235.0" y="230.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">|</text>
+<text x="170.0" y="37.6" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">(a) BM = MC</text>
+<line x1="334.0" y1="100.0" x2="698.0" y2="100.0" stroke="#1a2b6d" stroke-width="2" />
+<text x="703.2" y="100.0" font-size="16" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#000000">l</text>
+<line x1="334.0" y1="230.0" x2="698.0" y2="230.0" stroke="#6b6b6b" stroke-width="1.2" />
+<polygon points="412.0,230.0 594.0,230.0 347.0,100.0" fill-opacity="0.55" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="412.0,230.0 594.0,230.0 464.0,100.0" fill-opacity="0.55" fill="#f6dcc4" stroke="#1a2b6d" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="412.0,230.0 594.0,230.0 646.0,100.0" fill-opacity="0.55" fill="#e2efd9" stroke="#1a2b6d" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="347.0" y="88.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">P</text>
+<text x="464.0" y="88.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">Q</text>
+<text x="646.0" y="88.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">R</text>
+<text x="406.0" y="246.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">B</text>
+<text x="600.0" y="246.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">C</text>
+<line x1="672.0" y1="230.0" x2="672.0" y2="100.0" stroke="#c9661a" stroke-width="1.6" />
+<text x="677.2" y="165.0" font-size="16" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#c9661a">h</text>
+<text x="516.0" y="37.6" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">(b) Same base, same height</text>
+</svg>

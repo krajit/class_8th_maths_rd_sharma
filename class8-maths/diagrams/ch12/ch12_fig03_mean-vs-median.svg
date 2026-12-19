@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="180" viewBox="0 0 800 180" font-family="Arial, Helvetica, sans-serif">
+<title>Salaries of five shop workers: four near 9 thousand and one at 64 thousand; the mean 20 thousand is far from most values, the median is 9 thousand</title>
+<rect x="0" y="0" width="800" height="180" fill="#ffffff"/>
+<line x1="40.0" y1="120.0" x2="760.0" y2="120.0" stroke="#1a2b6d" stroke-width="2" />
+<line x1="50.0" y1="115.0" x2="50.0" y2="125.0" stroke="#1a2b6d" stroke-width="1.6" />
+<text x="50.0" y="140.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">0</text>
+<line x1="150.0" y1="115.0" x2="150.0" y2="125.0" stroke="#1a2b6d" stroke-width="1.6" />
+<text x="150.0" y="140.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">10</text>
+<line x1="250.0" y1="115.0" x2="250.0" y2="125.0" stroke="#1a2b6d" stroke-width="1.6" />
+<text x="250.0" y="140.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">20</text>
+<line x1="350.0" y1="115.0" x2="350.0" y2="125.0" stroke="#1a2b6d" stroke-width="1.6" />
+<text x="350.0" y="140.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">30</text>
+<line x1="450.0" y1="115.0" x2="450.0" y2="125.0" stroke="#1a2b6d" stroke-width="1.6" />
+<text x="450.0" y="140.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">40</text>
+<line x1="550.0" y1="115.0" x2="550.0" y2="125.0" stroke="#1a2b6d" stroke-width="1.6" />
+<text x="550.0" y="140.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">50</text>
+<line x1="650.0" y1="115.0" x2="650.0" y2="125.0" stroke="#1a2b6d" stroke-width="1.6" />
+<text x="650.0" y="140.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">60</text>
+<line x1="750.0" y1="115.0" x2="750.0" y2="125.0" stroke="#1a2b6d" stroke-width="1.6" />
+<text x="750.0" y="140.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">70</text>
+<circle cx="130.0" cy="108.0" r="4.5" fill="#1f3b73" stroke="#1a2b6d" stroke-width="1.2"/>
+<circle cx="140.0" cy="108.0" r="4.5" fill="#1f3b73" stroke="#1a2b6d" stroke-width="1.2"/>
+<circle cx="140.0" cy="97.0" r="4.5" fill="#1f3b73" stroke="#1a2b6d" stroke-width="1.2"/>
+<circle cx="150.0" cy="108.0" r="4.5" fill="#1f3b73" stroke="#1a2b6d" stroke-width="1.2"/>
+<circle cx="690.0" cy="108.0" r="4.5" fill="#1f3b73" stroke="#1a2b6d" stroke-width="1.2"/>
+<text x="400.0" y="164.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#000000">monthly salary (in thousand rupees)</text>
+<line x1="250.0" y1="52.0" x2="250.0" y2="120.0" stroke="#c9661a" stroke-width="1.8" stroke-dasharray="5,4"/>
+<text x="256.0" y="40.0" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#c9661a">mean = 20</text>
+<line x1="140.0" y1="52.0" x2="140.0" y2="120.0" stroke="#3f6b2a" stroke-width="1.8" stroke-dasharray="5,4"/>
+<text x="134.0" y="40.0" font-size="15" text-anchor="end" dominant-baseline="central" font-weight="bold" fill="#3f6b2a">median = 9</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="690" height="304" viewBox="0 0 690 304" font-family="Arial, Helvetica, sans-serif">
+<title>Table for a 120 km journey: speeds 20, 30, 40, 60, 80 km/h take 6, 4, 3, 2, 1.5 hours. Speed times time is 120 every time. Doubling the speed from 20 to 40 halves the time from 6 to 3.</title>
+<rect x="0" y="0" width="690" height="304" fill="#ffffff"/>
+<rect x="20.0" y="90.0" width="190.0" height="46.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="1.5"/>
+<text x="30.0" y="113.0" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#000000">Speed (km/h)</text>
+<rect x="20.0" y="136.0" width="190.0" height="46.0" fill="#dbe6f5" stroke="#1a2b6d" stroke-width="1.5"/>
+<text x="30.0" y="159.0" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#000000">Time (hours)</text>
+<rect x="20.0" y="182.0" width="190.0" height="46.0" fill="#e2efd9" stroke="#1a2b6d" stroke-width="1.5"/>
+<text x="30.0" y="205.0" font-size="15" text-anchor="start" dominant-baseline="central" font-weight="bold" fill="#000000">Speed × time</text>
+<rect x="210.0" y="90.0" width="90.0" height="46.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="1.5"/>
+<text x="255.0" y="113.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">20</text>
+<rect x="210.0" y="136.0" width="90.0" height="46.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="1.5"/>
+<text x="255.0" y="159.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">6</text>
+<rect x="210.0" y="182.0" width="90.0" height="46.0" fill="#e2efd9" stroke="#1a2b6d" stroke-width="1.5"/>
+<text x="255.0" y="205.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">120</text>
+<rect x="300.0" y="90.0" width="90.0" height="46.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="1.5"/>
+<text x="345.0" y="113.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">30</text>
+<rect x="300.0" y="136.0" width="90.0" height="46.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="1.5"/>
+<text x="345.0" y="159.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">4</text>
+<rect x="300.0" y="182.0" width="90.0" height="46.0" fill="#e2efd9" stroke="#1a2b6d" stroke-width="1.5"/>
+<text x="345.0" y="205.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">120</text>
+<rect x="390.0" y="90.0" width="90.0" height="46.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="1.5"/>
+<text x="435.0" y="113.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">40</text>
+<rect x="390.0" y="136.0" width="90.0" height="46.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="1.5"/>
+<text x="435.0" y="159.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">3</text>
+<rect x="390.0" y="182.0" width="90.0" height="46.0" fill="#e2efd9" stroke="#1a2b6d" stroke-width="1.5"/>
+<text x="435.0" y="205.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">120</text>
+<rect x="480.0" y="90.0" width="90.0" height="46.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="1.5"/>
+<text x="525.0" y="113.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">60</text>
+<rect x="480.0" y="136.0" width="90.0" height="46.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="1.5"/>
+<text x="525.0" y="159.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">2</text>
+<rect x="480.0" y="182.0" width="90.0" height="46.0" fill="#e2efd9" stroke="#1a2b6d" stroke-width="1.5"/>
+<text x="525.0" y="205.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">120</text>
+<rect x="570.0" y="90.0" width="90.0" height="46.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="1.5"/>
+<text x="615.0" y="113.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">80</text>
+<rect x="570.0" y="136.0" width="90.0" height="46.0" fill="#ffffff" stroke="#1a2b6d" stroke-width="1.5"/>
+<text x="615.0" y="159.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">1.5</text>
+<rect x="570.0" y="182.0" width="90.0" height="46.0" fill="#e2efd9" stroke="#1a2b6d" stroke-width="1.5"/>
+<text x="615.0" y="205.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">120</text>
+<path d="M 255.0 84 Q 345.0 40 435.0 84" fill="none" stroke="#c9661a" stroke-width="2"/>
+<text x="345.0" y="44.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">speed × 2  (20 → 40)</text>
+<path d="M 255.0 234 Q 345.0 280 435.0 234" fill="none" stroke="#c9661a" stroke-width="2"/>
+<text x="345.0" y="278.0" font-size="16" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#c9661a">time × ½  (6 → 3)</text>
+</svg>

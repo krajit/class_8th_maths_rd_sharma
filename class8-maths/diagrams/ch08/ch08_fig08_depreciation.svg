@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="375" viewBox="0 0 650 375" font-family="Arial, Helvetica, sans-serif">
+<title>Bar chart of a scooter's value falling by 15% each year: 80,000 rupees new, 68,000 after 1 year, 57,800 after 2 years, 49,130 after 3 years</title>
+<rect x="0" y="0" width="650" height="375" fill="#ffffff"/>
+<line x1="110.0" y1="330.0" x2="610.0" y2="330.0" stroke="#1a2b6d" stroke-width="2" />
+<rect x="140.0" y="70.0" width="70.0" height="260.0" fill="#dbe6f5" stroke="#1f3b73" stroke-width="1.5"/>
+<text x="175.0" y="60.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">₹80,000</text>
+<text x="175.0" y="354.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">new</text>
+<rect x="260.0" y="109.0" width="70.0" height="221.0" fill="#f6dcc4" stroke="#c9661a" stroke-width="1.5"/>
+<text x="295.0" y="99.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">₹68,000</text>
+<text x="295.0" y="354.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">after 1 yr</text>
+<text x="235.0" y="75.0" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#c9661a">× 0.85</text>
+<rect x="380.0" y="142.2" width="70.0" height="187.8" fill="#f6dcc4" stroke="#c9661a" stroke-width="1.5"/>
+<text x="415.0" y="132.2" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">₹57,800</text>
+<text x="415.0" y="354.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">after 2 yr</text>
+<text x="355.0" y="108.2" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#c9661a">× 0.85</text>
+<rect x="500.0" y="170.3" width="70.0" height="159.7" fill="#f6dcc4" stroke="#c9661a" stroke-width="1.5"/>
+<text x="535.0" y="160.3" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">₹49,130</text>
+<text x="535.0" y="354.0" font-size="15" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#000000">after 3 yr</text>
+<text x="475.0" y="136.3" font-size="14" text-anchor="middle" dominant-baseline="central" font-weight="normal" fill="#c9661a">× 0.85</text>
+</svg>
