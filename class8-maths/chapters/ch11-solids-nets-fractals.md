@@ -87,7 +87,7 @@ The Polish mathematician Wacław Sierpiński described this fractal.
 3. Remove the middle square. This leaves a square hole and 8 squares (Step 1).
 4. Do the same to each of the 8 remaining squares (Step 2), and keep going.
 
-![Figure 11.1: Steps 0, 1 and 2 of the Sierpinski carpet, with 1, 8 and 64 filled squares](../diagrams/ch11/ch11_fig01_sierpinski-carpet.svg)
+![Figure 11.1: Steps 0, 1 and 2 of the Sierpinski carpet, with 1, 8 and 64 filled squares](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch11/ch11_fig01_sierpinski-carpet.svg)
 
 *Figure 11.1: The Sierpinski carpet. Each filled square becomes 8 smaller filled squares and one hole.*
 
@@ -107,7 +107,7 @@ Sierpiński also made a fractal from a triangle.
 3. Remove the middle one. This leaves 3 triangles and one hole (Step 1).
 4. Do the same to each remaining triangle, again and again.
 
-![Figure 11.2: Steps 0 to 3 of the Sierpinski triangle, with 1, 3, 9 and 27 filled triangles](../diagrams/ch11/ch11_fig02_sierpinski-triangle.svg)
+![Figure 11.2: Steps 0 to 3 of the Sierpinski triangle, with 1, 3, 9 and 27 filled triangles](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch11/ch11_fig02_sierpinski-triangle.svg)
 
 *Figure 11.2: The Sierpinski triangle (also called the Sierpinski gasket).*
 
@@ -127,7 +127,7 @@ The Swedish mathematician Helge von Koch described this fractal in 1904.
 3. On the middle part, draw an equilateral triangle pointing outwards. Then rub out that middle part.
 4. Each side has now become 4 shorter sides with a spike in the middle. Repeat on every side of the new shape.
 
-![Figure 11.3: Steps 0, 1 and 2 of the Koch snowflake, with 3, 12 and 48 sides](../diagrams/ch11/ch11_fig03_koch-snowflake.svg)
+![Figure 11.3: Steps 0, 1 and 2 of the Koch snowflake, with 3, 12 and 48 sides](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch11/ch11_fig03_koch-snowflake.svg)
 
 *Figure 11.3: The Koch snowflake. Step 1 looks like a six-pointed star.*
 
@@ -141,7 +141,7 @@ Notice two things. The number of sides grows very fast. The shape always stays i
 
 **Statement.** If we join the midpoints of the sides of an equilateral triangle, we get **4 identical equilateral triangles**. Each has sides half as long as the big triangle.
 
-![Figure 11.4: Equilateral triangle ABC with midpoints D on AB, E on BC and F on CA; the four small triangles are numbered 1 to 4](../diagrams/ch11/ch11_fig04_midpoint-triangles.svg)
+![Figure 11.4: Equilateral triangle ABC with midpoints D on AB, E on BC and F on CA; the four small triangles are numbered 1 to 4](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch11/ch11_fig04_midpoint-triangles.svg)
 
 *Figure 11.4: D, E and F are the midpoints of the sides of equilateral triangle ABC.*
 
@@ -326,7 +326,7 @@ Many solids have flat surfaces: a brick, a matchbox, a Rubik's cube, a tent.
 - An **edge** is a line segment where two faces meet.
 - A **vertex** is a corner, where edges meet. (Plural: **vertices**.)
 
-![Figure 11.5: A cuboid with one face, one edge and one vertex marked; the three hidden edges are dashed](../diagrams/ch11/ch11_fig05_faces-edges-vertices.svg)
+![Figure 11.5: A cuboid with one face, one edge and one vertex marked; the three hidden edges are dashed](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch11/ch11_fig05_faces-edges-vertices.svg)
 
 *Figure 11.5: A cuboid. Dashed lines show the edges hidden at the back.*
 
@@ -348,7 +348,7 @@ A **prism** has two identical polygon faces at its ends, called its **bases**. T
 
 A **pyramid** has one polygon as its base and one point above it, called the **apex**. Every vertex of the base is joined to the apex, so the side faces are triangles. A triangular pyramid is also called a **tetrahedron**.
 
-![Figure 11.6: Triangular prism, pentagonal prism, square pyramid and hexagonal pyramid, with F, V and E written below each](../diagrams/ch11/ch11_fig06_prisms-pyramids.svg)
+![Figure 11.6: Triangular prism, pentagonal prism, square pyramid and hexagonal pyramid, with F, V and E written below each](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch11/ch11_fig06_prisms-pyramids.svg)
 
 *Figure 11.6: Two prisms and two pyramids, with their numbers of faces (F), vertices (V) and edges (E).*
 
@@ -515,7 +515,7 @@ Open out an empty sweet box carefully along its edges and lay it flat. You get a
 
 A **net** of a solid is a flat shape that can be folded to make the solid. Think of it as the surface of the solid opened out flat.
 
-![Figure 11.7: Nets of a regular tetrahedron (4 equilateral triangles), a square pyramid (1 square and 4 triangles) and a triangular prism (3 rectangles and 2 triangles)](../diagrams/ch11/ch11_fig07_nets-of-solids.svg)
+![Figure 11.7: Nets of a regular tetrahedron (4 equilateral triangles), a square pyramid (1 square and 4 triangles) and a triangular prism (3 rectangles and 2 triangles)](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch11/ch11_fig07_nets-of-solids.svg)
 
 *Figure 11.7: Nets of three solids. Each face of the solid appears once in its net.*
 
@@ -555,7 +555,7 @@ Best method: imagine one square as the base. Fold the others up around it, one a
 
 A **sphere** has no net. No flat paper can wrap a ball without wrinkles or overlaps.
 
-![Figure 11.8: (a) net of a cylinder of radius 7 cm and height 10 cm: a 44 cm by 10 cm rectangle with two circles; (b) net of a cone: a sector with centre O and a circle](../diagrams/ch11/ch11_fig08_cylinder-cone-nets.svg)
+![Figure 11.8: (a) net of a cylinder of radius 7 cm and height 10 cm: a 44 cm by 10 cm rectangle with two circles; (b) net of a cone: a sector with centre O and a circle](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch11/ch11_fig08_cylinder-cone-nets.svg)
 
 *Figure 11.8: Nets of a cylinder and a cone.*
 
@@ -567,7 +567,7 @@ A **sphere** has no net. No flat paper can wrap a ball without wrinkles or overl
 
 **Problem.** Which of the shapes in Figure 11.9 fold into a cube?
 
-![Figure 11.9: Six arrangements of six squares labelled (a) to (f)](../diagrams/ch11/ch11_fig09_cube-net-test.svg)
+![Figure 11.9: Six arrangements of six squares labelled (a) to (f)](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch11/ch11_fig09_cube-net-test.svg)
 
 *Figure 11.9: Six arrangements of six squares.*
 
@@ -589,7 +589,7 @@ A **sphere** has no net. No flat paper can wrap a ball without wrinkles or overl
 
 **Problem.** Figure 11.10 shows the net of a dice. Which numbers are on opposite faces? On a fair dice, opposite faces add up to 7. Is this dice made correctly?
 
-![Figure 11.10: A cross-shaped net with 2 on top, 3, 1, 4, 6 in the middle row, and 5 below](../diagrams/ch11/ch11_fig10_dice-net.svg)
+![Figure 11.10: A cross-shaped net with 2 on top, 3, 1, 4, 6 in the middle row, and 5 below](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch11/ch11_fig10_dice-net.svg)
 
 *Figure 11.10: Net of a dice.*
 
@@ -609,7 +609,7 @@ A **sphere** has no net. No flat paper can wrap a ball without wrinkles or overl
 
 **Problem.** Draw a net of a cuboid 4 cm long, 3 cm wide and 2 cm high. How much card is needed to make it, without flaps?
 
-![Figure 11.11: Net of a 4 cm by 3 cm by 2 cm cuboid: a column of top (4 by 3), front (4 by 2), bottom (4 by 3) and back (4 by 2), with two side faces (3 by 2) next to the front](../diagrams/ch11/ch11_fig11_cuboid-net.svg)
+![Figure 11.11: Net of a 4 cm by 3 cm by 2 cm cuboid: a column of top (4 by 3), front (4 by 2), bottom (4 by 3) and back (4 by 2), with two side faces (3 by 2) next to the front](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch11/ch11_fig11_cuboid-net.svg)
 
 *Figure 11.11: One net of a 4 cm × 3 cm × 2 cm cuboid.*
 
@@ -647,7 +647,7 @@ A **sphere** has no net. No flat paper can wrap a ball without wrinkles or overl
 
 *For a question without a figure, draw a rough figure first and mark the given facts on it.*
 
-![Figure 11.12: Four arrangements of six squares for Question 2, (a) to (d), and a net numbered 1 to 6 for Question 6](../diagrams/ch11/ch11_fig12_exercise-nets.svg)
+![Figure 11.12: Four arrangements of six squares for Question 2, (a) to (d), and a net numbered 1 to 6 for Question 6](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch11/ch11_fig12_exercise-nets.svg)
 
 *Figure 11.12: Shapes for Questions 2 and 6.*
 
@@ -739,7 +739,7 @@ Two warnings:
 
 $$\sqrt{l^2 + (w + h)^2}, \quad \sqrt{w^2 + (l + h)^2}, \quad \sqrt{h^2 + (l + w)^2}.$$
 
-![Figure 11.13: (a) A 12 cm by 3 cm by 2 cm box with the ant at a bottom front corner and the food at the opposite top back corner, with the path drawn across the front and top faces; (b) the front and top faces unfolded into a 12 cm by 5 cm rectangle with a straight 13 cm path](../diagrams/ch11/ch11_fig13_ant-on-box.svg)
+![Figure 11.13: (a) A 12 cm by 3 cm by 2 cm box with the ant at a bottom front corner and the food at the opposite top back corner, with the path drawn across the front and top faces; (b) the front and top faces unfolded into a 12 cm by 5 cm rectangle with a straight 13 cm path](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch11/ch11_fig13_ant-on-box.svg)
 
 *Figure 11.13: Unfolding two faces turns the bent path into a straight line.*
 
@@ -903,7 +903,7 @@ One projection does not tell us the whole shape. A circle could be the shadow of
 
 In a view we see only outlines. Depth is lost. A cube behind another cube is hidden in the front view.
 
-![Figure 11.14: (a) A stack of six identical cubes with arrows marking the front and right side; (b) front view with column heights 2, 1, 1; (c) side view with heights 2, 1; (d) top view with 3 squares at the back and 2 in front](../diagrams/ch11/ch11_fig14_stack-views.svg)
+![Figure 11.14: (a) A stack of six identical cubes with arrows marking the front and right side; (b) front view with column heights 2, 1, 1; (c) side view with heights 2, 1; (d) top view with 3 squares at the back and 2 in front](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch11/ch11_fig14_stack-views.svg)
 
 *Figure 11.14: A stack of cubes and its three views.*
 
@@ -917,7 +917,7 @@ In a view we see only outlines. Depth is lost. A cube behind another cube is hid
 
 **Statement.** Let a rod AB have length $l$, and let its projection $A'B'$ on a plane have length $p$. Then $p \le l$. The two are equal only when the rod is parallel to the plane.
 
-![Figure 11.15: Rod AB of length 13 cm held slanting above the floor; perpendiculars from A and B meet the floor at A' and B'; a line from A parallel to the floor meets BB' at E, with BE = 5 cm](../diagrams/ch11/ch11_fig15_rod-projection.svg)
+![Figure 11.15: Rod AB of length 13 cm held slanting above the floor; perpendiculars from A and B meet the floor at A' and B'; a line from A parallel to the floor meets BB' at E, with BE = 5 cm](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch11/ch11_fig15_rod-projection.svg)
 
 *Figure 11.15: A rod AB and its projection A′B′ on the floor.*
 
@@ -1060,7 +1060,7 @@ In a view we see only outlines. Depth is lost. A cube behind another cube is hid
 
 Imagine balancing a cube on one corner and looking at it from straight above. All 12 edges look the **same length**. The outline is a **regular hexagon**. This view is called an **isometric projection**. "Isometric" means "equal measure".
 
-![Figure 11.16: (a) A cube seen along its long diagonal: a regular hexagon with three hidden edges dashed; (b) a 3 by 2 by 2 cuboid of 12 unit cubes drawn on an isometric dot grid, with length, depth and height marked](../diagrams/ch11/ch11_fig16_isometric.svg)
+![Figure 11.16: (a) A cube seen along its long diagonal: a regular hexagon with three hidden edges dashed; (b) a 3 by 2 by 2 cuboid of 12 unit cubes drawn on an isometric dot grid, with length, depth and height marked](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch11/ch11_fig16_isometric.svg)
 
 *Figure 11.16: Isometric drawing.*
 
@@ -1084,7 +1084,7 @@ When cubes are stacked, some are **hidden** behind or under others. To count all
 2. In each square, write how many cubes are piled there.
 3. Add up the numbers.
 
-![Figure 11.17: (a) A corner staircase of 10 unit cubes; (b) its top view with heights 3, 2, 1 in the back row, 2, 1 in the middle row and 1 in the front](../diagrams/ch11/ch11_fig17_staircase.svg)
+![Figure 11.17: (a) A corner staircase of 10 unit cubes; (b) its top view with heights 3, 2, 1 in the back row, 2, 1 in the middle row and 1 in the front](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch11/ch11_fig17_staircase.svg)
 
 *Figure 11.17: A staircase of cubes and its top view with heights.*
 

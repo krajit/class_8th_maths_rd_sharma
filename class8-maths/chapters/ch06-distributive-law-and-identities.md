@@ -57,7 +57,7 @@ $$7 \times 13 = 7 \times 10 + 7 \times 3 = 70 + 21 = 91.$$
 
 Figure 6.1 shows why this works. A grid with 7 rows and 13 columns is cut into two parts. The blue part has $7 \times 10$ squares and the orange part has $7 \times 3$ squares. Together they make the whole grid.
 
-![Figure 6.1: A grid of unit squares, 7 rows by 13 columns. The left 10 columns are blue and labelled 7 × 10 = 70; the right 3 columns are orange and labelled 21. Below: 7 × 13 = 7 × 10 + 7 × 3 = 70 + 21 = 91, and in general a(b + c) = ab + ac.](../diagrams/ch06/ch06_fig01_distributive-grid.svg)
+![Figure 6.1: A grid of unit squares, 7 rows by 13 columns. The left 10 columns are blue and labelled 7 × 10 = 70; the right 3 columns are orange and labelled 21. Below: 7 × 13 = 7 × 10 + 7 × 3 = 70 + 21 = 91, and in general a(b + c) = ab + ac.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch06/ch06_fig01_distributive-grid.svg)
 
 *Figure 6.1: Splitting a rectangle shows that $7 \times 13 = 70 + 21$.*
 
@@ -124,7 +124,7 @@ $$(a + b)c + (a + b)d = ac + bc + ad + bd.$$
 
 **Picture (Figure 6.2).** A rectangle with sides $a + b$ and $c + d$ splits into four smaller rectangles: $ac$, $ad$, $bc$ and $bd$.
 
-![Figure 6.2: A rectangle with top side divided into c and d and left side divided into a and b. The four parts are labelled ac (top left, blue), ad (top right, orange), bc (bottom left, green) and bd (bottom right, violet). Below: (a + b)(c + d) = ac + ad + bc + bd.](../diagrams/ch06/ch06_fig02_two-binomials-area.svg)
+![Figure 6.2: A rectangle with top side divided into c and d and left side divided into a and b. The four parts are labelled ac (top left, blue), ad (top right, orange), bc (bottom left, green) and bd (bottom right, violet). Below: (a + b)(c + d) = ac + ad + bc + bd.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch06/ch06_fig02_two-binomials-area.svg)
 
 *Figure 6.2: Area model for $(a + b)(c + d)$.*
 
@@ -436,7 +436,7 @@ In Figure 6.3, each side is split into $a$ and $b$. The square breaks into four 
 - one square of area $b^2$,
 - **two** rectangles, each of area $ab$.
 
-![Figure 6.3: A square whose top and left sides are each divided into a and b. Inside: a blue square a², an orange rectangle ab at top right, an orange rectangle ab at bottom left, and a green square b² at bottom right. Below: (a + b)² = a² + 2ab + b².](../diagrams/ch06/ch06_fig03_square-of-sum.svg)
+![Figure 6.3: A square whose top and left sides are each divided into a and b. Inside: a blue square a², an orange rectangle ab at top right, an orange rectangle ab at bottom left, and a green square b² at bottom right. Below: (a + b)² = a² + 2ab + b².](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch06/ch06_fig03_square-of-sum.svg)
 
 *Figure 6.3: The square of side $a + b$.*
 
@@ -462,7 +462,7 @@ $$\text{(I)}\;\; (a + b)^2 = a^2 + 2ab + b^2 \qquad\qquad \text{(II)}\;\; (a - b
 - Take away strip 1 and strip 2. Each is $a$ long and $b$ wide, so this removes $2ab$.
 - But the small corner square $b^2$ lies in **both** strips. It was taken away twice, so add it back once.
 
-![Figure 6.4: A square of side a. Its top-left part is a blue square of side a − b. Along the right side is strip 1 and along the bottom is strip 2, each a long and b wide; they overlap in a darker corner square b². Notes: start with a², take away the two strips (a² − 2ab), add back the corner taken away twice (a² − 2ab + b²).](../diagrams/ch06/ch06_fig04_square-of-difference.svg)
+![Figure 6.4: A square of side a. Its top-left part is a blue square of side a − b. Along the right side is strip 1 and along the bottom is strip 2, each a long and b wide; they overlap in a darker corner square b². Notes: start with a², take away the two strips (a² − 2ab), add back the corner taken away twice (a² − 2ab + b²).](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch06/ch06_fig04_square-of-difference.svg)
 
 *Figure 6.4: Area model for $(a - b)^2$.*
 
@@ -510,7 +510,7 @@ $$\text{(I)}\;\; (a + b)^2 = a^2 + 2ab + b^2 \qquad\qquad \text{(II)}\;\; (a - b
 (a) Find an expression for the area of the path.
 (b) Find the area when $s = 15$ (Figure 6.5).
 
-![Figure 6.5: A green square garden, 15 m by 15 m, surrounded by an orange path 2 m wide, making an outer square of 19 m. Notes: area of path = 19² − 15² = (15 + 4)² − 15² = 8 × 15 + 16 = 136 m².](../diagrams/ch06/ch06_fig05_square-path.svg)
+![Figure 6.5: A green square garden, 15 m by 15 m, surrounded by an orange path 2 m wide, making an outer square of 19 m. Notes: area of path = 19² − 15² = (15 + 4)² − 15² = 8 × 15 + 16 = 136 m².](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch06/ch06_fig05_square-path.svg)
 
 *Figure 6.5: A square garden with a path around it.*
 
@@ -625,7 +625,7 @@ In Figure 6.6, the leftover shape is cut into two rectangles:
 
 Now slide $Q$ round and stand it at the end of $P$. Both have width $a - b$, so together they make one long rectangle. Its length is $a + b$ and its width is $a - b$.
 
-![Figure 6.6: Left: a square of side a with a dashed corner square b² removed from the top right; the rest is cut into P (blue, a by a − b) and Q (orange, a − b by b), labelled a² − b². An arrow labelled move Q points right. Right: P and Q joined end to end form a rectangle a + b long and a − b wide, labelled (a + b)(a − b).](../diagrams/ch06/ch06_fig06_difference-of-squares.svg)
+![Figure 6.6: Left: a square of side a with a dashed corner square b² removed from the top right; the rest is cut into P (blue, a by a − b) and Q (orange, a − b by b), labelled a² − b². An arrow labelled move Q points right. Right: P and Q joined end to end form a rectangle a + b long and a − b wide, labelled (a + b)(a − b).](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch06/ch06_fig06_difference-of-squares.svg)
 
 *Figure 6.6: Rearranging $a^2 - b^2$ into a rectangle.*
 
@@ -646,7 +646,7 @@ $$\text{(III)}\;\; (a + b)(a - b) = a^2 - b^2 \qquad\qquad \text{(IV)}\;\; (x + 
 
 **Picture for (IV) (Figure 6.7).**
 
-![Figure 6.7: A rectangle with top side divided into x and a, and left side divided into x and b. Parts: x² (blue), ax (orange), bx (green), ab (violet). Below: (x + a)(x + b) = x² + ax + bx + ab = x² + (a + b)x + ab.](../diagrams/ch06/ch06_fig07_x-plus-a-x-plus-b.svg)
+![Figure 6.7: A rectangle with top side divided into x and a, and left side divided into x and b. Parts: x² (blue), ax (orange), bx (green), ab (violet). Below: (x + a)(x + b) = x² + ax + bx + ab = x² + (a + b)x + ab.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch06/ch06_fig07_x-plus-a-x-plus-b.svg)
 
 *Figure 6.7: Area model for $(x + a)(x + b)$.*
 
@@ -964,7 +964,7 @@ $$(n + 1)^2 - n^2 = 2n + 1, \quad\text{so}\quad (n + 1)^2 = n^2 + n + (n + 1).$$
 
 **Picture (Figure 6.8).** To grow a $5 \times 5$ square of tiles into a $6 \times 6$ square, add a row of 5 and a column of 6. That is $5 + 6 = 11$ new tiles, and $25 + 11 = 36$.
 
-![Figure 6.8: A 5 by 5 block of blue tiles labelled 5² = 25. An orange row of 5 tiles is added on top, and an orange column of 6 tiles on the right, making a 6 by 6 square. Notes: 25 + 5 + 6 = 36 = 6²; each new square = old square + the old side + the new side; (n + 1)² = n² + n + (n + 1) = n² + 2n + 1.](../diagrams/ch06/ch06_fig08_consecutive-squares.svg)
+![Figure 6.8: A 5 by 5 block of blue tiles labelled 5² = 25. An orange row of 5 tiles is added on top, and an orange column of 6 tiles on the right, making a 6 by 6 square. Notes: 25 + 5 + 6 = 36 = 6²; each new square = old square + the old side + the new side; (n + 1)² = n² + n + (n + 1) = n² + 2n + 1.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch06/ch06_fig08_consecutive-squares.svg)
 
 *Figure 6.8: Growing a square by one.*
 
@@ -980,7 +980,7 @@ $$(n + 1)^2 - n^2 = 2n + 1, \quad\text{so}\quad (n + 1)^2 = n^2 + n + (n + 1).$$
 (a) Find the number of tiles at step $n$ in two ways, and check that the answers agree.
 (b) How many tiles are needed at step 10?
 
-![Figure 6.9: Three square frames of orange tiles. Step 1: a 3 by 3 frame around a 1 by 1 hole, 8 tiles. Step 2: a 4 by 4 frame around a 2 by 2 hole, 12 tiles. Step 3: a 5 by 5 frame around a 3 by 3 hole, 16 tiles.](../diagrams/ch06/ch06_fig09_tile-frame-pattern.svg)
+![Figure 6.9: Three square frames of orange tiles. Step 1: a 3 by 3 frame around a 1 by 1 hole, 8 tiles. Step 2: a 4 by 4 frame around a 2 by 2 hole, 12 tiles. Step 3: a 5 by 5 frame around a 3 by 3 hole, 16 tiles.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch06/ch06_fig09_tile-frame-pattern.svg)
 
 *Figure 6.9: Tile frames, steps 1 to 3.*
 
@@ -998,7 +998,7 @@ $$(n + 1)^2 - n^2 = 2n + 1, \quad\text{so}\quad (n + 1)^2 = n^2 + n + (n + 1).$$
 
 **Problem.** A lawn is $30$ m long and $20$ m wide. Two paths, each $2$ m wide, cross it: one along the length and one along the width (Figure 6.10). Find the area of the paths in two ways.
 
-![Figure 6.10: A green lawn 30 m long and 20 m wide, crossed by an orange path 2 m wide along its length and another 2 m wide along its width, meeting in a small square in the middle. Notes: way 1, 30 × 2 + 20 × 2 − 2 × 2 = 96 m²; way 2, 30 × 20 − 28 × 18 = 600 − 504 = 96 m².](../diagrams/ch06/ch06_fig10_garden-paths.svg)
+![Figure 6.10: A green lawn 30 m long and 20 m wide, crossed by an orange path 2 m wide along its length and another 2 m wide along its width, meeting in a small square in the middle. Notes: way 1, 30 × 2 + 20 × 2 − 2 × 2 = 96 m²; way 2, 30 × 20 − 28 × 18 = 600 − 504 = 96 m².](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch06/ch06_fig10_garden-paths.svg)
 
 *Figure 6.10: Two crossing paths.*
 
@@ -1053,7 +1053,7 @@ $$(n + 1)^2 - n^2 = 2n + 1, \quad\text{so}\quad (n + 1)^2 = n^2 + n + (n + 1).$$
 
 *For a question without a figure, draw a rough figure first and mark the given facts on it.*
 
-![Figure 6.11: (a) Question 1: three rectangles of tiles. Step 1 is 2 rows by 3 columns, step 2 is 3 by 4, step 3 is 4 by 5; each contains a blue square of side equal to the step number in its lower left corner, with orange tiles around it. (b) Question 2: a square of side x with a 3 by 3 square cut from each corner, making a plus shape.](../diagrams/ch06/ch06_fig11_exercise-6f.svg)
+![Figure 6.11: (a) Question 1: three rectangles of tiles. Step 1 is 2 rows by 3 columns, step 2 is 3 by 4, step 3 is 4 by 5; each contains a blue square of side equal to the step number in its lower left corner, with orange tiles around it. (b) Question 2: a square of side x with a 3 by 3 square cut from each corner, making a plus shape.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch06/ch06_fig11_exercise-6f.svg)
 
 *Figure 6.11: Figures for Questions 1 and 2.*
 

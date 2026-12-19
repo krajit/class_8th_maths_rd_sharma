@@ -54,7 +54,7 @@ During the morning assembly, a PT teacher likes to arrange students in a perfect
 
 A number that can be written as $n \times n$ for some whole number $n$ is called a **square number** (or **perfect square**). We write $n \times n = n^2$ and read it as "$n$ squared".
 
-![Figure 1.1: Square arrays of dots. One dot for 1, a 2 by 2 array for 4, a 3 by 3 array for 9 and a 4 by 4 array for 16.](../diagrams/ch01/ch01_fig01_square-numbers.svg)
+![Figure 1.1: Square arrays of dots. One dot for 1, a 2 by 2 array for 4, a 3 by 3 array for 9 and a 4 by 4 array for 16.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch01/ch01_fig01_square-numbers.svg)
 
 *Figure 1.1: Square numbers can be arranged as squares.*
 
@@ -300,7 +300,7 @@ $$(10a + 5)(10a + 5) = 100a^2 + 50a + 50a + 25 = 100\,a(a+1) + 25.$$
 
 Start with one small square tile. To make a $2 \times 2$ square, add an L-shaped layer of $3$ tiles. To make a $3 \times 3$ square, add a layer of $5$ tiles, and so on.
 
-![Figure 1.2: A 5 by 5 square of tiles divided into L-shaped layers. Starting from the bottom-left corner, the layers have 1, 3, 5, 7 and 9 tiles.](../diagrams/ch01/ch01_fig02_odd-number-layers.svg)
+![Figure 1.2: A 5 by 5 square of tiles divided into L-shaped layers. Starting from the bottom-left corner, the layers have 1, 3, 5, 7 and 9 tiles.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch01/ch01_fig02_odd-number-layers.svg)
 
 *Figure 1.2: Each new L-shaped layer adds the next odd number.*
 
@@ -320,7 +320,7 @@ Adding the first few odd numbers, starting from $1$, always gives a square numbe
 
 Stack dots in rows of $1, 2, 3, 4, \dots$ to make triangles. The totals $1, 3, 6, 10, 15, 21, \dots$ are called **triangular numbers**. Each one adds the next counting number: $1$, $1 + 2 = 3$, $1 + 2 + 3 = 6$, and so on.
 
-![Figure 1.3: Left: triangular numbers 1, 3, 6 and 10 drawn as triangles of dots. Right: a 4 by 4 square of dots split by a staircase line into 6 orange dots and 10 blue dots.](../diagrams/ch01/ch01_fig03_triangular-numbers.svg)
+![Figure 1.3: Left: triangular numbers 1, 3, 6 and 10 drawn as triangles of dots. Right: a 4 by 4 square of dots split by a staircase line into 6 orange dots and 10 blue dots.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch01/ch01_fig03_triangular-numbers.svg)
 
 *Figure 1.3: Two triangles that are next to each other in the list fit together to make a square.*
 
@@ -336,7 +336,7 @@ In the same way, $10 + 15 = 25 = 5^2$ and $15 + 21 = 36 = 6^2$. **Any two consec
 
 Draw a right triangle whose shorter sides are $3$ cm and $4$ cm. Its longest side measures exactly $5$ cm. Now draw a square on each side. Each small grid square in the figure is $1$ cm by $1$ cm.
 
-![Figure 1.4: A right triangle with sides 3, 4 and 5 units. Squares are drawn on each side with areas 9, 16 and 25 square units.](../diagrams/ch01/ch01_fig04_triangle-3-4-5-squares.svg)
+![Figure 1.4: A right triangle with sides 3, 4 and 5 units. Squares are drawn on each side with areas 9, 16 and 25 square units.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch01/ch01_fig04_triangle-3-4-5-squares.svg)
 
 *Figure 1.4: The two smaller squares together have the same area as the biggest square: $9 + 16 = 25$.*
 
@@ -376,7 +376,7 @@ If the sides of a triangle form a Pythagorean triple, the triangle has a right a
 2. The numbers strictly between them are $n^2 + 1, n^2 + 2, \dots, n^2 + 2n$. That is $2n$ numbers.
 3. No square can lie between two **consecutive** squares, so none of these is a square.
 
-![Figure 1.5: A number line from 15 to 26. 16 and 25 are marked as the squares of 4 and 5. The eight numbers 17 to 24 between them are shaded.](../diagrams/ch01/ch01_fig05_between-squares.svg)
+![Figure 1.5: A number line from 15 to 26. 16 and 25 are marked as the squares of 4 and 5. The eight numbers 17 to 24 between them are shaded.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch01/ch01_fig05_between-squares.svg)
 
 *Figure 1.5: Between $4^2 = 16$ and $5^2 = 25$ there are $2 \times 4 = 8$ non-square numbers.*
 
@@ -457,7 +457,7 @@ If the sides of a triangle form a Pythagorean triple, the triangle has a right a
 
 **Problem.** A carpenter cuts a triangular piece of wood PQR with $PQ = 20$ cm, $QR = 21$ cm and $PR = 29$ cm (Figure 1.6). Is the corner at Q a right angle? What about a triangle with sides $7$ cm, $9$ cm and $12$ cm?
 
-![Figure 1.6: Triangle PQR drawn to scale. PQ is 20 cm along the bottom, QR is 21 cm up the left side, and PR is 29 cm, the slanting side.](../diagrams/ch01/ch01_fig06_triangle-20-21-29.svg)
+![Figure 1.6: Triangle PQR drawn to scale. PQ is 20 cm along the bottom, QR is 21 cm up the left side, and PR is 29 cm, the slanting side.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch01/ch01_fig06_triangle-20-21-29.svg)
 
 *Figure 1.6: Triangle PQR (drawn to scale).*
 
@@ -594,7 +594,7 @@ Recall that **prime factorisation** means writing a number as a product of prime
 2. Group equal primes into **pairs**.
 3. Take **one** prime from each pair and multiply. The answer is the square root.
 
-![Figure 1.7: Factor tree of 4356. 4356 splits into 2 and 2178, 2178 into 2 and 1089, 1089 into 3 and 363, 363 into 3 and 121, and 121 into 11 and 11.](../diagrams/ch01/ch01_fig07_factor-tree-4356.svg)
+![Figure 1.7: Factor tree of 4356. 4356 splits into 2 and 2178, 2178 into 2 and 1089, 1089 into 3 and 363, 363 into 3 and 121, and 121 into 11 and 11.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch01/ch01_fig07_factor-tree-4356.svg)
 
 *Figure 1.7: In a perfect square, every prime factor comes in pairs.*
 
@@ -706,7 +706,7 @@ Either way, every prime ends up in a pair, so the result is a perfect square.
 4. Find the smallest number by which $6300$ must be divided to get a perfect square. Find the square root of the result.
 5. A square kitchen garden has an area of $1369$ m$^2$ (Figure 1.8). Find the length of its side. Fencing costs ₹45 per metre. Find the cost of fencing all four sides.
 
-![Figure 1.8: A square kitchen garden with fence posts along its edges. The area is written as 1369 square metres and the side length is marked as unknown.](../diagrams/ch01/ch01_fig08_square-garden.svg)
+![Figure 1.8: A square kitchen garden with fence posts along its edges. The area is written as 1369 square metres and the side length is marked as unknown.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch01/ch01_fig08_square-garden.svg)
 
 *Figure 1.8: The square kitchen garden for Question 5.*
 
@@ -768,7 +768,7 @@ $300$ is not a perfect square, but $\sqrt{300}$ still exists. It is just not a w
 
 $17^2 = 289$ and $18^2 = 324$. Since $289 < 300 < 324$, we get $17 < \sqrt{300} < 18$.
 
-![Figure 1.9: A number line from 16 to 19 marked in tenths. 17 squared is 289 and 18 squared is 324. The square root of 300 is marked at about 17.3, between 17 and 18.](../diagrams/ch01/ch01_fig09_sqrt300-number-line.svg)
+![Figure 1.9: A number line from 16 to 19 marked in tenths. 17 squared is 289 and 18 squared is 324. The square root of 300 is marked at about 17.3, between 17 and 18.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch01/ch01_fig09_sqrt300-number-line.svg)
 
 *Figure 1.9: $\sqrt{300}$ lies between $17$ and $18$, a little closer to $17$.*
 
@@ -915,7 +915,7 @@ Stack small unit cubes to make a bigger cube:
 - A $2 \times 2 \times 2$ cube uses $8$ unit cubes.
 - A $3 \times 3 \times 3$ cube uses $27$.
 
-![Figure 1.10: Three cubes built from unit cubes: a single cube, a 2 by 2 by 2 cube of 8 cubes, and a 3 by 3 by 3 cube of 27 cubes.](../diagrams/ch01/ch01_fig10_cube-numbers.svg)
+![Figure 1.10: Three cubes built from unit cubes: a single cube, a 2 by 2 by 2 cube of 8 cubes, and a 3 by 3 by 3 cube of 27 cubes.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch01/ch01_fig10_cube-numbers.svg)
 
 *Figure 1.10: Cube numbers $1$, $8$ and $27$.*
 
@@ -1086,7 +1086,7 @@ $$\frac{(n^2 - n + 1) + (n^2 + n - 1)}{2} = \frac{2n^2}{2} = n^2.$$
    (c) How many have red on exactly **three** faces?
    (d) How many have red on exactly **one** face?
 
-![Figure 1.11: A cube of side 6 cm drawn as 6 by 6 by 6 small cubes, with each edge labelled 6 cm.](../diagrams/ch01/ch01_fig11_painted-cube.svg)
+![Figure 1.11: A cube of side 6 cm drawn as 6 by 6 by 6 small cubes, with each edge labelled 6 cm.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch01/ch01_fig11_painted-cube.svg)
 
 *Figure 1.11: The painted cube for Question 8.*
 
@@ -1149,7 +1149,7 @@ The **cube root** of $N$, written $\sqrt[3]{N}$, is the number which, multiplied
 2. Group equal primes in **triplets** (groups of three).
 3. Take **one** prime from each triplet and multiply.
 
-![Figure 1.12: Factor tree of 9261. 9261 splits into 3 and 3087, 3087 into 3 and 1029, 1029 into 3 and 343, 343 into 7 and 49, and 49 into 7 and 7.](../diagrams/ch01/ch01_fig12_factor-tree-9261.svg)
+![Figure 1.12: Factor tree of 9261. 9261 splits into 3 and 3087, 3087 into 3 and 1029, 1029 into 3 and 343, 343 into 7 and 49, and 49 into 7 and 7.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch01/ch01_fig12_factor-tree-9261.svg)
 
 *Figure 1.12: For a cube, the primes come in triplets.*
 
@@ -1232,7 +1232,7 @@ If you **know** that $N$ is a perfect cube with at most six digits, its cube roo
 
 **Problem.** A sweet shop packs soan papdi in small boxes, each $4$ cm long, $2$ cm wide and $2$ cm high (Figure 1.13). The owner wants to fill a cube-shaped gift box completely, with all the small boxes facing the same way and no gaps. What is the smallest such gift box, and how many small boxes does it hold?
 
-![Figure 1.13: A small box 4 cm long, 2 cm wide and 2 cm high, drawn as 16 one-centimetre cubes.](../diagrams/ch01/ch01_fig13_cuboid-4x2x2.svg)
+![Figure 1.13: A small box 4 cm long, 2 cm wide and 2 cm high, drawn as 16 one-centimetre cubes.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch01/ch01_fig13_cuboid-4x2x2.svg)
 
 *Figure 1.13: One small box ($4 \times 2 \times 2 = 16$ cubic centimetres).*
 
@@ -1282,7 +1282,7 @@ If you **know** that $N$ is a perfect cube with at most six digits, its cube roo
 
 6. Bricks of size $6$ cm $\times$ $4$ cm $\times$ $3$ cm (Figure 1.14) are stacked, all facing the same way, to make the smallest possible solid cube. Find the side of the cube and the number of bricks used.
 
-![Figure 1.14: A brick 6 cm long, 4 cm wide and 3 cm high, drawn as 72 one-centimetre cubes.](../diagrams/ch01/ch01_fig14_cuboid-6x4x3.svg)
+![Figure 1.14: A brick 6 cm long, 4 cm wide and 3 cm high, drawn as 72 one-centimetre cubes.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch01/ch01_fig14_cuboid-6x4x3.svg)
 
 *Figure 1.14: The brick for Question 6.*
 

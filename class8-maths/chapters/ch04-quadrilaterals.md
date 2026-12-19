@@ -51,7 +51,7 @@ Answers verified in verify/ch04.py (reasoning with Fraction + coordinate measure
 
 A **quadrilateral** is a closed figure made of **four straight sides**. A page of this book, a cricket pitch and a kite flying at Makar Sankranti are all quadrilaterals.
 
-![Figure 4.1: Quadrilateral ABCD with vertices A, B, C, D, its four angles marked with arcs and labelled angle A to angle D, and its two diagonals AC and BD drawn dashed. A list beside it names the vertices, sides, angles, diagonals, opposite sides, adjacent sides and opposite angles.](../diagrams/ch04/ch04_fig01_parts-of-quadrilateral.svg)
+![Figure 4.1: Quadrilateral ABCD with vertices A, B, C, D, its four angles marked with arcs and labelled angle A to angle D, and its two diagonals AC and BD drawn dashed. A list beside it names the vertices, sides, angles, diagonals, opposite sides, adjacent sides and opposite angles.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch04/ch04_fig01_parts-of-quadrilateral.svg)
 
 *Figure 4.1: The parts of quadrilateral ABCD.*
 
@@ -67,7 +67,7 @@ We name a quadrilateral by going **around** it. ABCD, BCDA and ADCB are all corr
 
 ### Convex and concave quadrilaterals
 
-![Figure 4.2: Left, a convex quadrilateral ABCD whose two dashed diagonals both lie inside it. Right, a concave quadrilateral PQRS that is pushed in at R, so the angle at R is a reflex angle, marked 238 degrees; its diagonal PR lies inside but its diagonal QS, drawn in orange, lies outside the shape.](../diagrams/ch04/ch04_fig02_convex-concave.svg)
+![Figure 4.2: Left, a convex quadrilateral ABCD whose two dashed diagonals both lie inside it. Right, a concave quadrilateral PQRS that is pushed in at R, so the angle at R is a reflex angle, marked 238 degrees; its diagonal PR lies inside but its diagonal QS, drawn in orange, lies outside the shape.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch04/ch04_fig02_convex-concave.svg)
 
 *Figure 4.2: A convex and a concave quadrilateral.*
 
@@ -88,7 +88,7 @@ A quick test: stretch a rubber band around the shape. If the band touches all fo
 **Statement.** The four angles of any quadrilateral add up to $360^\circ$:
 $$\angle A + \angle B + \angle C + \angle D = 360^\circ.$$
 
-![Figure 4.3: Quadrilateral ABCD with diagonal AC drawn. Triangle ABC is shaded blue and triangle ACD is shaded orange. The angles are numbered: angle 1 and angle 4 at A on either side of the diagonal, angle 2 at B, angle 3 and angle 6 at C on either side of the diagonal, and angle 5 at D.](../diagrams/ch04/ch04_fig03_angle-sum-proof.svg)
+![Figure 4.3: Quadrilateral ABCD with diagonal AC drawn. Triangle ABC is shaded blue and triangle ACD is shaded orange. The angles are numbered: angle 1 and angle 4 at A on either side of the diagonal, angle 2 at B, angle 3 and angle 6 at C on either side of the diagonal, and angle 5 at D.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch04/ch04_fig03_angle-sum-proof.svg)
 
 *Figure 4.3: Diagonal AC splits the quadrilateral into two triangles.*
 
@@ -109,7 +109,7 @@ $$\angle A + \angle B + \angle C + \angle D = 360^\circ.$$
 
 **Problem.** Gurpreet's wheat field is the quadrilateral ABCD in Figure 4.4. Its corners measure $\angle A = 85^\circ$, $\angle B = 110^\circ$ and $\angle D = 72^\circ$. Find $\angle C$.
 
-![Figure 4.4: Field ABCD drawn to scale, with angle A 85 degrees, angle B 110 degrees, angle D 72 degrees, and the angle at C marked with a question mark.](../diagrams/ch04/ch04_fig04_field-angles.svg)
+![Figure 4.4: Field ABCD drawn to scale, with angle A 85 degrees, angle B 110 degrees, angle D 72 degrees, and the angle at C marked with a question mark.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch04/ch04_fig04_field-angles.svg)
 
 *Figure 4.4: Gurpreet's field.*
 
@@ -147,7 +147,7 @@ $$\angle A + \angle B + \angle C + \angle D = 360^\circ.$$
 
 **Problem.** A sports-day badge is cut in the shape of the arrowhead ABCD in Figure 4.5. Here $\angle A = 40^\circ$, $\angle B = 25^\circ$ and $\angle D = 30^\circ$. Find the reflex angle at C.
 
-![Figure 4.5: Concave quadrilateral ABCD shaped like an arrowhead pointing left. Angle A at the tip is 40 degrees, angle B is 25 degrees, angle D is 30 degrees, and the reflex angle inside at C is marked with a question mark.](../diagrams/ch04/ch04_fig05_concave-arrowhead.svg)
+![Figure 4.5: Concave quadrilateral ABCD shaped like an arrowhead pointing left. Angle A at the tip is 40 degrees, angle B is 25 degrees, angle D is 30 degrees, and the reflex angle inside at C is marked with a question mark.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch04/ch04_fig05_concave-arrowhead.svg)
 
 *Figure 4.5: An arrowhead-shaped badge.*
 
@@ -198,7 +198,7 @@ $$\angle A + \angle B + \angle C + \angle D = 360^\circ.$$
 5. In Figure 4.6(a), find $x$ and all four angles of ABCD.
 6. Figure 4.6(b) shows a concave quadrilateral PQRS with $\angle P = 48^\circ$, $\angle Q = 22^\circ$ and $\angle S = 30^\circ$. Find the reflex angle at R.
 
-![Figure 4.6: Three figures. (a) Quadrilateral ABCD with angle A marked 2x degrees, angle B 3x degrees, angle C (2x + 20) degrees and angle D (x + 20) degrees. (b) Concave quadrilateral PQRS with angles 48, 22 and 30 degrees at P, Q and S and a reflex angle at R. (c) Quadrilateral WXYZ with interior angles 70, 95, 110 and 85 degrees at W, X, Y, Z; each side is extended with a dashed line, making exterior angles p, q, r, s at W, X, Y, Z.](../diagrams/ch04/ch04_fig06_exercise-4a.svg)
+![Figure 4.6: Three figures. (a) Quadrilateral ABCD with angle A marked 2x degrees, angle B 3x degrees, angle C (2x + 20) degrees and angle D (x + 20) degrees. (b) Concave quadrilateral PQRS with angles 48, 22 and 30 degrees at P, Q and S and a reflex angle at R. (c) Quadrilateral WXYZ with interior angles 70, 95, 110 and 85 degrees at W, X, Y, Z; each side is extended with a dashed line, making exterior angles p, q, r, s at W, X, Y, Z.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch04/ch04_fig06_exercise-4a.svg)
 
 *Figure 4.6: Figures for Exercise 4A.*
 
@@ -262,7 +262,7 @@ $$\angle A + \angle B + \angle C + \angle D = 360^\circ.$$
 
 A **rectangle** is a quadrilateral in which **all four angles are right angles**.
 
-![Figure 4.7: Left, rectangle ABCD with right angles at all four corners, equal opposite sides marked with matching ticks, and diagonals AC and BD meeting at O with the four half-diagonals OA, OB, OC, OD marked equal. Right, square ABCD with all four sides marked equal, diagonals meeting at O at a right angle, and the corner at A split by diagonal AC into two angles of 45 degrees.](../diagrams/ch04/ch04_fig07_rectangle-and-square.svg)
+![Figure 4.7: Left, rectangle ABCD with right angles at all four corners, equal opposite sides marked with matching ticks, and diagonals AC and BD meeting at O with the four half-diagonals OA, OB, OC, OD marked equal. Right, square ABCD with all four sides marked equal, diagonals meeting at O at a right angle, and the corner at A split by diagonal AC into two angles of 45 degrees.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch04/ch04_fig07_rectangle-and-square.svg)
 
 *Figure 4.7: A rectangle and a square, with their diagonals.*
 
@@ -358,7 +358,7 @@ So the diagonals of a square are equal, bisect each other, are perpendicular and
 **Problem.** WXYZ is a rectangular photo whose diagonals meet at O (Figure 4.8). The diagonal WY is $14$ cm and $\angle OWX = 35^\circ$. Find:
 (a) XZ (b) OX (c) $\angle OXW$ (d) $\angle WOX$ (e) $\angle OWZ$ (f) $\angle XOY$
 
-![Figure 4.8: Rectangle WXYZ, drawn to scale, with diagonals WY and XZ meeting at O. The angle between diagonal WY and side WX at W is marked 35 degrees. Below, the note says diagonal WY is 14 cm.](../diagrams/ch04/ch04_fig08_rectangle-wxyz.svg)
+![Figure 4.8: Rectangle WXYZ, drawn to scale, with diagonals WY and XZ meeting at O. The angle between diagonal WY and side WX at W is marked 35 degrees. Below, the note says diagonal WY is 14 cm.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch04/ch04_fig08_rectangle-wxyz.svg)
 
 *Figure 4.8: The rectangular photo WXYZ.*
 
@@ -399,7 +399,7 @@ So the diagonals of a square are equal, bisect each other, are perpendicular and
 
 **Problem.** A square floor tile ABCD has a straight crack from corner A to a point E on side DC, with $\angle DAE = 25^\circ$ (Figure 4.9). The diagonal AC is also drawn. Find $\angle AED$, $\angle EAB$, $\angle EAC$ and $\angle AEC$.
 
-![Figure 4.9: Square tile ABCD with a crack drawn in orange from corner A to point E on side DC. The angle between AD and AE at A is 25 degrees. The diagonal AC is dashed.](../diagrams/ch04/ch04_fig09_square-tile-crack.svg)
+![Figure 4.9: Square tile ABCD with a crack drawn in orange from corner A to point E on side DC. The angle between AD and AE at A is 25 degrees. The diagonal AC is dashed.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch04/ch04_fig09_square-tile-crack.svg)
 
 *Figure 4.9: A cracked square tile.*
 
@@ -432,7 +432,7 @@ So the diagonals of a square are equal, bisect each other, are perpendicular and
 4. In Figure 4.10(b), PQRS is a rectangle. Find $y$, the lengths PQ and QR, and the perimeter.
 5. In square PQRS, the diagonals meet at T and $PR = 10$ cm. Find QS, PT, $\angle PTQ$ and $\angle TPQ$.
 
-![Figure 4.10: Three figures. (a) Rectangle KLMN, drawn to scale, with diagonals meeting at O and the angle KOL marked 118 degrees. (b) Rectangle PQRS with side PQ labelled (3y minus 2) cm, side SR labelled (2y plus 5) cm and side QR labelled (y plus 4) cm. (c) Square ABCD with an equilateral triangle ABE drawn inside it on side AB, and E joined to D and to C.](../diagrams/ch04/ch04_fig10_exercise-4b.svg)
+![Figure 4.10: Three figures. (a) Rectangle KLMN, drawn to scale, with diagonals meeting at O and the angle KOL marked 118 degrees. (b) Rectangle PQRS with side PQ labelled (3y minus 2) cm, side SR labelled (2y plus 5) cm and side QR labelled (y plus 4) cm. (c) Square ABCD with an equilateral triangle ABE drawn inside it on side AB, and E joined to D and to C.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch04/ch04_fig10_exercise-4b.svg)
 
 *Figure 4.10: Figures for Exercise 4B.*
 
@@ -494,7 +494,7 @@ So the diagonals of a square are equal, bisect each other, are perpendicular and
 
 A **parallelogram** is a quadrilateral in which **both pairs of opposite sides are parallel**. For ABCD, this means $AB \parallel DC$ and $AD \parallel BC$.
 
-![Figure 4.11: Two copies of parallelogram ABCD. Left: single arrowheads on AB and DC and double arrowheads on AD and BC show the parallel pairs; ticks show AB equal to DC and AD equal to BC; single arcs mark equal angles A and C and double arcs mark equal angles B and D. Right: diagonals AC and BD meet at O, with ticks showing OA equal to OC and OB equal to OD.](../diagrams/ch04/ch04_fig11_parallelogram-properties.svg)
+![Figure 4.11: Two copies of parallelogram ABCD. Left: single arrowheads on AB and DC and double arrowheads on AD and BC show the parallel pairs; ticks show AB equal to DC and AD equal to BC; single arcs mark equal angles A and C and double arcs mark equal angles B and D. Right: diagonals AC and BD meet at O, with ticks showing OA equal to OC and OB equal to OD.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch04/ch04_fig11_parallelogram-properties.svg)
 
 *Figure 4.11: The properties of a parallelogram.*
 
@@ -598,7 +598,7 @@ So O is the **midpoint of both diagonals**.
 
 **Problem.** In parallelogram ABCD (Figure 4.12), the diagonals meet at O. $AC = 18$ cm, $BD = 12$ cm and $AB = 10$ cm. Find the perimeter of $\triangle OCD$.
 
-![Figure 4.12: Parallelogram ABCD, drawn to scale, with AB 10 cm and diagonals AC 18 cm and BD 12 cm meeting at O. Triangle OCD is shaded.](../diagrams/ch04/ch04_fig12_parallelogram-diagonals.svg)
+![Figure 4.12: Parallelogram ABCD, drawn to scale, with AB 10 cm and diagonals AC 18 cm and BD 12 cm meeting at O. Triangle OCD is shaded.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch04/ch04_fig12_parallelogram-diagonals.svg)
 
 *Figure 4.12: Parallelogram ABCD with its diagonals.*
 
@@ -617,7 +617,7 @@ So O is the **midpoint of both diagonals**.
 
 **Problem.** In parallelogram PQRS (Figure 4.13), the diagonal QS is drawn, $\angle SPQ = 70^\circ$ and $\angle PQS = 48^\circ$. Find $\angle QRS$, $\angle PSQ$, $\angle SQR$, $\angle QSR$ and $\angle PSR$.
 
-![Figure 4.13: Parallelogram PQRS, drawn to scale, with arrowheads showing PQ parallel to SR and PS parallel to QR. Diagonal QS is drawn. Angle SPQ at P is 70 degrees and angle PQS at Q is 48 degrees.](../diagrams/ch04/ch04_fig13_parallelogram-pqrs.svg)
+![Figure 4.13: Parallelogram PQRS, drawn to scale, with arrowheads showing PQ parallel to SR and PS parallel to QR. Diagonal QS is drawn. Angle SPQ at P is 70 degrees and angle PQS at Q is 48 degrees.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch04/ch04_fig13_parallelogram-pqrs.svg)
 
 *Figure 4.13: Parallelogram PQRS with diagonal QS.*
 
@@ -652,7 +652,7 @@ So O is the **midpoint of both diagonals**.
 5. The diagonals of parallelogram ABCD meet at O. $OA = (x + 4)$ cm, $OC = (3x - 6)$ cm and $OB = (2x - 3)$ cm. Find $x$ and the lengths of both diagonals.
 6. In Figure 4.14(a), ABCD is a parallelogram with $\angle DAB = 75^\circ$ and $\angle ADB = 50^\circ$. Find $\angle ABD$, $\angle DBC$, $\angle BDC$, $\angle BCD$ and $\angle ABC$.
 
-![Figure 4.14: Three parallelograms, all named ABCD. (a) Diagonal BD drawn; angle DAB is 75 degrees and angle ADB is 50 degrees. (b) Angle A is 64 degrees; the lines that bisect angle A and angle B are drawn in orange and meet at P inside the parallelogram; equal arcs mark the halves of each angle. (c) AB is twice AD, angle A is 70 degrees, and M is the midpoint of AB, marked with ticks; M is joined to D and to C.](../diagrams/ch04/ch04_fig14_exercise-4c.svg)
+![Figure 4.14: Three parallelograms, all named ABCD. (a) Diagonal BD drawn; angle DAB is 75 degrees and angle ADB is 50 degrees. (b) Angle A is 64 degrees; the lines that bisect angle A and angle B are drawn in orange and meet at P inside the parallelogram; equal arcs mark the halves of each angle. (c) AB is twice AD, angle A is 70 degrees, and M is the midpoint of AB, marked with ticks; M is joined to D and to C.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch04/ch04_fig14_exercise-4c.svg)
 
 *Figure 4.14: Figures for Exercise 4C.*
 
@@ -721,7 +721,7 @@ So O is the **midpoint of both diagonals**.
 
 A **rhombus** is a quadrilateral with **all four sides equal**.
 
-![Figure 4.15: Rhombus ABCD with A on the left, B at the bottom, C on the right and D at the top. Ticks show all four sides equal. Diagonals AC and BD meet at O at a right angle. Single arcs show that diagonal AC splits angle A into two equal parts; double arcs show that diagonal BD splits angle B into two equal parts.](../diagrams/ch04/ch04_fig15_rhombus-properties.svg)
+![Figure 4.15: Rhombus ABCD with A on the left, B at the bottom, C on the right and D at the top. Ticks show all four sides equal. Diagonals AC and BD meet at O at a right angle. Single arcs show that diagonal AC splits angle A into two equal parts; double arcs show that diagonal BD splits angle B into two equal parts.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch04/ch04_fig15_rhombus-properties.svg)
 
 *Figure 4.15: The properties of a rhombus.*
 
@@ -774,7 +774,7 @@ So a rhombus has every parallelogram property: opposite angles are equal, adjace
 
 **Problem.** In rhombus KLMN (Figure 4.16), $\angle K = 64^\circ$ and the diagonals meet at O. Find $\angle L$, $\angle M$, $\angle N$, $\angle OKL$, $\angle OLK$ and $\angle KOL$.
 
-![Figure 4.16: Rhombus KLMN, drawn to scale, with all sides marked equal, angle K marked 64 degrees, and diagonals KM and LN meeting at O.](../diagrams/ch04/ch04_fig16_rhombus-klmn.svg)
+![Figure 4.16: Rhombus KLMN, drawn to scale, with all sides marked equal, angle K marked 64 degrees, and diagonals KM and LN meeting at O.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch04/ch04_fig16_rhombus-klmn.svg)
 
 *Figure 4.16: Rhombus KLMN.*
 
@@ -817,7 +817,7 @@ So a rhombus has every parallelogram property: opposite angles are equal, adjace
 (c) the angle marked ? between rod PS and the horizontal diagonal PR;
 (d) the total length of rod in one rhombus.
 
-![Figure 4.17: Left, part of a collapsible gate: a row of rhombuses made of rods between two horizontal rails. Right, one rhombus PQRS enlarged, with P on the left, Q at the bottom, R on the right and S at the top. Its sides are 15 cm, the angle at S is 50 degrees, both diagonals are dashed, and the angle at P between side PS and diagonal PR is marked with a question mark.](../diagrams/ch04/ch04_fig17_collapsible-gate.svg)
+![Figure 4.17: Left, part of a collapsible gate: a row of rhombuses made of rods between two horizontal rails. Right, one rhombus PQRS enlarged, with P on the left, Q at the bottom, R on the right and S at the top. Its sides are 15 cm, the angle at S is 50 degrees, both diagonals are dashed, and the angle at P between side PS and diagonal PR is marked with a question mark.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch04/ch04_fig17_collapsible-gate.svg)
 
 *Figure 4.17: A collapsible gate and one of its rhombuses.*
 
@@ -851,7 +851,7 @@ So a rhombus has every parallelogram property: opposite angles are equal, adjace
 5. True or false? (a) Every rhombus is a square. (b) Every square is a rhombus. (c) The diagonals of a rhombus are always equal. (d) Every rhombus is a parallelogram.
 6. In rhombus ABCD, $AB = (3x - 4)$ cm and $BC = (x + 8)$ cm. Find $x$ and the perimeter.
 
-![Figure 4.18: Three rhombuses. (a) Rhombus ABCD with A on the left, B at the bottom, C on the right, D at the top, diagonals meeting at O, and angle OAB marked 28 degrees. (b) Rhombus PQRS with diagonal QS drawn in orange; ticks show that QS is equal to each side. (c) Rhombus ABCD with B on the left, D on the right, A at the top and C at the bottom; diagonal BD is drawn; angle ABD is marked (x plus 12) degrees and angle ADB is marked (2x minus 9) degrees.](../diagrams/ch04/ch04_fig18_exercise-4d.svg)
+![Figure 4.18: Three rhombuses. (a) Rhombus ABCD with A on the left, B at the bottom, C on the right, D at the top, diagonals meeting at O, and angle OAB marked 28 degrees. (b) Rhombus PQRS with diagonal QS drawn in orange; ticks show that QS is equal to each side. (c) Rhombus ABCD with B on the left, D on the right, A at the top and C at the bottom; diagonal BD is drawn; angle ABD is marked (x plus 12) degrees and angle ADB is marked (2x minus 9) degrees.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch04/ch04_fig18_exercise-4d.svg)
 
 *Figure 4.18: Figures for Exercise 4D.*
 
@@ -914,7 +914,7 @@ So a rhombus has every parallelogram property: opposite angles are equal, adjace
 
 A **kite** is a quadrilateral with **two pairs of equal adjacent sides**. In kite ABCD (Figure 4.19, left), $AB = AD$ and $CB = CD$.
 
-![Figure 4.19: Three shapes. Left: kite ABCD with A at the top, B on the left, C at the bottom and D on the right; single ticks show AB equal to AD and double ticks show CB equal to CD; diagonals AC and BD meet at O at a right angle. Middle: trapezium PQRS with arrowheads showing PQ parallel to SR; PQ and SR are labelled base and PS and QR are labelled leg. Right: isosceles trapezium WXYZ with WX parallel to ZY, equal legs XY and WZ marked with ticks, single arcs marking equal angles W and X and double arcs marking equal angles Z and Y.](../diagrams/ch04/ch04_fig19_kite-and-trapeziums.svg)
+![Figure 4.19: Three shapes. Left: kite ABCD with A at the top, B on the left, C at the bottom and D on the right; single ticks show AB equal to AD and double ticks show CB equal to CD; diagonals AC and BD meet at O at a right angle. Middle: trapezium PQRS with arrowheads showing PQ parallel to SR; PQ and SR are labelled base and PS and QR are labelled leg. Right: isosceles trapezium WXYZ with WX parallel to ZY, equal legs XY and WZ marked with ticks, single arcs marking equal angles W and X and double arcs marking equal angles Z and Y.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch04/ch04_fig19_kite-and-trapeziums.svg)
 
 *Figure 4.19: A kite, a trapezium and an isosceles trapezium.*
 
@@ -973,7 +973,7 @@ With this definition, a parallelogram (which has two pairs of parallel sides) is
 1. In trapezium ABCD with $AB \parallel DC$: $\angle A + \angle D = 180^\circ$ and $\angle B + \angle C = 180^\circ$.
 2. In an **isosceles** trapezium (AD and BC not parallel, $AD = BC$), the base angles are equal: $\angle A = \angle B$ and $\angle C = \angle D$.
 
-![Figure 4.20: Isosceles trapezium ABCD with AB parallel to DC and equal legs AD and BC. The line CE is drawn parallel to DA, meeting AB at E, and is marked equal to AD and BC. Angle 1 is at A, angle 2 is angle CEB at E, and angle 3 is at B. Triangle CEB is shaded.](../diagrams/ch04/ch04_fig20_isosceles-trapezium-proof.svg)
+![Figure 4.20: Isosceles trapezium ABCD with AB parallel to DC and equal legs AD and BC. The line CE is drawn parallel to DA, meeting AB at E, and is marked equal to AD and BC. Angle 1 is at A, angle 2 is angle CEB at E, and angle 3 is at B. Triangle CEB is shaded.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch04/ch04_fig20_isosceles-trapezium-proof.svg)
 
 *Figure 4.20: Proving that the base angles are equal.*
 
@@ -993,7 +993,7 @@ With this definition, a parallelogram (which has two pairs of parallel sides) is
 
 **Problem.** Asha's patang for Uttarayan is the kite PQRS in Figure 4.21, with $PQ = PS$ and $RQ = RS$. The angles at the ends of the main stick are $\angle QPS = 70^\circ$ and $\angle QRS = 50^\circ$. Find $\angle PQR$, $\angle PSR$, $\angle QPR$ and $\angle QRP$.
 
-![Figure 4.21: Kite PQRS, drawn to scale, with P at the top, Q on the left, R at the bottom and S on the right. Ticks show PQ equal to PS and RQ equal to RS. Angle QPS is 70 degrees and angle QRS is 50 degrees. The main diagonal PR is dashed.](../diagrams/ch04/ch04_fig21_kite-pqrs.svg)
+![Figure 4.21: Kite PQRS, drawn to scale, with P at the top, Q on the left, R at the bottom and S on the right. Ticks show PQ equal to PS and RQ equal to RS. Angle QPS is 70 degrees and angle QRS is 50 degrees. The main diagonal PR is dashed.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch04/ch04_fig21_kite-pqrs.svg)
 
 *Figure 4.21: Asha's kite.*
 
@@ -1013,7 +1013,7 @@ With this definition, a parallelogram (which has two pairs of parallel sides) is
 
 **Problem.** In trapezium PQRS (Figure 4.22), $PQ \parallel SR$, $\angle P = 62^\circ$ and $\angle Q = 75^\circ$. Find $\angle S$ and $\angle R$.
 
-![Figure 4.22: Trapezium PQRS, drawn to scale, with arrowheads showing PQ parallel to SR. Angle P is 62 degrees, angle Q is 75 degrees, and the angles at S and R are marked with question marks.](../diagrams/ch04/ch04_fig22_trapezium-pqrs.svg)
+![Figure 4.22: Trapezium PQRS, drawn to scale, with arrowheads showing PQ parallel to SR. Angle P is 62 degrees, angle Q is 75 degrees, and the angles at S and R are marked with question marks.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch04/ch04_fig22_trapezium-pqrs.svg)
 
 *Figure 4.22: Trapezium PQRS.*
 
@@ -1032,7 +1032,7 @@ With this definition, a parallelogram (which has two pairs of parallel sides) is
 
 **Problem.** An irrigation canal in Haryana has the cross-section ABCD shown in Figure 4.23. The bed AB and the water surface DC are both level, and the two sloping sides AD and BC are equal. Each side makes $115^\circ$ with the bed. Find the angles that the sides make with the water surface.
 
-![Figure 4.23: Cross-section of a canal shaped like an isosceles trapezium ABCD, wider at the top. The bed AB is at the bottom and the water surface DC is at the top, shaded blue. Angles A and B at the bed are each 115 degrees, and the angles at D and C at the water surface are marked with question marks.](../diagrams/ch04/ch04_fig23_canal-cross-section.svg)
+![Figure 4.23: Cross-section of a canal shaped like an isosceles trapezium ABCD, wider at the top. The bed AB is at the bottom and the water surface DC is at the top, shaded blue. Angles A and B at the bed are each 115 degrees, and the angles at D and C at the water surface are marked with question marks.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch04/ch04_fig23_canal-cross-section.svg)
 
 *Figure 4.23: Cross-section of a canal.*
 
@@ -1083,7 +1083,7 @@ With this definition, a parallelogram (which has two pairs of parallel sides) is
 5. Can a trapezium have three angles of $70^\circ$ each? Explain.
 6. In Figure 4.24(b), ABCD is a trapezium with $AB \parallel DC$, $\angle A = (2x + 10)^\circ$, $\angle D = (3x - 5)^\circ$ and $\angle B = 65^\circ$. Find $x$ and all four angles.
 
-![Figure 4.24: Four figures. (a) Kite ABCD with A at the top and C at the bottom, AB equal to AD and CB equal to CD, diagonals meeting at O, angle ABO marked 35 degrees and BD equal to 14 cm. (b) Trapezium ABCD with AB parallel to DC, angle A marked (2x plus 10) degrees, angle D marked (3x minus 5) degrees and angle B 65 degrees. (c) Isosceles trapezium ABCD with AB parallel to DC and AD equal to BC, angle DAB 70 degrees, and diagonal AC making 30 degrees with AB. (d) Kite ABCD with A at the top and C at the bottom, AB equal to AD and CB equal to CD, diagonal BD drawn, angle ABD marked 40 degrees and angle CBD marked 25 degrees.](../diagrams/ch04/ch04_fig24_exercise-4e.svg)
+![Figure 4.24: Four figures. (a) Kite ABCD with A at the top and C at the bottom, AB equal to AD and CB equal to CD, diagonals meeting at O, angle ABO marked 35 degrees and BD equal to 14 cm. (b) Trapezium ABCD with AB parallel to DC, angle A marked (2x plus 10) degrees, angle D marked (3x minus 5) degrees and angle B 65 degrees. (c) Isosceles trapezium ABCD with AB parallel to DC and AD equal to BC, angle DAB 70 degrees, and diagonal AC making 30 degrees with AB. (d) Kite ABCD with A at the top and C at the bottom, AB equal to AD and CB equal to CD, diagonal BD drawn, angle ABD marked 40 degrees and angle CBD marked 25 degrees.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch04/ch04_fig24_exercise-4e.svg)
 
 *Figure 4.24: Figures for Exercise 4E.*
 
@@ -1146,7 +1146,7 @@ With this definition, a parallelogram (which has two pairs of parallel sides) is
 
 ### The quadrilateral family tree
 
-![Figure 4.25: A family tree of quadrilaterals drawn as boxes joined by arrows. Quadrilateral (4 sides) points to Trapezium (at least one pair of parallel sides) and Kite (two pairs of equal adjacent sides). Trapezium points to Parallelogram (both pairs of opposite sides parallel) and Isosceles trapezium (non-parallel sides equal). Parallelogram points to Rectangle (all angles 90 degrees) and Rhombus (all sides equal). Kite also points to Rhombus. Rectangle and Rhombus both point to Square (all angles 90 degrees and all sides equal).](../diagrams/ch04/ch04_fig25_family-tree.svg)
+![Figure 4.25: A family tree of quadrilaterals drawn as boxes joined by arrows. Quadrilateral (4 sides) points to Trapezium (at least one pair of parallel sides) and Kite (two pairs of equal adjacent sides). Trapezium points to Parallelogram (both pairs of opposite sides parallel) and Isosceles trapezium (non-parallel sides equal). Parallelogram points to Rectangle (all angles 90 degrees) and Rhombus (all sides equal). Kite also points to Rhombus. Rectangle and Rhombus both point to Square (all angles 90 degrees and all sides equal).](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch04/ch04_fig25_family-tree.svg)
 
 *Figure 4.25: How the special quadrilaterals are related.*
 
@@ -1216,7 +1216,7 @@ After drawing, **check** by measuring something you did not use. For example, me
 
 **Problem.** Construct parallelogram ABCD with $AB = 5.5$ cm, $AD = 3.8$ cm and $\angle A = 65^\circ$.
 
-![Figure 4.26: Construction of parallelogram ABCD. AB is 5.5 cm along the bottom. A ray at 65 degrees to AB is drawn at A, and D is marked on it with AD 3.8 cm. Two short grey compass arcs cross at C: one drawn from B with radius 3.8 cm and one from D with radius 5.5 cm. The sides BC and DC are then joined.](../diagrams/ch04/ch04_fig26_construct-parallelogram.svg)
+![Figure 4.26: Construction of parallelogram ABCD. AB is 5.5 cm along the bottom. A ray at 65 degrees to AB is drawn at A, and D is marked on it with AD 3.8 cm. Two short grey compass arcs cross at C: one drawn from B with radius 3.8 cm and one from D with radius 5.5 cm. The sides BC and DC are then joined.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch04/ch04_fig26_construct-parallelogram.svg)
 
 *Figure 4.26: Constructing parallelogram ABCD.*
 
@@ -1237,7 +1237,7 @@ After drawing, **check** by measuring something you did not use. For example, me
 
 **Problem.** Riya wants a rhombus-shaped stencil for a rangoli, with diagonals of $6$ cm and $4.4$ cm. Construct it, and measure its side.
 
-![Figure 4.27: Construction of rhombus ABCD. Diagonal AC is 6 cm across the middle, with its midpoint O marked, 3 cm from each end. Grey compass arcs drawn from A and C above and below the line fix the perpendicular bisector of AC. B and D are marked on the bisector, 2.2 cm below and above O. A right angle is marked at O. The steps are listed beside the figure.](../diagrams/ch04/ch04_fig27_construct-rhombus.svg)
+![Figure 4.27: Construction of rhombus ABCD. Diagonal AC is 6 cm across the middle, with its midpoint O marked, 3 cm from each end. Grey compass arcs drawn from A and C above and below the line fix the perpendicular bisector of AC. B and D are marked on the bisector, 2.2 cm below and above O. A right angle is marked at O. The steps are listed beside the figure.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch04/ch04_fig27_construct-rhombus.svg)
 
 *Figure 4.27: Constructing a rhombus from its diagonals.*
 
@@ -1258,7 +1258,7 @@ After drawing, **check** by measuring something you did not use. For example, me
 
 **Problem.** Construct a frame for a paper kite ABCD with $AB = AD = 4$ cm, $CB = CD = 6$ cm and the cross-stick $BD = 5$ cm. Then measure the main stick AC.
 
-![Figure 4.28: Construction of kite ABCD. BD is 5 cm across. Grey arcs of radius 4 cm drawn from B and D cross above BD at A. Grey arcs of radius 6 cm drawn from B and D cross below BD at C. The sides AB and AD are labelled 4 cm, CB and CD 6 cm, and the diagonal AC is dashed. The steps are listed beside the figure.](../diagrams/ch04/ch04_fig28_construct-kite.svg)
+![Figure 4.28: Construction of kite ABCD. BD is 5 cm across. Grey arcs of radius 4 cm drawn from B and D cross above BD at A. Grey arcs of radius 6 cm drawn from B and D cross below BD at C. The sides AB and AD are labelled 4 cm, CB and CD 6 cm, and the diagonal AC is dashed. The steps are listed beside the figure.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch04/ch04_fig28_construct-kite.svg)
 
 *Figure 4.28: Constructing a kite.*
 
@@ -1318,7 +1318,7 @@ After drawing, **check** by measuring something you did not use. For example, me
    (a) Show that PQRS is a rhombus. (b) Is PQRS a square? Measure PR and QS to decide.
    (c) Measure PQ, and find the perimeter of PQRS.
 
-![Figure 4.29: Rectangle ABCD, 8 cm by 6 cm, with right angles at the corners. P, Q, R, S are the midpoints of AB, BC, CD and DA, marked with half-lengths of 4 cm and 3 cm. P, Q, R, S are joined to form PQRS, shaded orange, and the segments PR and QS are dashed.](../diagrams/ch04/ch04_fig29_rectangle-midpoints.svg)
+![Figure 4.29: Rectangle ABCD, 8 cm by 6 cm, with right angles at the corners. P, Q, R, S are the midpoints of AB, BC, CD and DA, marked with half-lengths of 4 cm and 3 cm. P, Q, R, S are joined to form PQRS, shaded orange, and the segments PR and QS are dashed.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch04/ch04_fig29_rectangle-midpoints.svg)
 
 *Figure 4.29: The midpoints of the sides of a rectangle.*
 
@@ -1343,7 +1343,7 @@ After drawing, **check** by measuring something you did not use. For example, me
 - (b) Rectangle (not a square).
 - (c) Trapezium (it is not a parallelogram).
 
-![Figure 4.30: Answers to the construction questions, drawn to scale. Question 3: rectangle PQRS, 6 cm by 4 cm, with dashed diagonals of about 7.2 cm. Question 4: rhombus ABCD with side 5 cm and angle A 60 degrees; diagonal BD, drawn in orange, is 5 cm because triangle ABD is equilateral. Question 5: isosceles trapezium ABCD with AB 7 cm, base angles of 60 degrees, legs of 3 cm and DC of 4 cm.](../diagrams/ch04/ch04_fig30_construction-answers.svg)
+![Figure 4.30: Answers to the construction questions, drawn to scale. Question 3: rectangle PQRS, 6 cm by 4 cm, with dashed diagonals of about 7.2 cm. Question 4: rhombus ABCD with side 5 cm and angle A 60 degrees; diagonal BD, drawn in orange, is 5 cm because triangle ABD is equilateral. Question 5: isosceles trapezium ABCD with AB 7 cm, base angles of 60 degrees, legs of 3 cm and DC of 4 cm.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch04/ch04_fig30_construction-answers.svg)
 
 *Figure 4.30: The constructions in Questions 3 to 5.*
 

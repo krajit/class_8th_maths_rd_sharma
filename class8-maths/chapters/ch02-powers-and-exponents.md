@@ -64,7 +64,7 @@ You already know $n^2$ (squares) and $n^3$ (cubes) from Chapter 1. Powers simply
 
 Priya sends a Diwali greeting to $2$ friends. Every hour, each person who has just received it forwards it to $2$ new people.
 
-![Figure 2.1: A tree diagram. One person at the start, then 2 people after hour 1, 4 after hour 2, 8 after hour 3 and 16 after hour 4. Each person branches into two.](../diagrams/ch02/ch02_fig01_doubling-tree.svg)
+![Figure 2.1: A tree diagram. One person at the start, then 2 people after hour 1, 4 after hour 2, 8 after hour 3 and 16 after hour 4. Each person branches into two.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch02/ch02_fig01_doubling-tree.svg)
 
 *Figure 2.1: The number of new people doubles every hour.*
 
@@ -83,7 +83,7 @@ Two piggy-bank schemes:
 - **Scheme A:** start with ₹100 on day 1 and add ₹100 every day. On day $n$ you have $100 \times n$ rupees.
 - **Scheme B:** start with ₹2 on day 1 and double the money every day. On day $n$ you have $2^n$ rupees.
 
-![Figure 2.2: Bar chart of the amount saved on days 1 to 10. Scheme A grows steadily from 100 to 1000 rupees. Scheme B is tiny at first (2, 4, 8 rupees) but reaches 512 on day 9 and 1024 on day 10, passing Scheme A.](../diagrams/ch02/ch02_fig02_savings-growth.svg)
+![Figure 2.2: Bar chart of the amount saved on days 1 to 10. Scheme A grows steadily from 100 to 1000 rupees. Scheme B is tiny at first (2, 4, 8 rupees) but reaches 512 on day 9 and 1024 on day 10, passing Scheme A.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch02/ch02_fig02_savings-growth.svg)
 
 *Figure 2.2: Doubling starts slowly, then shoots past adding.*
 
@@ -99,7 +99,7 @@ On day 7, A has ₹700 but B has only ₹128. Yet on day 10, B has ₹1024 and A
 
 A quiz has $3$ true-or-false questions. In how many different ways can you fill in the answers?
 
-![Figure 2.3: A tree diagram starting at Start. Question 1 splits into T and F, each of those splits into T and F for question 2, and again for question 3, giving 8 endings TTT, TTF, TFT, TFF, FTT, FTF, FFT and FFF.](../diagrams/ch02/ch02_fig03_choice-tree.svg)
+![Figure 2.3: A tree diagram starting at Start. Question 1 splits into T and F, each of those splits into T and F for question 2, and again for question 3, giving 8 endings TTT, TTF, TFT, TFF, FTT, FTF, FFT and FFF.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch02/ch02_fig03_choice-tree.svg)
 
 *Figure 2.3: Each question doubles the number of ways.*
 
@@ -300,7 +300,7 @@ In particular, $(-1)^n = 1$ when $n$ is even, and $(-1)^n = -1$ when $n$ is odd.
 
 What is $2^3 \times 2^4$? Write out the factors:
 
-![Figure 2.4: Three boxes each containing 2, times four boxes each containing 2, joined into one row of seven boxes of 2. This shows 2 cubed times 2 to the fourth equals 2 to the seventh.](../diagrams/ch02/ch02_fig04_product-law-boxes.svg)
+![Figure 2.4: Three boxes each containing 2, times four boxes each containing 2, joined into one row of seven boxes of 2. This shows 2 cubed times 2 to the fourth equals 2 to the seventh.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch02/ch02_fig04_product-law-boxes.svg)
 
 *Figure 2.4: $3$ factors and $4$ factors make $7$ factors.*
 
@@ -665,7 +665,7 @@ These laws need the **same exponent**. They do not let you combine $2^3 \times 5
 
 Look at the powers of $3$, going down one step at a time:
 
-![Figure 2.5: A vertical ladder of boxes: 3 to the 4 is 81, 3 cubed is 27, 3 squared is 9, 3 to the 1 is 3, 3 to the 0 is 1, 3 to the minus 1 is one-third, 3 to the minus 2 is one-ninth. An arrow marked divide by 3 joins each box to the next.](../diagrams/ch02/ch02_fig05_power-ladder.svg)
+![Figure 2.5: A vertical ladder of boxes: 3 to the 4 is 81, 3 cubed is 27, 3 squared is 9, 3 to the 1 is 3, 3 to the 0 is 1, 3 to the minus 1 is one-third, 3 to the minus 2 is one-ninth. An arrow marked divide by 3 joins each box to the next.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch02/ch02_fig05_power-ladder.svg)
 
 *Figure 2.5: Each step down the ladder divides by 3.*
 
@@ -855,7 +855,7 @@ $a^m a^n = a^{m+n}$, $a^m \div a^n = a^{m-n}$, $(a^m)^n = a^{mn}$, $(ab)^n = a^n
 
 Each place in our number system is $10$ times the place to its right. So place values are powers of $10$, and places after the decimal point use negative powers:
 
-![Figure 2.6: A place-value chart with columns ten thousands, thousands, hundreds, tens, ones, tenths, hundredths and thousandths, labelled 10 to the 4 down to 10 to the minus 3. The digits of 30592 and of 7.408 are written in the columns, and the decimal point is marked between ones and tenths.](../diagrams/ch02/ch02_fig06_place-value-powers.svg)
+![Figure 2.6: A place-value chart with columns ten thousands, thousands, hundreds, tens, ones, tenths, hundredths and thousandths, labelled 10 to the 4 down to 10 to the minus 3. The digits of 30592 and of 7.408 are written in the columns, and the decimal point is marked between ones and tenths.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch02/ch02_fig06_place-value-powers.svg)
 
 *Figure 2.6: Place values are powers of 10.*
 
@@ -1051,7 +1051,7 @@ Example: $0.00063$
 
 In India we group digits as thousands, then **lakhs** and **crores**, putting commas after every two digits (after the first three from the right). The international system groups digits in **threes**: thousands, **millions**, **billions**.
 
-![Figure 2.7: The number 987654321 in two place-value charts. The Indian chart groups the columns as crores, lakhs, thousands and ones, written 98,76,54,321. The international chart groups them as millions, thousands and ones, written 987,654,321. Each column is labelled with its power of 10.](../diagrams/ch02/ch02_fig07_indian-international.svg)
+![Figure 2.7: The number 987654321 in two place-value charts. The Indian chart groups the columns as crores, lakhs, thousands and ones, written 98,76,54,321. The international chart groups them as millions, thousands and ones, written 987,654,321. Each column is labelled with its power of 10.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch02/ch02_fig07_indian-international.svg)
 
 *Figure 2.7: The same number written in the two systems.*
 
@@ -1106,7 +1106,7 @@ A modern fun name: $10^{100}$ is called a **googol**.
 
 The exponent in standard form is called the **order of magnitude**. It tells us roughly how big something is, which is often all we need.
 
-![Figure 2.8: A scale from 10 to the minus 3 metres to 10 to the 12 metres, each step ten times the one before. Marked on it: an ant of about 5 mm, a student of 1.5 m, the Qutub Minar of 73 m, Mount Everest of 8849 m, the Earth's diameter of about 12,700 km, the Earth to Moon distance of about 3,84,000 km, and the Earth to Sun distance of about 15 crore km.](../diagrams/ch02/ch02_fig08_powers-of-ten-scale.svg)
+![Figure 2.8: A scale from 10 to the minus 3 metres to 10 to the 12 metres, each step ten times the one before. Marked on it: an ant of about 5 mm, a student of 1.5 m, the Qutub Minar of 73 m, Mount Everest of 8849 m, the Earth's diameter of about 12,700 km, the Earth to Moon distance of about 3,84,000 km, and the Earth to Sun distance of about 15 crore km.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch02/ch02_fig08_powers-of-ten-scale.svg)
 
 *Figure 2.8: Lengths from an ant to the Sun. Each step is 10 times bigger.*
 

@@ -55,7 +55,7 @@ Arrange some counters in pairs (Figure 5.1).
 - If every counter has a partner, the number is **even**.
 - If one counter is left over, the number is **odd**.
 
-![Figure 5.1: Left, eight blue dots arranged in four pairs, each pair circled, labelled 8 = 2 × 4, an even number is 2n. Right, eleven dots: five circled pairs and one orange dot left over, labelled 11 = 2 × 5 + 1, an odd number is 2n + 1.](../diagrams/ch05/ch05_fig01_even-odd-dots.svg)
+![Figure 5.1: Left, eight blue dots arranged in four pairs, each pair circled, labelled 8 = 2 × 4, an even number is 2n. Right, eleven dots: five circled pairs and one orange dot left over, labelled 11 = 2 × 5 + 1, an odd number is 2n + 1.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch05/ch05_fig01_even-odd-dots.svg)
 
 *Figure 5.1: Even and odd numbers as pairs of dots.*
 
@@ -80,7 +80,7 @@ Whether a number is even or odd is called its **parity**.
 - consecutive even numbers: $2n, \; 2n + 2, \; 2n + 4$;
 - consecutive odd numbers: $2n + 1, \; 2n + 3, \; 2n + 5$.
 
-![Figure 5.2: Left, three columns of 6, 7 and 8 dots. An arrow shows the top dot of the 8 column, in orange, moving to the top of the 6 column. Right, three equal columns of 7 dots, giving 7 + 7 + 7 = 3 × 7 = 21. Below: three consecutive numbers (m − 1) + m + (m + 1) = 3m.](../diagrams/ch05/ch05_fig02_consecutive-sum.svg)
+![Figure 5.2: Left, three columns of 6, 7 and 8 dots. An arrow shows the top dot of the 8 column, in orange, moving to the top of the 6 column. Right, three equal columns of 7 dots, giving 7 + 7 + 7 = 3 × 7 = 21. Below: three consecutive numbers (m − 1) + m + (m + 1) = 3m.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch05/ch05_fig02_consecutive-sum.svg)
 
 *Figure 5.2: Three consecutive numbers add up to 3 times the middle one.*
 
@@ -97,7 +97,7 @@ Choosing the middle number as $m$ makes sums easy: $(m - 1) + m + (m + 1) = 3m$.
 2. even $\times$ any whole number $=$ even, odd $\times$ odd $=$ odd.
 3. $a + b$ and $a - b$ always have the **same** parity.
 
-![Figure 5.3: Seven dots (three pairs and one left over) plus nine dots (four pairs and one left over) equals sixteen dots in eight pairs; the two left-over orange dots form the eighth pair. Below: (2a + 1) + (2b + 1) = 2a + 2b + 2 = 2(a + b + 1), which is even.](../diagrams/ch05/ch05_fig03_odd-plus-odd.svg)
+![Figure 5.3: Seven dots (three pairs and one left over) plus nine dots (four pairs and one left over) equals sixteen dots in eight pairs; the two left-over orange dots form the eighth pair. Below: (2a + 1) + (2b + 1) = 2a + 2b + 2 = 2(a + b + 1), which is even.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch05/ch05_fig03_odd-plus-odd.svg)
 
 *Figure 5.3: Odd + odd = even. The two left-over dots pair up.*
 
@@ -280,7 +280,7 @@ In this chapter we often meet statements like "the sum of two multiples of 5 is 
 
 When 22 counters are put in rows of 6, we get 3 full rows and 4 left over (Figure 5.4). So $22 = 6 \times 3 + 4$.
 
-![Figure 5.4: Left, 22 counters: three full rows of six blue dots and a fourth row of four orange dots, labelled 22 = 6 × 3 + 4. Right, a table for 6k + 4 with k = 0, 1, 2, 3, 4 giving 4, 10, 16, 22, 28; 22 is highlighted. Note: each is 4 more than a multiple of 6.](../diagrams/ch05/ch05_fig04_remainder-rows.svg)
+![Figure 5.4: Left, 22 counters: three full rows of six blue dots and a fourth row of four orange dots, labelled 22 = 6 × 3 + 4. Right, a table for 6k + 4 with k = 0, 1, 2, 3, 4 giving 4, 10, 16, 22, 28; 22 is highlighted. Note: each is 4 more than a multiple of 6.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch05/ch05_fig04_remainder-rows.svg)
 
 *Figure 5.4: Numbers that leave remainder 4 when divided by 6.*
 
@@ -336,7 +336,7 @@ The same numbers can also be written as $6k - 2$ (for $k \geq 1$), because each 
 
 **Statement.** To find the remainder of a sum (or difference) on division by $d$, add (or subtract) the remainders. Then reduce the result to the range $0$ to $d - 1$.
 
-![Figure 5.5: 16 counters (two rows of six plus four orange) plus 23 counters (three rows of six plus five orange) equals 39 counters: five rows of six, a new row of six made from orange left-overs, and three orange counters remaining. Caption: the left-overs add, 4 + 5 = 9 = 6 + 3, so 16 + 23 leaves remainder 3.](../diagrams/ch05/ch05_fig05_adding-remainders.svg)
+![Figure 5.5: 16 counters (two rows of six plus four orange) plus 23 counters (three rows of six plus five orange) equals 39 counters: five rows of six, a new row of six made from orange left-overs, and three orange counters remaining. Caption: the left-overs add, 4 + 5 = 9 = 6 + 3, so 16 + 23 leaves remainder 3.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch05/ch05_fig05_adding-remainders.svg)
 
 *Figure 5.5: Adding two numbers adds their left-overs.*
 
@@ -480,7 +480,7 @@ Without adding, find the number left over when (a) both shifts stand together (b
 
 The value of each digit depends on its place.
 
-![Figure 5.6: The number 345 shown with base-ten blocks: three blue hundred-squares (3 × 100), four orange ten-rods (4 × 10) and five small unit cubes (5 × 1). Below: 345 = 3 × 100 + 4 × 10 + 5, and for digits a, b, c (hundreds, tens, ones) the value is 100a + 10b + c.](../diagrams/ch05/ch05_fig06_place-value-blocks.svg)
+![Figure 5.6: The number 345 shown with base-ten blocks: three blue hundred-squares (3 × 100), four orange ten-rods (4 × 10) and five small unit cubes (5 × 1). Below: 345 = 3 × 100 + 4 × 10 + 5, and for digits a, b, c (hundreds, tens, ones) the value is 100a + 10b + c.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch05/ch05_fig06_place-value-blocks.svg)
 
 *Figure 5.6: Place value of 345.*
 
@@ -659,7 +659,7 @@ For example, $280 = 8 \times 35$ and $136 = 8 \times 17$, but $244 = 8 \times 30
 Each place value is **1 more than a multiple of 9**:
 $$1 = 0 + 1, \quad 10 = 9 + 1, \quad 100 = 99 + 1, \quad 1000 = 999 + 1, \; \dots$$
 
-![Figure 5.7: Why 352 leaves remainder 1 when divided by 9. Row 1: three hundreds, each drawn as a blue block 99 plus an orange block 1. Row 2: five tens, each a blue block 9 plus an orange 1. Row 3: two ones, each an orange 1. Note: the left-over ones are 3 + 5 + 2 = 10 = 9 + 1, so 352 is 1 more than a multiple of 9.](../diagrams/ch05/ch05_fig07_nines-leftovers.svg)
+![Figure 5.7: Why 352 leaves remainder 1 when divided by 9. Row 1: three hundreds, each drawn as a blue block 99 plus an orange block 1. Row 2: five tens, each a blue block 9 plus an orange 1. Row 3: two ones, each an orange 1. Note: the left-over ones are 3 + 5 + 2 = 10 = 9 + 1, so 352 is 1 more than a multiple of 9.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch05/ch05_fig07_nines-leftovers.svg)
 
 *Figure 5.7: Splitting 352 into nines and left-overs.*
 
@@ -846,7 +846,7 @@ Keep adding the digits until one digit is left. That digit is the **digital root
 
 With 11, the place values take turns. They are **1 more**, then **1 less**, than a multiple of 11 (Figure 5.8).
 
-![Figure 5.8: Left, a table of place values and nearby multiples of 11: 1 is 1 more than 0; 10 is 1 less than 11; 100 is 1 more than 99; 1,000 is 1 less than 1,001; 10,000 is 1 more than 9,999. Right, the example 52,736 with signs from the right: +6, −3, +7, −2, +5; +5 − 2 + 7 − 3 + 6 = 13 = 11 + 2, so 52,736 leaves remainder 2.](../diagrams/ch05/ch05_fig08_eleven-pattern.svg)
+![Figure 5.8: Left, a table of place values and nearby multiples of 11: 1 is 1 more than 0; 10 is 1 less than 11; 100 is 1 more than 99; 1,000 is 1 less than 1,001; 10,000 is 1 more than 9,999. Right, the example 52,736 with signs from the right: +6, −3, +7, −2, +5; +5 − 2 + 7 − 3 + 6 = 13 = 11 + 2, so 52,736 leaves remainder 2.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch05/ch05_fig08_eleven-pattern.svg)
 
 *Figure 5.8: The ±1 pattern for 11.*
 
@@ -884,7 +884,7 @@ Another way to say it: (sum of digits in odd places from the right) − (sum of 
 
 **Reason.** This is the LCM property: if $p$ and $q$ share no factor, then $\text{LCM}(p, q) = p \times q$.
 
-![Figure 5.9: Left box (blue), "This works: 36 = 4 × 9. 4 and 9 have no common factor except 1. Divisible by 4? (last two digits) Divisible by 9? (digit sum) Both yes ⇒ divisible by 36." Right box (orange), "This does NOT work: 36 = 3 × 12. 3 and 12 share the factor 3. 12 is divisible by 3 and by 12, but 12 is not divisible by 36." Below, useful pairs: 6 = 2 × 3, 12 = 3 × 4, 15 = 3 × 5, 18 = 2 × 9, 36 = 4 × 9, 45 = 5 × 9, 72 = 8 × 9, 88 = 8 × 11.](../diagrams/ch05/ch05_fig09_combining-tests.svg)
+![Figure 5.9: Left box (blue), "This works: 36 = 4 × 9. 4 and 9 have no common factor except 1. Divisible by 4? (last two digits) Divisible by 9? (digit sum) Both yes ⇒ divisible by 36." Right box (orange), "This does NOT work: 36 = 3 × 12. 3 and 12 share the factor 3. 12 is divisible by 3 and by 12, but 12 is not divisible by 36." Below, useful pairs: 6 = 2 × 3, 12 = 3 × 4, 15 = 3 × 5, 18 = 2 × 9, 36 = 4 × 9, 45 = 5 × 9, 72 = 8 × 9, 88 = 8 × 11.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch05/ch05_fig09_combining-tests.svg)
 
 *Figure 5.9: Choose factors with no common factor.*
 
@@ -1035,7 +1035,7 @@ Another way to say it: (sum of digits in odd places from the right) − (sum of 
 
 Reverse the digits of 74 to get 47. What happens when we add or subtract them?
 
-![Figure 5.10: 74 drawn as seven ten-rods and four unit cubes, plus 47 drawn as four ten-rods and seven unit cubes, equals 121 drawn as eleven ten-rods and eleven unit cubes. Below: 11 tens + 11 ones = 11 × (10 + 1) = 11 × 11 = 121. In general (10a + b) + (10b + a) = 11(a + b), and (10a + b) − (10b + a) = 9(a − b); for example 74 − 47 = 27 = 9 × 3.](../diagrams/ch05/ch05_fig10_reverse-digits.svg)
+![Figure 5.10: 74 drawn as seven ten-rods and four unit cubes, plus 47 drawn as four ten-rods and seven unit cubes, equals 121 drawn as eleven ten-rods and eleven unit cubes. Below: 11 tens + 11 ones = 11 × (10 + 1) = 11 × 11 = 121. In general (10a + b) + (10b + a) = 11(a + b), and (10a + b) − (10b + a) = 9(a − b); for example 74 − 47 = 27 = 9 × 3.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch05/ch05_fig10_reverse-digits.svg)
 
 *Figure 5.10: A number plus its reverse.*
 
@@ -1127,7 +1127,7 @@ Show that you always get $1089$.
 
 **Problem.** Solve the cryptarithm $\overline{XY} + \overline{YX} = \overline{ZXZ}$.
 
-![Figure 5.11: Left, the puzzle in columns: XY plus YX equals ZXZ. Middle, the answer 29 plus 92 equals 121, with small orange carry digits 1 above the tens and hundreds columns. Right, the reasoning: XY + YX = 11 × (X + Y); the sum has 3 digits, so Z = 1; 11 × (X + Y) must look like 1X1; among the multiples of 11 from 110 to 187 only 121 starts and ends with 1; so X = 2 and X + Y = 11, Y = 9.](../diagrams/ch05/ch05_fig11_cryptarithm-columns.svg)
+![Figure 5.11: Left, the puzzle in columns: XY plus YX equals ZXZ. Middle, the answer 29 plus 92 equals 121, with small orange carry digits 1 above the tens and hundreds columns. Right, the reasoning: XY + YX = 11 × (X + Y); the sum has 3 digits, so Z = 1; 11 × (X + Y) must look like 1X1; among the multiples of 11 from 110 to 187 only 121 starts and ends with 1; so X = 2 and X + Y = 11, Y = 9.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch05/ch05_fig11_cryptarithm-columns.svg)
 
 *Figure 5.11: Solving $\overline{XY} + \overline{YX} = \overline{ZXZ}$.*
 

@@ -59,7 +59,7 @@ The word **percent** comes from the Latin *per centum*, "for each hundred". The 
 
 So $37\%$ means **37 out of every 100**. In Figure 8.1, a whole square is cut into 100 small squares, and 37 of them are shaded.
 
-![Figure 8.1: A 10 by 10 grid. 37 of the 100 small squares are shaded orange. Notes: 100 small squares make 1 whole; 37 are shaded; 37 out of 100 = 37/100 = 0.37 = 37%; unshaded: 63%.](../diagrams/ch08/ch08_fig01_hundred-grid.svg)
+![Figure 8.1: A 10 by 10 grid. 37 of the 100 small squares are shaded orange. Notes: 100 small squares make 1 whole; 37 are shaded; 37 out of 100 = 37/100 = 0.37 = 37%; unshaded: 63%.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch08/ch08_fig01_hundred-grid.svg)
 
 *Figure 8.1: 37% of a square is shaded.*
 
@@ -78,7 +78,7 @@ The whole is always $100\%$. So the unshaded part is $100\% - 37\% = 63\%$.
 
 The same amount can be written as a fraction, a decimal or a percentage. Figure 8.2 shows eighths on a line, with their percentages below.
 
-![Figure 8.2: A number line from 0 to 1 marked in eighths. Fractions above: 0, 1/8, 1/4, 3/8, 1/2, 5/8, 3/4, 7/8, 1. Percents below: 0%, 12.5%, 25%, 37.5%, 50%, 62.5%, 75%, 87.5%, 100%.](../diagrams/ch08/ch08_fig02_fraction-percent-line.svg)
+![Figure 8.2: A number line from 0 to 1 marked in eighths. Fractions above: 0, 1/8, 1/4, 3/8, 1/2, 5/8, 3/4, 7/8, 1. Percents below: 0%, 12.5%, 25%, 37.5%, 50%, 62.5%, 75%, 87.5%, 100%.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch08/ch08_fig02_fraction-percent-line.svg)
 
 *Figure 8.2: Fractions and percents on one line.*
 
@@ -269,7 +269,7 @@ Some percentages are very easy to find in your head:
 Other percentages can be **built** from these blocks (Figure 8.3):
 $$35\% = 10\% + 10\% + 10\% + 5\%.$$
 
-![Figure 8.3: A bar for 640 split into ten blocks of 64, each 10%. Three blocks (30% = 3 × 64 = 192) and half a block (5% = 32) are shaded. Below: 35% of 640 = 192 + 32 = 224.](../diagrams/ch08/ch08_fig03_percent-blocks.svg)
+![Figure 8.3: A bar for 640 split into ten blocks of 64, each 10%. Three blocks (30% = 3 × 64 = 192) and half a block (5% = 32) are shaded. Below: 35% of 640 = 192 + 32 = 224.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch08/ch08_fig03_percent-blocks.svg)
 
 *Figure 8.3: Building 35% from 10% blocks.*
 
@@ -315,7 +315,7 @@ You can also subtract. For example, $95\%$ of a number is the whole number minus
 
 **Problem.** A train has covered $45\%$ of its journey, which is 279 km (Figure 8.4). How long is the whole journey? How far is left?
 
-![Figure 8.4: A bar for a train journey from start to end. The first 45% is shaded and labelled 279 km. The rest, 55%, is labelled ? km.](../diagrams/ch08/ch08_fig04_journey-bar.svg)
+![Figure 8.4: A bar for a train journey from start to end. The first 45% is shaded and labelled 279 km. The rest, 55%, is labelled ? km.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch08/ch08_fig04_journey-bar.svg)
 
 *Figure 8.4: 45% of the journey is 279 km.*
 
@@ -616,7 +616,7 @@ The **original** value is the base, the "100%". This matters. From ₹560 back d
 
 The same item can have many prices on its way to you (Figure 8.5). The dealer's selling price is the shop's cost price.
 
-![Figure 8.5: Price chain of a mixer-grinder. Factory makes it for ₹1,350; dealer buys at ₹1,500; shop buys at ₹1,700 and marks it ₹2,400 with a 15% discount; customer pays ₹2,040. For the shop: CP = ₹1,700, MP = ₹2,400, SP = ₹2,040, profit = ₹340 (20% of CP).](../diagrams/ch08/ch08_fig05_price-chain.svg)
+![Figure 8.5: Price chain of a mixer-grinder. Factory makes it for ₹1,350; dealer buys at ₹1,500; shop buys at ₹1,700 and marks it ₹2,400 with a 15% discount; customer pays ₹2,040. For the shop: CP = ₹1,700, MP = ₹2,400, SP = ₹2,040, profit = ₹340 (20% of CP).](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch08/ch08_fig05_price-chain.svg)
 
 *Figure 8.5: Each seller's selling price is the next buyer's cost price.*
 
@@ -704,7 +704,7 @@ So each is the multiplier rule from the property card in Section C.
 2. GST $= 18\%$ of 2040 $= 0.18 \times 2040 = ₹367.20$.
 3. Bill $= 2040 + 367.20 = ₹2{,}407.20$ (Figure 8.6).
 
-![Figure 8.6: A shop bill from Sharma Electricals. Mixer-grinder (marked price) ₹2,400; less discount 15%, − ₹360; price after discount ₹2,040; add GST 18%, ₹367.20; total to pay ₹2,407.20.](../diagrams/ch08/ch08_fig06_gst-bill.svg)
+![Figure 8.6: A shop bill from Sharma Electricals. Mixer-grinder (marked price) ₹2,400; less discount 15%, − ₹360; price after discount ₹2,040; add GST 18%, ₹367.20; total to pay ₹2,407.20.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch08/ch08_fig06_gst-bill.svg)
 
 *Figure 8.6: A bill with a discount and GST.*
 
@@ -816,7 +816,7 @@ Figure 8.7 compares the two for ₹10,000 at $10\%$ p.a.
 - **Simple interest:** the amount grows by the same ₹1,000 each year.
 - **Compound interest:** the growth gets bigger each year: ₹1,000, then ₹1,100, then ₹1,210, and so on.
 
-![Figure 8.7: Bar chart of the amount on ₹10,000 at 10% a year for years 1 to 5. Simple interest (blue): ₹11,000, ₹12,000, ₹13,000, ₹14,000, ₹15,000. Compound interest (orange): ₹11,000, ₹12,100, ₹13,310, ₹14,641, ₹16,105.10.](../diagrams/ch08/ch08_fig07_si-vs-ci.svg)
+![Figure 8.7: Bar chart of the amount on ₹10,000 at 10% a year for years 1 to 5. Simple interest (blue): ₹11,000, ₹12,000, ₹13,000, ₹14,000, ₹15,000. Compound interest (orange): ₹11,000, ₹12,100, ₹13,310, ₹14,641, ₹16,105.10.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch08/ch08_fig07_si-vs-ci.svg)
 
 *Figure 8.7: Simple and compound interest on ₹10,000 at 10% p.a.*
 
@@ -978,7 +978,7 @@ The opposite is **depreciation**: the value of things like scooters, phones and 
 
 Figure 8.8 shows a scooter bought for ₹80,000 that loses $15\%$ of its value every year. Each year the value is multiplied by $0.85$.
 
-![Figure 8.8: Bar chart of a scooter's value: ₹80,000 when new, ₹68,000 after 1 year, ₹57,800 after 2 years, ₹49,130 after 3 years. Each step is labelled × 0.85.](../diagrams/ch08/ch08_fig08_depreciation.svg)
+![Figure 8.8: Bar chart of a scooter's value: ₹80,000 when new, ₹68,000 after 1 year, ₹57,800 after 2 years, ₹49,130 after 3 years. Each step is labelled × 0.85.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch08/ch08_fig08_depreciation.svg)
 
 *Figure 8.8: Depreciation at 15% a year.*
 
@@ -1047,7 +1047,7 @@ $$\left(a + b - \frac{ab}{100}\right)\%.$$
 3. Shop 2 is cheaper by ₹40 (Figure 8.9).
 4. Shop 1's two discounts equal a single discount of $25 + 10 - \frac{25 \times 10}{100} = 32.5\%$. Check: $\frac{1600 - 1080}{1600} \times 100 = 32.5\%$. ✓
 
-![Figure 8.9: Bars comparing discounts on a ₹1,600 jacket: price ₹1,600; after 25% off ₹1,200; then 10% off ₹1,080. Below a dashed line, one 35% off gives ₹1,040.](../diagrams/ch08/ch08_fig09_successive-discounts.svg)
+![Figure 8.9: Bars comparing discounts on a ₹1,600 jacket: price ₹1,600; after 25% off ₹1,200; then 10% off ₹1,080. Below a dashed line, one 35% off gives ₹1,040.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch08/ch08_fig09_successive-discounts.svg)
 
 *Figure 8.9: Two discounts in a row are less than their sum.*
 

@@ -83,7 +83,7 @@ Here is a trick. Think of a number. Multiply it by 3. Add 12. Divide by 3. Take 
 
 To see why, call the secret number $x$ and write each step in algebra.
 
-![Figure 13.1: The trick drawn with bags and dots: one bag x; three bags 3x; three bags each with 4 dots, 3x + 12; one bag with 4 dots, x + 4; finally 4 dots](../diagrams/ch13/ch13_fig01_trick-bags.svg)
+![Figure 13.1: The trick drawn with bags and dots: one bag x; three bags 3x; three bags each with 4 dots, 3x + 12; one bag with 4 dots, x + 4; finally 4 dots](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch13/ch13_fig01_trick-bags.svg)
 
 *Figure 13.1: A bag stands for the secret number. A dot stands for 1.*
 
@@ -242,7 +242,7 @@ A **number pyramid** is built from bricks. The rule is:
 
 > Each brick is the **sum of the two bricks just below it**.
 
-![Figure 13.2: Number pyramid with bottom row 7, 5, 9; the middle row is 12 and 14; the top brick is 26](../diagrams/ch13/ch13_fig02_pyramid-numbers.svg)
+![Figure 13.2: Number pyramid with bottom row 7, 5, 9; the middle row is 12 and 14; the top brick is 26](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch13/ch13_fig02_pyramid-numbers.svg)
 
 *Figure 13.2: $12 = 7 + 5$, $14 = 5 + 9$ and $26 = 12 + 14$.*
 
@@ -266,7 +266,7 @@ Sometimes every "triangle" in a pyramid has two unknown numbers. Then we cannot 
 
 **Use a letter-number.** Call one missing brick $c$. Write the other bricks in terms of $c$, using the rule. The top brick then gives an **equation**.
 
-![Figure 13.3: Pyramid with top 50 and bottom row 9, c, 13; the middle bricks are 9 + c and c + 13; their sum must be 50](../diagrams/ch13/ch13_fig03_pyramid-unknown.svg)
+![Figure 13.3: Pyramid with top 50 and bottom row 9, c, 13; the middle bricks are 9 + c and c + 13; their sum must be 50](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch13/ch13_fig03_pyramid-unknown.svg)
 
 *Figure 13.3: The middle row is $9 + c$ and $c + 13$. Together they must make 50.*
 
@@ -284,7 +284,7 @@ Solve the equation, put the value back, and fill the rest of the pyramid in the 
 1. A 3-row pyramid with bottom row $a, b, c$ has top brick $a + 2b + c$.
 2. A 4-row pyramid with bottom row $a, b, c, d$ has top brick $a + 3b + 3c + d$.
 
-![Figure 13.4: General pyramids: bottom row a, b, c gives a + b and b + c, then top a + 2b + c; bottom row a, b, c, d gives a + 2b + c and b + 2c + d, then top a + 3b + 3c + d](../diagrams/ch13/ch13_fig04_pyramid-general.svg)
+![Figure 13.4: General pyramids: bottom row a, b, c gives a + b and b + c, then top a + 2b + c; bottom row a, b, c, d gives a + 2b + c and b + 2c + d, then top a + 3b + 3c + d](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch13/ch13_fig04_pyramid-general.svg)
 
 *Figure 13.4: Pyramids built with letter-numbers.*
 
@@ -420,7 +420,7 @@ In a calendar page, the dates are arranged in rows of 7.
 - Moving one step **down** adds 7 (the same day next week).
 - Moving diagonally down-right adds 8. Moving diagonally down-left adds 6.
 
-![Figure 13.5: Calendar of a 31-day month whose 1st is a Tuesday; a 2 by 2 block of 13, 14, 20, 21 is marked in orange and a 3 by 3 block centred on 17 is marked in blue](../diagrams/ch13/ch13_fig05_calendar.svg)
+![Figure 13.5: Calendar of a 31-day month whose 1st is a Tuesday; a 2 by 2 block of 13, 14, 20, 21 is marked in orange and a 3 by 3 block centred on 17 is marked in blue](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch13/ch13_fig05_calendar.svg)
 
 *Figure 13.5: A calendar page with two marked blocks.*
 
@@ -436,7 +436,7 @@ The orange block in Figure 13.5 adds up to $13 + 14 + 20 + 21 = 68$. The blue bl
 
 In a **shape grid**, each shape stands for a number. The same shape always means the same number. The total of each row is written at its end, and the total of each column below it.
 
-![Figure 13.6: A 3 by 3 grid. Row 1: square, circle, square, total 26. Row 2: circle, circle, triangle, total 20. Row 3: triangle, square, triangle, total 26. Column totals 24, 22, 26](../diagrams/ch13/ch13_fig06_shape-grid.svg)
+![Figure 13.6: A 3 by 3 grid. Row 1: square, circle, square, total 26. Row 2: circle, circle, triangle, total 20. Row 3: triangle, square, triangle, total 26. Column totals 24, 22, 26](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch13/ch13_fig06_shape-grid.svg)
 
 *Figure 13.6: A shape grid with row and column totals.*
 
@@ -455,7 +455,7 @@ How to solve:
 
 A **magic square** is a square grid of numbers in which every row, every column and both diagonals have the **same total**. This total is called the **magic sum**.
 
-![Figure 13.7: Magic square 7, 12, 5 / 6, 8, 10 / 11, 4, 9; every row, column and diagonal adds up to 24; the centre is 8](../diagrams/ch13/ch13_fig07_magic-square.svg)
+![Figure 13.7: Magic square 7, 12, 5 / 6, 8, 10 / 11, 4, 9; every row, column and diagonal adds up to 24; the centre is 8](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch13/ch13_fig07_magic-square.svg)
 
 *Figure 13.7: A 3 × 3 magic square with magic sum 24.*
 
@@ -473,7 +473,7 @@ Look at the centre of Figure 13.7. It is 8, and $3 \times 8 = 24$, the magic sum
 1. In a 2 × 2 calendar block with top-left date $a$, the sum is $4a + 16$.
 2. In a 3 × 3 calendar block with centre date $c$, the sum is $9c$.
 
-![Figure 13.8: A 2 by 2 block a, a + 1, a + 7, a + 8 with sum 4a + 16, and a 3 by 3 block c − 8, c − 7, c − 6, c − 1, c, c + 1, c + 6, c + 7, c + 8 with sum 9c](../diagrams/ch13/ch13_fig08_calendar-algebra.svg)
+![Figure 13.8: A 2 by 2 block a, a + 1, a + 7, a + 8 with sum 4a + 16, and a 3 by 3 block c − 8, c − 7, c − 6, c − 1, c, c + 1, c + 6, c + 7, c + 8 with sum 9c](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch13/ch13_fig08_calendar-algebra.svg)
 
 *Figure 13.8: Calendar blocks written with letter-numbers.*
 
@@ -662,7 +662,7 @@ Look at the centre of Figure 13.7. It is 8, and $3 \times 8 = 24$, the magic sum
 
 **Be systematic.** There are 3 choices for the multiplier (the single box). For each choice, the other two digits can be arranged in 2 ways. So there are $3 \times 2 = 6$ arrangements.
 
-![Figure 13.9: The six arrangements of 4, 6 and 8, grouped by multiplier: 46 × 8 = 368, 64 × 8 = 512; 48 × 6 = 288, 84 × 6 = 504; 68 × 4 = 272, 86 × 4 = 344; the largest is 64 × 8 = 512](../diagrams/ch13/ch13_fig09_largest-product.svg)
+![Figure 13.9: The six arrangements of 4, 6 and 8, grouped by multiplier: 46 × 8 = 368, 64 × 8 = 512; 48 × 6 = 288, 84 × 6 = 504; 68 × 4 = 272, 86 × 4 = 344; the largest is 64 × 8 = 512](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch13/ch13_fig09_largest-product.svg)
 
 *Figure 13.9: All six arrangements, grouped by the multiplier.*
 
@@ -821,7 +821,7 @@ When the digits are **reversed**, we get $\overline{ba} = 10b + a$.
 
 A 3-digit number $\overline{abc}$ is $100a + 10b + c$.
 
-![Figure 13.10: 73 drawn as 7 tens rods and 3 ones; 37 drawn as 3 tens rods and 7 ones; 73 − 37 = (7 − 3) tens + (3 − 7) ones = 4 tens − 4 ones = 40 − 4 = 36 = 4 × 9](../diagrams/ch13/ch13_fig10_reverse-digits.svg)
+![Figure 13.10: 73 drawn as 7 tens rods and 3 ones; 37 drawn as 3 tens rods and 7 ones; 73 − 37 = (7 − 3) tens + (3 − 7) ones = 4 tens − 4 ones = 40 − 4 = 36 = 4 × 9](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch13/ch13_fig10_reverse-digits.svg)
 
 *Figure 13.10: A number and its reverse, shown with tens and ones.*
 
@@ -1016,7 +1016,7 @@ Some puzzles tell us what happened, step by step, and give only the **final** am
 | subtract 40 | add 40 |
 | multiply by 3 | divide by 3 |
 
-![Figure 13.11: Flow of three rounds starting at 35: double to 70, pay 40 to get 30, double to 60, pay 40 to get 20, double to 40, pay 40 to get 0; the backward arrows show plus 40 and divide by 2](../diagrams/ch13/ch13_fig11_doubling-rounds.svg)
+![Figure 13.11: Flow of three rounds starting at 35: double to 70, pay 40 to get 30, double to 60, pay 40 to get 20, double to 40, pay 40 to get 0; the backward arrows show plus 40 and divide by 2](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch13/ch13_fig11_doubling-rounds.svg)
 
 *Figure 13.11: Forward steps (top arrows) and the steps that undo them (bottom arrows).*
 
@@ -1057,7 +1057,7 @@ Working backwards gives the same answer as forming an equation. Use one method t
 5. There are $104 - 90 = 14$ extra wheels. Each car has 1 wheel more than an auto, so there are 14 cars.
 6. Check: $16 \times 3 + 14 \times 4 = 48 + 56 = 104$. ✓
 
-![Figure 13.12: Thirty columns of three wheel-squares; the first 14 columns have a fourth square; 14 cars and 16 autos; 30 × 3 = 90, and 104 − 90 = 14 extra wheels](../diagrams/ch13/ch13_fig12_autos-cars.svg)
+![Figure 13.12: Thirty columns of three wheel-squares; the first 14 columns have a fourth square; 14 cars and 16 autos; 30 × 3 = 90, and 104 − 90 = 14 extra wheels](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch13/ch13_fig12_autos-cars.svg)
 
 *Figure 13.12: Give every vehicle 3 wheels first. The 14 extra wheels belong to the cars.*
 

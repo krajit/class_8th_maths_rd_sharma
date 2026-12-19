@@ -77,7 +77,7 @@ A ratio can compare more than two quantities. A dry-fruit mix might use almonds,
 $$3 : 2 : 1.$$
 This means: for every 3 cups of almonds, there are 2 cups of cashews and 1 cup of raisins.
 
-![Figure 10.1: Two bars made of equal blocks. One batch has 3 blocks of almonds, 2 of cashews and 1 of raisins, ratio 3 : 2 : 1. A double batch has 6, 4 and 2 blocks, ratio 6 : 4 : 2.](../diagrams/ch10/ch10_fig01_ratio-bar.svg)
+![Figure 10.1: Two bars made of equal blocks. One batch has 3 blocks of almonds, 2 of cashews and 1 of raisins, ratio 3 : 2 : 1. A double batch has 6, 4 and 2 blocks, ratio 6 : 4 : 2.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch10/ch10_fig01_ratio-bar.svg)
 
 *Figure 10.1: Doubling every term keeps the same mix.*
 
@@ -235,7 +235,7 @@ It means 1 unit on the map stands for 20,00,000 of the **same** unit on the grou
 
 Since 1 km $= 1{,}00{,}000$ cm, this is $20{,}00{,}000 \div 1{,}00{,}000 = 20$ km. So **1 cm on the map $=$ 20 km.**
 
-![Figure 10.2: A map with RF 1 : 20,00,000 and a scale bar from 0 to 60 km. Amargarh to Bhimpur is 3.5 cm, Bhimpur to Chandpur is 4.2 cm and Amargarh to Chandpur is 6 cm on the map.](../diagrams/ch10/ch10_fig02_rf-map.svg)
+![Figure 10.2: A map with RF 1 : 20,00,000 and a scale bar from 0 to 60 km. Amargarh to Bhimpur is 3.5 cm, Bhimpur to Chandpur is 4.2 cm and Amargarh to Chandpur is 6 cm on the map.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch10/ch10_fig02_rf-map.svg)
 
 *Figure 10.2: A map with an RF and a scale bar. (Use the marked lengths; a printed copy may not be exactly to size.)*
 
@@ -391,7 +391,7 @@ A farmer has 24 acres. She wants to grow wheat, mustard and gram in the ratio $5
 2. One part is $24 \div 12 = 2$ acres.
 3. Multiply each term by 2: wheat 10 acres, mustard 8 acres, gram 6 acres.
 
-![Figure 10.3: A bar for 24 acres cut into 12 equal parts of 2 acres. Wheat takes 5 parts (10 acres), mustard 4 parts (8 acres) and gram 3 parts (6 acres).](../diagrams/ch10/ch10_fig03_ratio-division.svg)
+![Figure 10.3: A bar for 24 acres cut into 12 equal parts of 2 acres. Wheat takes 5 parts (10 acres), mustard 4 parts (8 acres) and gram 3 parts (6 acres).](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch10/ch10_fig03_ratio-division.svg)
 
 *Figure 10.3: 24 acres divided in the ratio 5 : 4 : 3.*
 
@@ -447,7 +447,7 @@ The same pattern works for four or more terms.
 3. (b) $3 + 4 + 5 + 6 = 18$ parts. One part $= 360^\circ \div 18 = 20^\circ$.
 4. The angles are $60^\circ$, $80^\circ$, $100^\circ$ and $120^\circ$.
 
-![Figure 10.4: Triangle ABC drawn to scale, with angle A = 40 degrees, angle B = 60 degrees and angle C = 80 degrees, in the ratio 2 : 3 : 4.](../diagrams/ch10/ch10_fig04_triangle-angles.svg)
+![Figure 10.4: Triangle ABC drawn to scale, with angle A = 40 degrees, angle B = 60 degrees and angle C = 80 degrees, in the ratio 2 : 3 : 4.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch10/ch10_fig04_triangle-angles.svg)
 
 *Figure 10.4: A triangle with angles in the ratio 2 : 3 : 4.*
 
@@ -604,7 +604,7 @@ The size of each slice is set by the angle at the centre, called the **central a
 2. Food: $12 \times 10^\circ = 120^\circ$. Rent: $90^\circ$. Education: $60^\circ$. Transport: $30^\circ$. Savings: $60^\circ$.
 3. Check: $120 + 90 + 60 + 30 + 60 = 360$. ✓
 
-![Figure 10.5: Pie chart of a monthly budget of 36,000 rupees: food 12,000 (120 degrees), rent 9,000 (90 degrees), education 6,000 (60 degrees), transport 3,000 (30 degrees), savings 6,000 (60 degrees).](../diagrams/ch10/ch10_fig05_budget-pie.svg)
+![Figure 10.5: Pie chart of a monthly budget of 36,000 rupees: food 12,000 (120 degrees), rent 9,000 (90 degrees), education 6,000 (60 degrees), transport 3,000 (30 degrees), savings 6,000 (60 degrees).](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch10/ch10_fig05_budget-pie.svg)
 
 *Figure 10.5: The family budget as a pie chart.*
 
@@ -625,7 +625,7 @@ The size of each slice is set by the angle at the centre, called the **central a
 4. Put the protractor's centre on the centre of the circle, with its zero line on the radius. Mark $144^\circ$ and draw the second radius. This is the cricket sector (Step 2).
 5. From the new radius, measure $90^\circ$, then $72^\circ$. The last sector should be $54^\circ$ (Step 3). Label every sector.
 
-![Figure 10.6: Drawing a pie chart in three steps. Step 1: a circle with one radius. Step 2: a 144 degree sector for cricket, measured with a protractor from that radius. Step 3: the finished chart with cricket 144, football 90, kabaddi 72 and badminton 54 degrees.](../diagrams/ch10/ch10_fig06_pie-steps.svg)
+![Figure 10.6: Drawing a pie chart in three steps. Step 1: a circle with one radius. Step 2: a 144 degree sector for cricket, measured with a protractor from that radius. Step 3: the finished chart with cricket 144, football 90, kabaddi 72 and badminton 54 degrees.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch10/ch10_fig06_pie-steps.svg)
 
 *Figure 10.6: Drawing a pie chart step by step.*
 
@@ -640,7 +640,7 @@ The size of each slice is set by the angle at the centre, called the **central a
 (b) How many walk, cycle and come by car?
 (c) What fraction come by car?
 
-![Figure 10.7: Pie chart of how children come to school: walk 99 degrees, bus 135 degrees, cycle 81 degrees, car 45 degrees.](../diagrams/ch10/ch10_fig07_transport-pie.svg)
+![Figure 10.7: Pie chart of how children come to school: walk 99 degrees, bus 135 degrees, cycle 81 degrees, car 45 degrees.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch10/ch10_fig07_transport-pie.svg)
 
 *Figure 10.7: How children come to school.*
 
@@ -733,7 +733,7 @@ The size of each slice is set by the angle at the centre, called the **central a
 
 A bus travels 120 km. The faster it goes, the less time it takes (Figure 10.8).
 
-![Figure 10.8: Table for a 120 km journey: speeds 20, 30, 40, 60, 80 km/h take 6, 4, 3, 2, 1.5 hours. Speed times time is 120 every time. Doubling the speed from 20 to 40 halves the time from 6 to 3.](../diagrams/ch10/ch10_fig08_inverse-table.svg)
+![Figure 10.8: Table for a 120 km journey: speeds 20, 30, 40, 60, 80 km/h take 6, 4, 3, 2, 1.5 hours. Speed times time is 120 every time. Doubling the speed from 20 to 40 halves the time from 6 to 3.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch10/ch10_fig08_inverse-table.svg)
 
 *Figure 10.8: Double the speed, half the time.*
 
@@ -758,7 +758,7 @@ Such quantities are in **inverse proportion**. Their **product** stays the same:
 - (2): both products equal $k$. Divide both sides of $x_1 y_1 = x_2 y_2$ by $x_2 y_1$.
 - (3): if $x$ becomes $nx$, then $y$ must become $\frac{y}{n}$ to keep $x \times y = k$.
 
-![Figure 10.9: Graph of time against speed for a 120 km journey. The points (20, 6), (30, 4), (40, 3), (60, 2) and (80, 1.5) lie on a curve that falls steeply and then flattens. It is not a straight line.](../diagrams/ch10/ch10_fig09_speed-time-graph.svg)
+![Figure 10.9: Graph of time against speed for a 120 km journey. The points (20, 6), (30, 4), (40, 3), (60, 2) and (80, 1.5) lie on a curve that falls steeply and then flattens. It is not a straight line.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch10/ch10_fig09_speed-time-graph.svg)
 
 *Figure 10.9: Inverse proportion gives a curve.*
 
@@ -914,7 +914,7 @@ Think of the whole job as 12 equal parts (Figure 10.10).
 - B finishes 12 parts in 12 days, so B does **1 part a day**.
 - Together they do 3 parts a day. So the 12 parts take $12 \div 3 = 4$ days.
 
-![Figure 10.10: A bar for the whole job cut into 12 equal parts and grouped into 4 days. Each day tailor A does 2 parts and tailor B does 1 part, so together they finish in 4 days.](../diagrams/ch10/ch10_fig10_work-together.svg)
+![Figure 10.10: A bar for the whole job cut into 12 equal parts and grouped into 4 days. Each day tailor A does 2 parts and tailor B does 1 part, so together they finish in 4 days.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch10/ch10_fig10_work-together.svg)
 
 *Figure 10.10: Two tailors finish the job in 4 days.*
 

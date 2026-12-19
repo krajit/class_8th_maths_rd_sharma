@@ -60,7 +60,7 @@ Suppose you want a square with **twice the area** of a given square. A first gue
 
 About 2,800 years ago, the Indian mathematician **Baudhāyana** gave the answer in his *Śulba-sūtra*. In our own words: **draw a square on the diagonal of the given square.**
 
-![Figure 9.1: Left, a square with its side doubled is made of 4 copies of the original square. Right, an original square is cut by its diagonal into triangles 1 and 5; the square drawn on that diagonal is made of triangles 1, 2, 3 and 4.](../diagrams/ch09/ch09_fig01_doubling-square.svg)
+![Figure 9.1: Left, a square with its side doubled is made of 4 copies of the original square. Right, an original square is cut by its diagonal into triangles 1 and 5; the square drawn on that diagonal is made of triangles 1, 2, 3 and 4.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch09/ch09_fig01_doubling-square.svg)
 
 *Figure 9.1: Doubling the side gives 4 times the area. The square on the diagonal gives exactly 2 times.*
 
@@ -74,7 +74,7 @@ In Figure 9.1 (right), the diagonal cuts the original square into 2 equal triang
 
 Now go the other way. To get a square with **half** the area of a given square, join the **midpoints** of its four sides (Figure 9.2).
 
-![Figure 9.2: A square with the midpoints of its sides joined to form a tilted square. Dashed lines through the midpoints cut the big square into 8 equal triangles. The tilted square holds 4 of them, so it has half the area.](../diagrams/ch09/ch09_fig02_halving-square.svg)
+![Figure 9.2: A square with the midpoints of its sides joined to form a tilted square. Dashed lines through the midpoints cut the big square into 8 equal triangles. The tilted square holds 4 of them, so it has half the area.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch09/ch09_fig02_halving-square.svg)
 
 *Figure 9.2: Joining the midpoints gives a square of half the area.*
 
@@ -226,7 +226,7 @@ In a right-angled triangle, the side opposite the right angle is the **hypotenus
 
 An **isosceles right triangle** has two equal legs, say $a$. Two such triangles make a square of side $a$, and the hypotenuse $c$ is its diagonal (Figure 9.3).
 
-![Figure 9.3: An isosceles right triangle with legs a and hypotenuse c. The square on a leg, of area a squared, is made of 2 triangles. The square on the hypotenuse is made of 4 triangles, so c squared = 2 a squared.](../diagrams/ch09/ch09_fig03_isosceles-right-triangle.svg)
+![Figure 9.3: An isosceles right triangle with legs a and hypotenuse c. The square on a leg, of area a squared, is made of 2 triangles. The square on the hypotenuse is made of 4 triangles, so c squared = 2 a squared.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch09/ch09_fig03_isosceles-right-triangle.svg)
 
 *Figure 9.3: The square on the hypotenuse is twice the square on a leg.*
 
@@ -401,7 +401,7 @@ His answer, in our words: place one side of each square so that they meet at a r
 
 Figure 9.4 shows this for legs 3 and 4. The squares on the legs hold 9 and 16 unit squares. The square on the hypotenuse holds 25. And $9 + 16 = 25$.
 
-![Figure 9.4: A right triangle with sides 3, 4 and 5 units. The squares on the sides are drawn as grids of 9, 16 and 25 unit squares, and 9 + 16 = 25.](../diagrams/ch09/ch09_fig04_squares-on-sides.svg)
+![Figure 9.4: A right triangle with sides 3, 4 and 5 units. The squares on the sides are drawn as grids of 9, 16 and 25 unit squares, and 9 + 16 = 25.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch09/ch09_fig04_squares-on-sides.svg)
 
 *Figure 9.4: The squares on the two legs together equal the square on the hypotenuse.*
 
@@ -425,7 +425,7 @@ Since $c^2$ is bigger than both $a^2$ and $b^2$, the hypotenuse is always the lo
 4. In Arrangement 2, the space left over is a square of side $a$ and a square of side $b$. Their area is $a^2 + b^2$.
 5. Both big squares are the same, and both use the same four triangles. So the spaces left over are equal: $c^2 = a^2 + b^2$.
 
-![Figure 9.5: Two copies of a square of side a + b, each holding four equal right triangles with legs a and b. In Arrangement 1, the space left over is one tilted square of side c. In Arrangement 2, the space left over is a square of side a and a square of side b.](../diagrams/ch09/ch09_fig05_rearrangement-proof.svg)
+![Figure 9.5: Two copies of a square of side a + b, each holding four equal right triangles with legs a and b. In Arrangement 1, the space left over is one tilted square of side c. In Arrangement 2, the space left over is a square of side a and a square of side b.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch09/ch09_fig05_rearrangement-proof.svg)
 
 *Figure 9.5: Same big square, same four triangles, so $c^2 = a^2 + b^2$.*
 
@@ -439,7 +439,7 @@ Since $c^2$ is bigger than both $a^2$ and $b^2$, the hypotenuse is always the lo
 
 The great Indian mathematician **Bhāskara II** (12th century) drew the square on the hypotenuse and cut it into pieces (Figure 9.6).
 
-![Figure 9.6: The square on the hypotenuse c is cut into four right triangles with legs a and b, and a small square of side b minus a in the middle. The working shows c squared = 4 times half ab plus (b minus a) squared = a squared + b squared.](../diagrams/ch09/ch09_fig06_bhaskara-proof.svg)
+![Figure 9.6: The square on the hypotenuse c is cut into four right triangles with legs a and b, and a small square of side b minus a in the middle. The working shows c squared = 4 times half ab plus (b minus a) squared = a squared + b squared.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch09/ch09_fig06_bhaskara-proof.svg)
 
 *Figure 9.6: Four triangles and a small square fill the square on the hypotenuse.*
 
@@ -657,7 +657,7 @@ Whole numbers $(a, b, c)$ with $a^2 + b^2 = c^2$ form a **Baudhāyana triple**, 
 
 **Problem.** A mason wants to check that the corner of a room is a right angle. He marks a point 1.2 m along one wall and 1.6 m along the other, measured from the corner (Figure 9.7). What should the tape between the two marks read? If it reads 2.1 m, what can he say?
 
-![Figure 9.7: The corner of a room seen from above. Marks are made 1.2 m along one wall and 1.6 m along the other. A tape between the marks reads 2.0 m.](../diagrams/ch09/ch09_fig07_mason-corner.svg)
+![Figure 9.7: The corner of a room seen from above. Marks are made 1.2 m along one wall and 1.6 m along the other. A tape between the marks reads 2.0 m.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch09/ch09_fig07_mason-corner.svg)
 
 *Figure 9.7: Checking a corner with a measuring tape.*
 
@@ -800,7 +800,7 @@ Right angles are everywhere: walls meet floors, poles stand up straight, and scr
 (a) How high up the wall does it reach?
 (b) The foot slips out to 3.3 m from the wall. How far down does the top slide?
 
-![Figure 9.8: A ladder 6.5 m long leans against a wall with its foot 2.5 m from the wall. The height h where the ladder touches the wall is unknown.](../diagrams/ch09/ch09_fig08_ladder.svg)
+![Figure 9.8: A ladder 6.5 m long leans against a wall with its foot 2.5 m from the wall. The height h where the ladder touches the wall is unknown.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch09/ch09_fig08_ladder.svg)
 
 *Figure 9.8: A ladder, a wall and the ground make a right triangle.*
 
@@ -819,7 +819,7 @@ Right angles are everywhere: walls meet floors, poles stand up straight, and scr
 
 **Problem.** TV screens are sold by the length of their **diagonal**, in inches. A screen is 80 cm wide and 60 cm high (Figure 9.9). Find its diagonal in cm, and in inches (1 inch $= 2.54$ cm).
 
-![Figure 9.9: A TV screen 80 cm wide and 60 cm high, with its diagonal drawn and marked with a question mark.](../diagrams/ch09/ch09_fig09_tv-screen.svg)
+![Figure 9.9: A TV screen 80 cm wide and 60 cm high, with its diagonal drawn and marked with a question mark.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch09/ch09_fig09_tv-screen.svg)
 
 *Figure 9.9: A screen's size is the length of its diagonal.*
 
@@ -838,7 +838,7 @@ Right angles are everywhere: walls meet floors, poles stand up straight, and scr
 
 **Problem.** A bamboo 9 m tall is broken by a storm. The top part bends over, and its tip touches the ground 3 m from the foot of the bamboo (Figure 9.10). At what height did it break?
 
-![Figure 9.10: A bamboo 9 m tall breaks at height x. The top part, of length 9 minus x, bends over and its tip touches the ground 3 m from the foot.](../diagrams/ch09/ch09_fig10_broken-bamboo.svg)
+![Figure 9.10: A bamboo 9 m tall breaks at height x. The top part, of length 9 minus x, bends over and its tip touches the ground 3 m from the foot.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch09/ch09_fig10_broken-bamboo.svg)
 
 *Figure 9.10: The standing part, the ground and the broken part make a right triangle.*
 
@@ -946,7 +946,7 @@ $\sqrt{2}$ is not a fraction, but it is still an exact length. We can mark it on
 3. Put the compass point on 0 and open it to the end of the diagonal.
 4. Swing an arc down to the number line. It meets the line at $\sqrt{2}$ (Figure 9.11).
 
-![Figure 9.11: A unit square stands on the number line between 0 and 1. Its diagonal has length root 2. An arc with centre 0 and radius equal to the diagonal meets the number line at root 2, about 1.414.](../diagrams/ch09/ch09_fig11_sqrt2-number-line.svg)
+![Figure 9.11: A unit square stands on the number line between 0 and 1. Its diagonal has length root 2. An arc with centre 0 and radius equal to the diagonal meets the number line at root 2, about 1.414.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch09/ch09_fig11_sqrt2-number-line.svg)
 
 *Figure 9.11: Using a compass to carry the diagonal down to the number line.*
 
@@ -964,7 +964,7 @@ We can keep going and draw $\sqrt{3}$, $\sqrt{4}$, $\sqrt{5}$ and more, one afte
 2. On this hypotenuse, draw a new right triangle with the other leg 1. Its hypotenuse is $\sqrt{(\sqrt{2})^2 + 1^2} = \sqrt{3}$.
 3. Repeat: each new triangle adds an outer side of length 1.
 
-![Figure 9.12: A square-root spiral. Starting from a line of length 1, each new right triangle adds an outer side of length 1. The lines from the centre have lengths 1, root 2, root 3, 2, root 5, root 6, root 7, root 8 and 3.](../diagrams/ch09/ch09_fig12_sqrt-spiral.svg)
+![Figure 9.12: A square-root spiral. Starting from a line of length 1, each new right triangle adds an outer side of length 1. The lines from the centre have lengths 1, root 2, root 3, 2, root 5, root 6, root 7, root 8 and 3.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch09/ch09_fig12_sqrt-spiral.svg)
 
 *Figure 9.12: The square-root spiral. The labels give the length of each line from the centre.*
 

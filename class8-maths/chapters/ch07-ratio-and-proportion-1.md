@@ -57,7 +57,7 @@ Riya has a photo $40$ mm wide and $30$ mm high. She makes two bigger prints (Fig
 - **Print P:** she **multiplies** both sides by 2. It is $80$ mm by $60$ mm, and it looks just like the original.
 - **Print Q:** she **adds** $30$ mm to both sides. It is $70$ mm by $60$ mm, and its shape has changed. The house looks too tall and thin.
 
-![Figure 7.1: Three pictures of a house and the sun. The original is 40 mm × 30 mm (ratio 4 : 3). Print P is 80 mm × 60 mm (both sides × 2) and has the same shape. Print Q is 70 mm × 60 mm (both sides + 30 mm) and its shape has changed.](../diagrams/ch07/ch07_fig01_photo-resize.svg)
+![Figure 7.1: Three pictures of a house and the sun. The original is 40 mm × 30 mm (ratio 4 : 3). Print P is 80 mm × 60 mm (both sides × 2) and has the same shape. Print Q is 70 mm × 60 mm (both sides + 30 mm) and its shape has changed.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch07/ch07_fig01_photo-resize.svg)
 
 *Figure 7.1: Multiplying both sides keeps the shape. Adding to both sides does not.*
 
@@ -75,7 +75,7 @@ A **ratio** compares two quantities by division. In a class with 15 boys and 25 
 
 Think of a ratio as a recipe: the class is built from groups of **3 boys with 5 girls**, repeated 5 times. So $15 : 25$ is the same as $3 : 5$. The numbers in a ratio are called its **terms**.
 
-![Figure 7.2: Bar model. A row of 3 blue blocks labelled Boys and a row of 5 orange blocks labelled Girls. Notes: for every 3 boys there are 5 girls; boys : girls = 3 : 5; girls : boys = 5 : 3; order matters.](../diagrams/ch07/ch07_fig02_ratio-bars.svg)
+![Figure 7.2: Bar model. A row of 3 blue blocks labelled Boys and a row of 5 orange blocks labelled Girls. Notes: for every 3 boys there are 5 girls; boys : girls = 3 : 5; girls : boys = 5 : 3; order matters.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch07/ch07_fig02_ratio-bars.svg)
 
 *Figure 7.2: The ratio 3 : 5 as a bar model.*
 
@@ -174,7 +174,7 @@ So the ratio does not change.
 
 3. Figure 7.3 shows five rectangles. Which of B, C, D and E have the same shape as A? Use ratios to decide.
 
-![Figure 7.3: Five rectangles drawn to scale: A 12 cm × 8 cm (shaded), B 18 cm × 12 cm, C 16 cm × 12 cm, D 9 cm × 6 cm and E 14 cm × 10 cm.](../diagrams/ch07/ch07_fig03_rectangles.svg)
+![Figure 7.3: Five rectangles drawn to scale: A 12 cm × 8 cm (shaded), B 18 cm × 12 cm, C 16 cm × 12 cm, D 9 cm × 6 cm and E 14 cm × 10 cm.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch07/ch07_fig03_rectangles.svg)
 
 *Figure 7.3: Rectangles for Question 3.*
 
@@ -440,7 +440,7 @@ At a stationery shop, every notebook costs the same. So:
 - 8 notebooks cost ₹296 (twice as many, twice the cost),
 - 12 notebooks cost ₹444 (three times as many, three times the cost).
 
-![Figure 7.4: Double number line. Top line, notebooks: 0, 4, 8, 12, 13. Bottom line, cost in rupees: 0, 148, 296, 444, 481. Notes: 1 notebook costs ₹296 ÷ 8 = ₹37; 13 notebooks cost ₹481.](../diagrams/ch07/ch07_fig04_double-number-line.svg)
+![Figure 7.4: Double number line. Top line, notebooks: 0, 4, 8, 12, 13. Bottom line, cost in rupees: 0, 148, 296, 444, 481. Notes: 1 notebook costs ₹296 ÷ 8 = ₹37; 13 notebooks cost ₹481.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch07/ch07_fig04_double-number-line.svg)
 
 *Figure 7.4: A double number line for notebooks and their cost.*
 
@@ -623,7 +623,7 @@ Think of the profit as made of **equal parts**. Asha gets 2 parts and Firoz gets
 - One part $= 9500 \div 5 = ₹1{,}900$.
 - Asha: $2 \times 1900 = ₹3{,}800$. Firoz: $3 \times 1900 = ₹5{,}700$.
 
-![Figure 7.5: A bar labelled Profit ₹9,500 = 5 equal parts, each part ₹1,900. The first 2 parts (blue) are Asha's: ₹3,800. The last 3 parts (orange) are Firoz's: ₹5,700.](../diagrams/ch07/ch07_fig05_sharing-bar.svg)
+![Figure 7.5: A bar labelled Profit ₹9,500 = 5 equal parts, each part ₹1,900. The first 2 parts (blue) are Asha's: ₹3,800. The last 3 parts (orange) are Firoz's: ₹5,700.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch07/ch07_fig05_sharing-bar.svg)
 
 *Figure 7.5: Sharing ₹9,500 in the ratio 2 : 3.*
 
@@ -693,7 +693,7 @@ $$\frac{a}{a + b + c} \times Q, \quad \frac{b}{a + b + c} \times Q, \quad \frac{
 4. Water to add $= 12 - 8 = 4$ L (Figure 7.6).
 5. Check: $28 : 12 = 7 : 3$. ✓
 
-![Figure 7.6: Before: 9 blocks of 4 L each, 7 white blocks of milk and 2 blue blocks of water, total 36 L, milk : water = 7 : 2. After: one green block of 4 L of water is added, total 40 L, milk : water = 7 : 3.](../diagrams/ch07/ch07_fig06_mixture-bars.svg)
+![Figure 7.6: Before: 9 blocks of 4 L each, 7 white blocks of milk and 2 blue blocks of water, total 36 L, milk : water = 7 : 2. After: one green block of 4 L of water is added, total 40 L, milk : water = 7 : 3.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch07/ch07_fig06_mixture-bars.svg)
 
 *Figure 7.6: Adding 4 L of water changes 7 : 2 into 7 : 3.*
 
@@ -813,7 +813,7 @@ A conversion is itself a proportion. For example, 1 km $= 1000$ m, so 3.5 km $= 
 
 **2. Area.** $1$ m $= 100$ cm, so a square of side 1 m is $100 \times 100 = 10{,}000$ cm² (Figure 7.7). In general: if 1 big unit $= k$ small units of length, then 1 big square unit $= k^2$ small square units.
 
-![Figure 7.7: A square of side 1 m = 100 cm, divided into a 10 by 10 grid of small squares. One small square, 10 cm × 10 cm = 100 cm², is shaded. Notes: there are 100 of them, so 1 m² = 100 × 100 cm² = 10,000 cm².](../diagrams/ch07/ch07_fig07_square-metre.svg)
+![Figure 7.7: A square of side 1 m = 100 cm, divided into a 10 by 10 grid of small squares. One small square, 10 cm × 10 cm = 100 cm², is shaded. Notes: there are 100 of them, so 1 m² = 100 × 100 cm² = 10,000 cm².](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch07/ch07_fig07_square-metre.svg)
 
 *Figure 7.7: Why 1 m² = 10,000 cm².*
 
@@ -869,7 +869,7 @@ Because of the "$+32$", doubling °C does **not** double °F: $10$ °C $= 50$ °
 2. (b) $C = \frac{5}{9} \times (104 - 32) = \frac{5}{9} \times 72 = 40$ °C.
 3. (c) $F = \frac{9}{5} \times (-40) + 32 = -72 + 32 = -40$ °F. ✓
 
-![Figure 7.8: A thermometer with a Celsius scale on the left and a Fahrenheit scale on the right. Marks: 100 °C = 212 °F (water boils), 37 °C = 98.6 °F (body temperature), 20 °C = 68 °F (room), 0 °C = 32 °F (water freezes), −40 °C = −40 °F (same on both). The formulas F = 9/5 × C + 32 and C = 5/9 × (F − 32) are written beside it.](../diagrams/ch07/ch07_fig08_temperature-scales.svg)
+![Figure 7.8: A thermometer with a Celsius scale on the left and a Fahrenheit scale on the right. Marks: 100 °C = 212 °F (water boils), 37 °C = 98.6 °F (body temperature), 20 °C = 68 °F (room), 0 °C = 32 °F (water freezes), −40 °C = −40 °F (same on both). The formulas F = 9/5 × C + 32 and C = 5/9 × (F − 32) are written beside it.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch07/ch07_fig08_temperature-scales.svg)
 
 *Figure 7.8: Celsius and Fahrenheit scales side by side.*
 
@@ -984,7 +984,7 @@ When a scale is written as a ratio, the two terms are in the **same** unit. So $
 (b) How long is the route through Kheda?
 (c) How much longer is the route through Kheda?
 
-![Figure 7.9: Map with scale bar "1 cm on the map = 4 km" and a north arrow. Rampur and Sitapur are joined by a straight road 3.5 cm long on the map. Another route goes from Rampur to Kheda (2.4 cm) and from Kheda to Sitapur (2.1 cm).](../diagrams/ch07/ch07_fig09_village-map.svg)
+![Figure 7.9: Map with scale bar "1 cm on the map = 4 km" and a north arrow. Rampur and Sitapur are joined by a straight road 3.5 cm long on the map. Another route goes from Rampur to Kheda (2.4 cm) and from Kheda to Sitapur (2.1 cm).](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch07/ch07_fig09_village-map.svg)
 
 *Figure 7.9: A map of three villages.*
 
@@ -1048,7 +1048,7 @@ When a scale is written as a ratio, the two terms are in the **same** unit. So $
 
 3. Figure 7.10 is the plan of a flat, drawn to the scale $1 : 100$.
 
-![Figure 7.10: Plan of a flat at scale 1 : 100. A hall 6 cm long and 4 cm wide is next to a bedroom 4.5 cm long and 4 cm wide.](../diagrams/ch07/ch07_fig10_flat-plan.svg)
+![Figure 7.10: Plan of a flat at scale 1 : 100. A hall 6 cm long and 4 cm wide is next to a bedroom 4.5 cm long and 4 cm wide.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch07/ch07_fig10_flat-plan.svg)
 
 *Figure 7.10: Plan for Question 3.*
 

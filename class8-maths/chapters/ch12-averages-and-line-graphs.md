@@ -83,7 +83,7 @@ Draw the data as a **dot plot**: one dot above a number line for each value.
 
 Now imagine the number line is a see-saw and the dots are equal weights. Where should we put the support so that it balances? Exactly at the **mean**.
 
-![Figure 12.1: Dot plot of 2, 5, 6 and 11; the mean 6 is the balance point; distances to the left are 4 and 1, adding to 5, and the distance to the right is 5](../diagrams/ch12/ch12_fig01_balance-point.svg)
+![Figure 12.1: Dot plot of 2, 5, 6 and 11; the mean 6 is the balance point; distances to the left are 4 and 1, adding to 5, and the distance to the right is 5](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch12/ch12_fig01_balance-point.svg)
 
 *Figure 12.1: The mean balances the dot plot.*
 
@@ -237,7 +237,7 @@ Think of the see-saw again.
 - **Below** the mean: the mean decreases.
 - **Equal to** the mean: it adds 0 to both sides. The mean stays the same.
 
-![Figure 12.2: Dot plots before and after including 13: the mean moves from 7 to 8](../diagrams/ch12/ch12_fig02_including-a-value.svg)
+![Figure 12.2: Dot plots before and after including 13: the mean moves from 7 to 8](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch12/ch12_fig02_including-a-value.svg)
 
 *Figure 12.2: Including 13, which is above the mean 7, raises the mean to 8.*
 
@@ -503,7 +503,7 @@ So you can correct a mean **without** knowing all the separate values.
 
 **Problem.** A small shop has five workers. Their monthly salaries are ₹8000, ₹9000, ₹9000, ₹10,000 and ₹64,000 (the manager). Find the mean and the median. Which gives a better idea of a typical worker's salary?
 
-![Figure 12.3: Salaries of five shop workers on a number line: four near 9 thousand and one at 64 thousand; the mean 20 thousand is far from most values, the median is 9 thousand](../diagrams/ch12/ch12_fig03_mean-vs-median.svg)
+![Figure 12.3: Salaries of five shop workers on a number line: four near 9 thousand and one at 64 thousand; the mean 20 thousand is far from most values, the median is 9 thousand](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch12/ch12_fig03_mean-vs-median.svg)
 
 *Figure 12.3: One large salary pulls the mean far to the right.*
 
@@ -625,7 +625,7 @@ It is easier with a table that has a column for $f \times x$.
 |---|---|---|---|---|---|---|
 | Matches $f$ | 4 | 7 | 8 | 6 | 3 | 2 |
 
-![Figure 12.4: Dot plot of goals scored in 30 matches, with 4, 7, 8, 6, 3 and 2 dots above 0 to 5; the mean 2.1 is marked](../diagrams/ch12/ch12_fig04_goals-dot-plot.svg)
+![Figure 12.4: Dot plot of goals scored in 30 matches, with 4, 7, 8, 6, 3 and 2 dots above 0 to 5; the mean 2.1 is marked](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch12/ch12_fig04_goals-dot-plot.svg)
 
 *Figure 12.4: The same data as a dot plot.*
 
@@ -754,7 +754,7 @@ A **line graph** shows how a quantity changes, usually over **time**.
 - The quantity goes up the vertical axis.
 - Each reading is marked as a point, and neighbouring points are joined by straight lines.
 
-![Figure 12.5: Line graph of hourly temperature at a school weather station from 6 am to 6 pm: it rises from 18 to 31 degrees at 1 and 2 pm, then falls to 21 at 6 pm](../diagrams/ch12/ch12_fig05_temperature-line-graph.svg)
+![Figure 12.5: Line graph of hourly temperature at a school weather station from 6 am to 6 pm: it rises from 18 to 31 degrees at 1 and 2 pm, then falls to 21 at 6 pm](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch12/ch12_fig05_temperature-line-graph.svg)
 
 *Figure 12.5: Temperature at a school weather station, recorded every hour.*
 
@@ -832,7 +832,7 @@ For a few separate categories, such as favourite sports, a bar graph is better. 
 | Match 1 | 6 | 14 | 19 | 31 | 38 | 44 | 57 | 63 | 72 | 83 |
 | Match 2 | 9 | 15 | 26 | 30 | 41 | 52 | 58 | 70 | 81 | 86 |
 
-![Figure 12.6: Total runs after each over in two matches; Match 1 with circles, Match 2 with squares; the lines cross near the 4th over](../diagrams/ch12/ch12_fig06_cricket-runs.svg)
+![Figure 12.6: Total runs after each over in two matches; Match 1 with circles, Match 2 with squares; the lines cross near the 4th over](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch12/ch12_fig06_cricket-runs.svg)
 
 *Figure 12.6: Two innings compared on one line graph.*
 
@@ -866,7 +866,7 @@ For a few separate categories, such as favourite sports, a bar graph is better. 
 4. Growth each year: 5, 5, 6, **8**, 6, 3 cm. The steepest segment is from 11 to 12 years (8 cm).
 5. Total growth $= 157 - 124 = 33$ cm in 6 years. Mean growth $= 33 \div 6 = 5.5$ cm per year.
 
-![Figure 12.7: Line graph of Riya's height from age 8 to 14, with the vertical axis starting at 120 cm and a zigzag showing the break](../diagrams/ch12/ch12_fig07_height-line-graph.svg)
+![Figure 12.7: Line graph of Riya's height from age 8 to 14, with the vertical axis starting at 120 cm and a zigzag showing the break](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch12/ch12_fig07_height-line-graph.svg)
 
 *Figure 12.7: Riya's height. The zigzag shows that the axis does not start at 0.*
 
@@ -900,7 +900,7 @@ For a few separate categories, such as favourite sports, a bar graph is better. 
 
 *For a question without a figure, draw a rough figure first and mark the given facts on it.*
 
-![Figure 12.8: Distance-time line graph of a bus from 7:00 to 10:00, with readings 0, 18, 40, 40, 70, 92 and 105 km every half hour](../diagrams/ch12/ch12_fig08_bus-journey.svg)
+![Figure 12.8: Distance-time line graph of a bus from 7:00 to 10:00, with readings 0, 18, 40, 40, 70, 92 and 105 km every half hour](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch12/ch12_fig08_bus-journey.svg)
 
 *Figure 12.8: A bus journey. Use it for Questions 1 and 4.*
 
@@ -987,7 +987,7 @@ A cell can hold text, a number or a **formula**. A formula starts with "=".
 - **=SUM(B2:E2)** adds the cells B2 to E2.
 - **=AVERAGE(D2:D6)** finds the mean of D2 to D6.
 
-![Figure 12.9: A spreadsheet with columns A to F headed Name, Hindi, English, Maths, Science and Total, and rows 2 to 6 for five students; the formula =SUM(B2:E2) is typed in cell F2](../diagrams/ch12/ch12_fig09_spreadsheet.svg)
+![Figure 12.9: A spreadsheet with columns A to F headed Name, Hindi, English, Maths, Science and Total, and rows 2 to 6 for five students; the formula =SUM(B2:E2) is typed in cell F2](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch12/ch12_fig09_spreadsheet.svg)
 
 *Figure 12.9: Marks (out of 50) in a spreadsheet.*
 
@@ -1006,7 +1006,7 @@ A graph can be accurate and still give the **wrong impression**. Look out for:
 3. **No labels or units**, so you cannot tell what is measured.
 4. **Missing data**: some months or years are quietly left out.
 
-![Figure 12.10: The same sales of 520, 540, 560 and 580 school bags drawn twice: with the axis starting at 500 the last bar looks four times as tall as the first; with the axis starting at 0 the bars look almost equal](../diagrams/ch12/ch12_fig10_misleading-graph.svg)
+![Figure 12.10: The same sales of 520, 540, 560 and 580 school bags drawn twice: with the axis starting at 500 the last bar looks four times as tall as the first; with the axis starting at 0 the bars look almost equal](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch12/ch12_fig10_misleading-graph.svg)
 
 *Figure 12.10: The same data, two very different pictures.*
 

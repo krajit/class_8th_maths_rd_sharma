@@ -82,7 +82,7 @@ The diagonal of a rectangle cuts it into two identical triangles. Each triangle 
 
 The **perimeter** is the length of the boundary. The **area** is the space inside. They measure different things.
 
-![Figure 14.1: A 9 cm by 2 cm rectangle with area 18 square cm and perimeter 22 cm, and a 5 cm square with area 25 square cm and perimeter 20 cm, both drawn on 1 cm squares](../diagrams/ch14/ch14_fig01_area-vs-perimeter.svg)
+![Figure 14.1: A 9 cm by 2 cm rectangle with area 18 square cm and perimeter 22 cm, and a 5 cm square with area 25 square cm and perimeter 20 cm, both drawn on 1 cm squares](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch14/ch14_fig01_area-vs-perimeter.svg)
 
 *Figure 14.1: Rectangle P has the larger perimeter but the smaller area.*
 
@@ -107,7 +107,7 @@ For the same perimeter, the square has the largest area of all rectangles.
 2. A path **inside** the rectangle, along its edges, has area $lb - (l - 2w)(b - 2w) = 2w(l + b) - 4w^2$.
 3. Two paths **crossing** in the middle, parallel to the sides, have area $wl + wb - w^2$.
 
-![Figure 14.2: A 30 m by 18 m park with a 2.5 m path all round it; the outer rectangle is 35 m by 23 m](../diagrams/ch14/ch14_fig02_path-around-park.svg)
+![Figure 14.2: A 30 m by 18 m park with a 2.5 m path all round it; the outer rectangle is 35 m by 23 m](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch14/ch14_fig02_path-around-park.svg)
 
 *Figure 14.2: A path around a park.*
 
@@ -158,7 +158,7 @@ For the same perimeter, the square has the largest area of all rectangles.
 
 **Problem.** A lawn is 40 m by 25 m. Two paths, each 3 m wide, cross in the middle, parallel to the sides (Figure 14.3). Find the area of the paths. Grass is planted on the rest at ₹45 per m². What does the grass cost?
 
-![Figure 14.3: A 40 m by 25 m lawn with two 3 m wide paths crossing in the middle, parallel to the sides; the small centre square is shared by both paths](../diagrams/ch14/ch14_fig03_cross-paths.svg)
+![Figure 14.3: A 40 m by 25 m lawn with two 3 m wide paths crossing in the middle, parallel to the sides; the small centre square is shared by both paths](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch14/ch14_fig03_cross-paths.svg)
 
 *Figure 14.3: The centre square belongs to both paths.*
 
@@ -242,7 +242,7 @@ For the same perimeter, the square has the largest area of all rectangles.
 
 Choose one side of a triangle as the **base**. The **height** (or *altitude*) is the perpendicular distance from the opposite vertex to the line of the base.
 
-![Figure 14.4: (a) An acute triangle ABC inside a dashed rectangle with height AD inside it; (b) an obtuse triangle ABC whose height AD falls outside, on BC extended](../diagrams/ch14/ch14_fig04_triangle-heights.svg)
+![Figure 14.4: (a) An acute triangle ABC inside a dashed rectangle with height AD inside it; (b) an obtuse triangle ABC whose height AD falls outside, on BC extended](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch14/ch14_fig04_triangle-heights.svg)
 
 *Figure 14.4: The height can be inside or outside the triangle.*
 
@@ -258,7 +258,7 @@ In Figure 14.4(b), angle C is obtuse. The height from A meets BC **extended** at
 
 A triangle has **three** sides, so it has three base-height pairs. Each pair gives the **same** area, because it is the same triangle.
 
-![Figure 14.5: Triangle ABC with AB 13 cm, BC 14 cm and CA 15 cm; the height AD to BC is 12 cm and the height BE to CA is unknown](../diagrams/ch14/ch14_fig05_any-side-base.svg)
+![Figure 14.5: Triangle ABC with AB 13 cm, BC 14 cm and CA 15 cm; the height AD to BC is 12 cm and the height BE to CA is unknown](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch14/ch14_fig05_any-side-base.svg)
 
 *Figure 14.5: Two base-height pairs of one triangle.*
 
@@ -301,7 +301,7 @@ So the formula holds for **every** triangle: acute, right or obtuse.
 1. A **median** (a line from a vertex to the midpoint of the opposite side) cuts a triangle into two parts with the same area.
 2. Triangles on the **same base**, whose third vertices lie on a line parallel to the base, have **equal areas**.
 
-![Figure 14.6: (a) Median AM splits triangle ABC into two parts of equal area; (b) triangles PBC, QBC and RBC on base BC with P, Q, R on a line l parallel to BC have equal areas](../diagrams/ch14/ch14_fig06_equal-areas.svg)
+![Figure 14.6: (a) Median AM splits triangle ABC into two parts of equal area; (b) triangles PBC, QBC and RBC on base BC with P, Q, R on a line l parallel to BC have equal areas](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch14/ch14_fig06_equal-areas.svg)
 
 *Figure 14.6: Equal areas from equal bases and equal heights.*
 
@@ -370,7 +370,7 @@ The **perimeters** of these triangles are not equal, though. Example c16 finds t
 (b) Find the perimeter when A is at $A_1$, straight above B.
 (c) Find the smallest possible perimeter, and where A is then.
 
-![Figure 14.7: Base BC 8 cm and line l 3 cm above it; B' is the mirror image of B in l; the straight line B'C meets l at A, the apex with the smallest perimeter; A1 above B is another position](../diagrams/ch14/ch14_fig07_shortest-perimeter.svg)
+![Figure 14.7: Base BC 8 cm and line l 3 cm above it; B' is the mirror image of B in l; the straight line B'C meets l at A, the apex with the smallest perimeter; A1 above B is another position](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch14/ch14_fig07_shortest-perimeter.svg)
 
 *Figure 14.7: Using a mirror image to find the shortest path.*
 
@@ -480,7 +480,7 @@ Surveyors use this idea to measure fields. They walk along one long line (the di
 
 $$\text{Area} = \frac{1}{2} \times d \times (h_1 + h_2).$$
 
-![Figure 14.8: Quadrilateral ABCD with diagonal AC 18 cm; perpendiculars BM 7 cm and DN 5 cm from B and D to AC](../diagrams/ch14/ch14_fig08_quad-diagonal.svg)
+![Figure 14.8: Quadrilateral ABCD with diagonal AC 18 cm; perpendiculars BM 7 cm and DN 5 cm from B and D to AC](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch14/ch14_fig08_quad-diagonal.svg)
 
 *Figure 14.8: A diagonal and the two offsets BM and DN.*
 
@@ -513,7 +513,7 @@ $$\text{Area} = \frac{1}{2} \times d \times (h_1 + h_2).$$
 
 **Problem.** Pentagon PQRST is drawn on 1 cm squares (Figure 14.9). Its corners are P(0, 0), Q(8, 0), R(10, 5), S(5, 9) and T(0, 6). Find its area.
 
-![Figure 14.9: Pentagon PQRST on 1 cm squares inside a dashed 10 by 9 rectangle; three corner triangles 1, 2 and 3 lie outside the pentagon](../diagrams/ch14/ch14_fig09_grid-pentagon.svg)
+![Figure 14.9: Pentagon PQRST on 1 cm squares inside a dashed 10 by 9 rectangle; three corner triangles 1, 2 and 3 lie outside the pentagon](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch14/ch14_fig09_grid-pentagon.svg)
 
 *Figure 14.9: Enclose the shape, then subtract the corners.*
 
@@ -534,7 +534,7 @@ $$\text{Area} = \frac{1}{2} \times d \times (h_1 + h_2).$$
 
 **Problem.** ABCD is a rectangle 20 cm by 12 cm. E is on AB with $AE = 8$ cm, and F is on BC with $BF = 5$ cm (Figure 14.10). Find the area of the shaded quadrilateral DEFC.
 
-![Figure 14.10: Rectangle ABCD, 20 cm by 12 cm; E on AB with AE 8 cm and EB 12 cm; F on BC with BF 5 cm and FC 7 cm; quadrilateral DEFC is shaded](../diagrams/ch14/ch14_fig10_shaded-rectangle.svg)
+![Figure 14.10: Rectangle ABCD, 20 cm by 12 cm; E on AB with AE 8 cm and EB 12 cm; F on BC with BF 5 cm and FC 7 cm; quadrilateral DEFC is shaded](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch14/ch14_fig10_shaded-rectangle.svg)
 
 *Figure 14.10: Shaded region $=$ rectangle $-$ the two white triangles.*
 
@@ -619,7 +619,7 @@ $$\text{Area} = \frac{1}{2} \times d \times (h_1 + h_2).$$
 
 Cutting a shape into pieces and rearranging them into a new shape is called **dissection**. The area does not change, because no piece is lost or added.
 
-![Figure 14.11: Parallelogram ABCD is cut along the height AX; triangle AXD is moved to the right to become BYC, making rectangle ABYX](../diagrams/ch14/ch14_fig11_parallelogram-dissection.svg)
+![Figure 14.11: Parallelogram ABCD is cut along the height AX; triangle AXD is moved to the right to become BYC, making rectangle ABYX](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch14/ch14_fig11_parallelogram-dissection.svg)
 
 *Figure 14.11: Cut off a triangle, slide it across, get a rectangle.*
 
@@ -639,7 +639,7 @@ The rectangle ABYX has the **same height** as the parallelogram. Its length XY e
 
 Any side can be the base, as long as the height is measured **perpendicular** to that side. So if the sides are $b_1$ and $b_2$, with heights $h_1$ and $h_2$, then $b_1 h_1 = b_2 h_2$.
 
-![Figure 14.12: Parallelogram ABCD with DC 15 cm and DA 10 cm; height AX 8 cm to DC and height CZ 12 cm to DA](../diagrams/ch14/ch14_fig12_parallelogram-heights.svg)
+![Figure 14.12: Parallelogram ABCD with DC 15 cm and DA 10 cm; height AX 8 cm to DC and height CZ 12 cm to DA](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch14/ch14_fig12_parallelogram-heights.svg)
 
 *Figure 14.12: Two bases, two heights, one area.*
 
@@ -687,7 +687,7 @@ A diagonal also splits a parallelogram into two **congruent** triangles. So a tr
 
 **Problem.** The Śulba-Sūtras are ancient Indian texts on building fire altars. Altars had to have an exact shape and area, so the texts explain how to change one shape into another of equal area. Show how to cut a triangle with base 14 cm and height 9 cm into pieces that make a rectangle. What are the sides of the rectangle?
 
-![Figure 14.13: A triangle with base 14 cm and height 9 cm is cut along PQ, the line joining the midpoints of AB and AC, and along the height from A; pieces 1 and 2 turn down to fill the corners, making a 14 cm by 4.5 cm rectangle](../diagrams/ch14/ch14_fig13_sulba-triangle.svg)
+![Figure 14.13: A triangle with base 14 cm and height 9 cm is cut along PQ, the line joining the midpoints of AB and AC, and along the height from A; pieces 1 and 2 turn down to fill the corners, making a 14 cm by 4.5 cm rectangle](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch14/ch14_fig13_sulba-triangle.svg)
 
 *Figure 14.13: Cut along the midline and the height; turn the two small pieces down.*
 
@@ -774,7 +774,7 @@ A **rhombus** has four equal sides. Its diagonals:
 
 A **kite** has two pairs of equal neighbouring sides. Its diagonals also meet at a right angle. But only one diagonal is cut in half.
 
-![Figure 14.14: (a) A rhombus with diagonals 24 cm and 10 cm crossing at right angles; (b) a paper kite (patang) whose sticks of 60 cm and 40 cm cross at right angles](../diagrams/ch14/ch14_fig14_rhombus-kite.svg)
+![Figure 14.14: (a) A rhombus with diagonals 24 cm and 10 cm crossing at right angles; (b) a paper kite (patang) whose sticks of 60 cm and 40 cm cross at right angles](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch14/ch14_fig14_rhombus-kite.svg)
 
 *Figure 14.14: In both shapes the diagonals are perpendicular.*
 
@@ -959,7 +959,7 @@ Many parts of India also use local units, such as **bigha**, **gaj** (a square y
 
 **Statement.** $\text{Area of a trapezium} = \dfrac{1}{2} \times h \times (a + b)$, where $a$ and $b$ are the parallel sides and $h$ is the distance between them.
 
-![Figure 14.15: Trapezium ABCD with parallel sides a and b and height h, and a half-turned copy joined along BC, making a parallelogram with base a + b](../diagrams/ch14/ch14_fig15_trapezium-copies.svg)
+![Figure 14.15: Trapezium ABCD with parallel sides a and b and height h, and a half-turned copy joined along BC, making a parallelogram with base a + b](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch14/ch14_fig15_trapezium-copies.svg)
 
 *Figure 14.15: Two copies of a trapezium make a parallelogram.*
 

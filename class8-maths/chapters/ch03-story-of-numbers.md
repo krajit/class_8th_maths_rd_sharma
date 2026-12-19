@@ -43,7 +43,7 @@ Imagine a shepherd in a village long ago, before anyone wrote numbers. How can s
 
 In the morning, she drops one pebble into a pot for each goat that goes out. In the evening, she takes out one pebble for each goat that returns.
 
-![Figure 3.1: Five goats in a row at the top are joined by dashed lines to five grey pebbles below. Two more pebbles at the right, coloured orange, have no goat joined to them, showing that two goats are missing.](../diagrams/ch03/ch03_fig01_one-to-one-matching.svg)
+![Figure 3.1: Five goats in a row at the top are joined by dashed lines to five grey pebbles below. Two more pebbles at the right, coloured orange, have no goat joined to them, showing that two goats are missing.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch03/ch03_fig01_one-to-one-matching.svg)
 
 *Figure 3.1: Two pebbles are left over, so two goats are missing.*
 
@@ -76,7 +76,7 @@ One of the oldest ways to record a number is to cut one **notch** or draw one ma
 
 A long row of marks is hard to count. So we bundle them: four marks, then a fifth mark drawn across them.
 
-![Figure 3.2: Above, twenty-three separate vertical marks in a row. Below, the same number drawn as four bundles, each of four vertical marks crossed by a slanting fifth mark, followed by three single marks.](../diagrams/ch03/ch03_fig02_tally-marks.svg)
+![Figure 3.2: Above, twenty-three separate vertical marks in a row. Below, the same number drawn as four bundles, each of four vertical marks crossed by a slanting fifth mark, followed by three single marks.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch03/ch03_fig02_tally-marks.svg)
 
 *Figure 3.2: Bundles of five make tally marks quick to read.*
 
@@ -233,7 +233,7 @@ This is why the shepherd's two left-over pebbles mean exactly two goats are miss
 
 You see Roman numerals every day in India: classes are named $\mathrm{I}$ to $\mathrm{XII}$, and many clocks show them. The Romans of ancient Italy used seven symbols.
 
-![Figure 3.3: A table of the seven Roman symbols I, V, X, L, C, D, M with values 1, 5, 10, 50, 100, 500 and 1000, and a second table of the subtractive pairs IV, IX, XL, XC, CD, CM with values 4, 9, 40, 90, 400 and 900.](../diagrams/ch03/ch03_fig04_roman-numerals.svg)
+![Figure 3.3: A table of the seven Roman symbols I, V, X, L, C, D, M with values 1, 5, 10, 50, 100, 500 and 1000, and a second table of the subtractive pairs IV, IX, XL, XC, CD, CM with values 4, 9, 40, 90, 400 and 900.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch03/ch03_fig04_roman-numerals.svg)
 
 *Figure 3.3: Roman symbols and the six subtractive pairs.*
 
@@ -433,7 +433,7 @@ Only these **six pairs** are allowed. A smaller symbol written **after** a large
 
 About $5000$ years ago, the Egyptians wrote numbers with pictures. Each **landmark number** is **10 times** the one before it:
 
-![Figure 3.4: A table of four simple Egyptian symbols: a lotus flower for 1000, a coil of rope for 100, a heel bone shaped like an upside-down U for 10, and a single stroke for 1. Below, the number 2135 is drawn as two lotus flowers, one coil, three heel bones and five strokes.](../diagrams/ch03/ch03_fig05_egyptian-numerals.svg)
+![Figure 3.4: A table of four simple Egyptian symbols: a lotus flower for 1000, a coil of rope for 100, a heel bone shaped like an upside-down U for 10, and a single stroke for 1. Below, the number 2135 is drawn as two lotus flowers, one coil, three heel bones and five strokes.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch03/ch03_fig05_egyptian-numerals.svg)
 
 *Figure 3.4: Our simple drawings of Egyptian symbols.*
 
@@ -451,7 +451,7 @@ The Egyptian landmark numbers $1, 10, 100, 1000, \dots$ are all **powers of 10**
 
 We could group by any number instead. Grouping in **fives** gives landmark numbers $1, 5, 25, 125, 625, \dots$, which are the powers of $5$.
 
-![Figure 3.5: Left, thirty-eight dots grouped as three boxes of ten and eight loose dots. Right, the same thirty-eight dots grouped as one box of twenty-five, two boxes of five and three loose dots.](../diagrams/ch03/ch03_fig03_grouping-38.svg)
+![Figure 3.5: Left, thirty-eight dots grouped as three boxes of ten and eight loose dots. Right, the same thirty-eight dots grouped as one box of twenty-five, two boxes of five and three loose dots.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch03/ch03_fig03_grouping-38.svg)
 
 *Figure 3.5: The same 38 dots grouped in tens and in fives.*
 
@@ -465,7 +465,7 @@ A number system whose landmark numbers are $1, n, n^2, n^3, \dots$ is called a *
 
 Even people who wrote Roman numerals did their sums on a **counting board**, a simple kind of abacus. It has lines for $1, 10, 100, 1000$, which are the base-10 landmark numbers.
 
-![Figure 3.6: A counting board with four horizontal lines labelled 1000, 100, 10 and 1. Two counters sit on the 1000 line. One orange counter above the 100 line and one counter on it make 6 hundreds. One counter on the 10 line. One orange counter above the 1 line and three on it make 8 ones. Together they show 2618.](../diagrams/ch03/ch03_fig06_counting-board.svg)
+![Figure 3.6: A counting board with four horizontal lines labelled 1000, 100, 10 and 1. Two counters sit on the 1000 line. One orange counter above the 100 line and one counter on it make 6 hundreds. One counter on the 10 line. One orange counter above the 1 line and three on it make 8 ones. Together they show 2618.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch03/ch03_fig06_counting-board.svg)
 
 *Figure 3.6: A counting board showing 2,618.*
 
@@ -643,7 +643,7 @@ second number: $4$ coils, $5$ heel bones, $6$ strokes.
 
 About $4000$ years ago in Mesopotamia (today's Iraq), people pressed a reed into clay to make two marks: a **wedge** for $1$ and a **corner wedge** for $10$.
 
-![Figure 3.7: Babylonian symbols drawn simply: a vertical wedge means 1 and a sideways corner wedge means 10. Then 59 drawn as five corner wedges and nine wedges; 83 drawn as one wedge in the sixties place and two corner wedges with three wedges in the ones place; and 3723 drawn as one wedge, two wedges and three wedges in the 3600s, 60s and ones places.](../diagrams/ch03/ch03_fig07_babylonian-numerals.svg)
+![Figure 3.7: Babylonian symbols drawn simply: a vertical wedge means 1 and a sideways corner wedge means 10. Then 59 drawn as five corner wedges and nine wedges; 83 drawn as one wedge in the sixties place and two corner wedges with three wedges in the ones place; and 3723 drawn as one wedge, two wedges and three wedges in the 3600s, 60s and ones places.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch03/ch03_fig07_babylonian-numerals.svg)
 
 *Figure 3.7: Babylonian numerals (our simple drawing).*
 
@@ -675,7 +675,7 @@ A complete place-value system needs a symbol for an empty place **everywhere**, 
 
 The Maya of Central America (about $1700$ to $1100$ years ago) also built a place-value system, on their own. They used a **dot** for $1$, a **bar** for $5$, and a **shell** for an empty place (zero).
 
-![Figure 3.8: Mayan digits drawn as dots and bars: a shell for 0, one dot for 1, four dots for 4, one bar for 5, a bar and two dots for 7, two bars and three dots for 13, three bars and four dots for 19. Then 47 drawn as two dots in the twenties place above a bar and two dots in the ones place; and 365 drawn as one dot in the 360s place, a shell in the twenties place and one bar in the ones place.](../diagrams/ch03/ch03_fig08_mayan-numerals.svg)
+![Figure 3.8: Mayan digits drawn as dots and bars: a shell for 0, one dot for 1, four dots for 4, one bar for 5, a bar and two dots for 7, two bars and three dots for 13, three bars and four dots for 19. Then 47 drawn as two dots in the twenties place above a bar and two dots in the ones place; and 365 drawn as one dot in the 360s place, a shell in the twenties place and one bar in the ones place.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch03/ch03_fig08_mayan-numerals.svg)
 
 *Figure 3.8: Mayan digits and two stacked numbers.*
 
@@ -691,7 +691,7 @@ Notice that the third place is $18 \times 20 = 360$, not $20 \times 20 = 400$. T
 
 For calculating, Chinese mathematicians used small rods laid on a table. Their **rod numerals** were in use for many centuries, until about $400$ years ago. They form a **base-10** place-value system.
 
-![Figure 3.9: Chinese rod numerals. Zong forms for 1 to 5 are one to five upright rods; 6 to 9 are a flat rod across the top, standing for 5, with one to four upright rods below. Heng forms for 1 to 5 are one to five flat rods; 6 to 9 are an upright rod on top, standing for 5, with one to four flat rods below. Below, 6072 is shown as heng 6 in the thousands place, an empty hundreds place, heng 7 in the tens place and zong 2 in the ones place.](../diagrams/ch03/ch03_fig09_chinese-rod-numerals.svg)
+![Figure 3.9: Chinese rod numerals. Zong forms for 1 to 5 are one to five upright rods; 6 to 9 are a flat rod across the top, standing for 5, with one to four upright rods below. Heng forms for 1 to 5 are one to five flat rods; 6 to 9 are an upright rod on top, standing for 5, with one to four flat rods below. Below, 6072 is shown as heng 6 in the thousands place, an empty hundreds place, heng 7 in the tens place and zong 2 in the ones place.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch03/ch03_fig09_chinese-rod-numerals.svg)
 
 *Figure 3.9: Rod numerals in zong and heng forms.*
 
@@ -891,7 +891,7 @@ Treating zero as a number laid an important foundation for algebra.
 
 ### How Indian numerals reached the world
 
-![Figure 3.10: A timeline from 1000 BCE to the 1600s, drawn to scale. Marked events: about 1000 BCE, Vedic names for powers of ten up to 10 to the 12; about 250 CE, the Bakhshali manuscript uses ten digits with a dot for zero; 499 CE, Aryabhata; 628 CE, Brahmagupta's rules for zero; about 825 CE, Al-Khwarizmi's book on Hindu numerals; about 1200 CE, Fibonacci urges Europe to use them; 1600s, in use across Europe.](../diagrams/ch03/ch03_fig10_numerals-timeline.svg)
+![Figure 3.10: A timeline from 1000 BCE to the 1600s, drawn to scale. Marked events: about 1000 BCE, Vedic names for powers of ten up to 10 to the 12; about 250 CE, the Bakhshali manuscript uses ten digits with a dot for zero; 499 CE, Aryabhata; 628 CE, Brahmagupta's rules for zero; about 825 CE, Al-Khwarizmi's book on Hindu numerals; about 1200 CE, Fibonacci urges Europe to use them; 1600s, in use across Europe.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch03/ch03_fig10_numerals-timeline.svg)
 
 *Figure 3.10: The journey of the Indian numerals.*
 
@@ -1037,7 +1037,7 @@ Europeans learnt them from Arab scholars and called them "Arabic numerals", whil
 
 The Indian idea of place value with zero works for **any** base. In base $k$ we use the digits $0, 1, \dots, k - 1$, and each place is worth $k$ times the place to its right.
 
-![Figure 3.11: Two place-value charts. Base 2: places 8, 4, 2, 1 hold digits 1, 1, 0, 1, so 1101 in base 2 equals 8 plus 4 plus 0 plus 1, which is 13. Base 5: places 125, 25, 5, 1 hold digits 1, 2, 3, 4, so 1234 in base 5 equals 125 plus 50 plus 15 plus 4, which is 194.](../diagrams/ch03/ch03_fig11_base-place-value.svg)
+![Figure 3.11: Two place-value charts. Base 2: places 8, 4, 2, 1 hold digits 1, 1, 0, 1, so 1101 in base 2 equals 8 plus 4 plus 0 plus 1, which is 13. Base 5: places 125, 25, 5, 1 hold digits 1, 2, 3, 4, so 1234 in base 5 equals 125 plus 50 plus 15 plus 4, which is 194.](https://raw.githubusercontent.com/krajit/class_8th_maths_rd_sharma/main/class8-maths/diagrams/ch03/ch03_fig11_base-place-value.svg)
 
 *Figure 3.11: Place values in base 2 and base 5.*
 
